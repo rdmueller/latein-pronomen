@@ -237,7 +237,7 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
       Creator: Musterseite is/ea/id: Ja, freigegeben – mit einer Korrektur, dann die übrigen Seiten nach diesem Muster. Fehler in is-zeiger: „Mārcus viās et templa videt. Ea intrat.“ geht nicht; ersetzen durch „… Ea laudat.“ → templa. Bitte alle Sätze der App einmal auf Subjekt–Prädikat-Kongruenz prüfen und das als Prüfpunkt in den Brief des Fachprüfers aufnehmen. Nächster Halt: Veröffentlichen (c).
-- [ ] Wiederholungsseite das-brauchst-du (recap der vier #529-Bausteine, Link auf den Deklinationsbaukasten); zeigt den Einstieg ins Kapitel
+- [x] Wiederholungsseite das-brauchst-du (recap der vier #529-Bausteine, Link auf den Deklinationsbaukasten); zeigt den Einstieg ins Kapitel
 - [ ] Seite personalpronomen (ego, tū, nōs, vōs, mēcum …); zeigt Zeigerkarte mit wechselndem Schreiber
 - [ ] Seite possessivpronomen (meus … vester, Vok. mī, Stolperstein nostrum/nostrī); zeigt Zeigerkarte mit zwei Pfeilen
 - [ ] Seite reflexivpronomen (sē, sibi, sēcum, suus vs. eius/eōrum) und Rückblick-SVG Deine Zeigerkarten; zeigt suum ↔ eius
