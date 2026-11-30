@@ -273,19 +273,21 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Danke – PR, CI (app ✓, preview ✓ auf 3ccb9db), Vorschau (200), Speicher-ID latein-pronomen selbst geprüft. Entry, Rules learned und neue Tooling-Funde übernehme ich. Der Merge liegt jetzt beim Menschen. — Danach: PR #1 ist gemerged (Squash, main = 927ecb9; Deploy läuft).
+- [x] (skipped: Der Mensch hat PR #1 selbst als Squash nach main gemergt (927ecb9); laut Bauauftrag merge ich nicht selbst) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Den Katalogeintrag stelle ich. (Creator; Listing-PR in lernapps/apps macht der Creator)
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -314,12 +316,21 @@ fitness: { account: false, install: false, storage: device, thirdParty: none, ch
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Checkpoints research+Plan (zusammen, mit Korrektur nostrum), Musterseite (mit Korrektur „Ea intrat“), Veröffentlichen bestanden; PR #1 vom Menschen gemergt (927ecb9), Pages-Lauf grün, App live unter https://rdmueller.github.io/latein-pronomen/ (alle Seiten und Selbsteinschätzung bei 360 px geprüft). Listing macht der Creator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3: (1) Musterseite freigegeben mit Korrektur „Ea intrat“ → „Ea laudat“ und Kongruenzprüfung; (2) Veröffentlichen-Checkpoint angenommen, Merge beim Menschen; (3) Merge gemeldet, Deploy/Retro/Plan-PR beauftragt.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Sprache nur Deutsch (guess, später bestätigt).
+- Geschichte Marcus/Julia mit Wachstafeln, Hund catulus (guess, bestätigt); Quintus und Cornelia als Nebenfiguren selbst ergänzt.
+- Tabellen 2 Spalten mit „m. · f. · n.“ in einer Zelle (guess).
+- ego/mihi/tibi/sibi ohne Länge am Ende (guess, bestätigt).
+- Kein `scope` (guess). Selbsteinschätzung: je Seite ZeigerSetzen + „alle Möglichkeiten“ + Wahl-Aufgabe (guess).
+- Planaufgabe `lernapps skills --archetype` übersprungen: init hatte den Archetyp schon gesetzt.
+- Signatur von `unanswered` nicht dokumentiert: aus der Build-Meldung abgeleitet (`unanswered(props, lang)`).
+- Kein Grundwortschatz Latein (404): Wörter aus dem Wortschatz von #529, jedes in Wiktionary geprüft.
+- Stop-Hook verlangte Pushes vor Commit; Planregel „push nothing before Commit“ befolgt.
+- Veröffentlichen und Listing nicht selbst: laut Bauauftrag merged der Mensch, den Katalogeintrag stellt der Creator; Plan-Commit als PR von `increment/retro-v1` statt direkt auf `main`.
