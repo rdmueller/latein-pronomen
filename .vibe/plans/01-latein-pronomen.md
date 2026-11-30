@@ -240,7 +240,7 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 - [x] Wiederholungsseite das-brauchst-du (recap der vier #529-Bausteine, Link auf den Deklinationsbaukasten); zeigt den Einstieg ins Kapitel
 - [x] Seite personalpronomen (ego, tū, nōs, vōs, mēcum …); zeigt Zeigerkarte mit wechselndem Schreiber
 - [x] Seite possessivpronomen (meus … vester, Vok. mī, Stolperstein nostrum/nostrī); zeigt Zeigerkarte mit zwei Pfeilen
-- [ ] Seite reflexivpronomen (sē, sibi, sēcum, suus vs. eius/eōrum) und Rückblick-SVG Deine Zeigerkarten; zeigt suum ↔ eius
+- [x] Seite reflexivpronomen (sē, sibi, sēcum, suus vs. eius/eōrum) und Rückblick-SVG Deine Zeigerkarten; zeigt suum ↔ eius
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

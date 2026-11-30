@@ -1,0 +1,339 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Sein eigenes oder seins? suus, sē und eius"
+description: "suus und sē zeigen aufs Subjekt, eius auf einen anderen: erkennen und richtig übersetzen."
+competencies: [reflexivpronomen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wessen Hund?
+    blocks:
+      - type: text
+        text: >-
+          Nach dieser Seite kannst du sē, sibi und suus erkennen und richtig übersetzen. Du brauchst dafür meus (Seite
+          davor) und eius aus is, ea, id. Julia schreibt ihrer Freundin Cornelia.
+      - type: figure
+        image: images/tafel-besuch.svg
+        alt: "Eine Wachstafel mit dem Text: Cornelia, Quintus besucht Marcus. Marcus füttert seinen Hund. Julia"
+        caption: Julias Nachricht an Cornelia.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: refl-einstieg
+        text: Wessen Hund füttert Marcus?
+        options:
+          - text: seinen eigenen
+            correct: false
+            info: "Das ist möglich. Aber „seinen“ könnte auch auf Quintus zeigen."
+          - text: den von Quintus
+            correct: false
+            info: "Das ist möglich. Aber „seinen“ könnte auch auf Marcus zeigen."
+          - text: Das kann man nicht sicher sagen.
+            correct: true
+            info: "Genau: „seinen“ kann auf Marcus oder auf Quintus zeigen."
+        explanation: Im Deutschen ist „sein“ hier mehrdeutig. Das Lateinische sagt genau, wer gemeint ist.
+  - type: section
+    id: erklaerung
+    title: Zeiger aufs Subjekt
+    blocks:
+      - type: text
+        text: >-
+          Das **Subjekt** ist der, der im Satz etwas tut (wer?). **suus** (sein eigener, ihr eigener) zeigt zurück
+          auf das Subjekt seines Satzes. **eius** (sein, ihr: von einem anderen) zeigt auf eine andere Person. eius
+          kennst du schon: der Genitiv von is. Drück auf **Anderes Pronomen ▶** und schau, wohin der Pfeil springt.
+      - type: vue-component
+        component: Zeigerkarte
+        props:
+          texte:
+            weiter: Anderes Pronomen ▶
+            stand: "Satz {n} von {m}"
+            deutsch: "Deutsch:"
+          varianten:
+            - woerter: [Quīntus, adest., Mārcus, amīcum, suum, videt.]
+              pronomen: 4
+              stamm: 2
+              ziel: 2
+              deutsch: Quintus ist da. Marcus sieht seinen (eigenen) Freund.
+              satz: "suum zeigt aufs Subjekt Mārcus: Es ist Marcus’ eigener Freund."
+            - woerter: [Quīntus, adest., Mārcus, amīcum, eius, videt.]
+              pronomen: 4
+              stamm: 1
+              ziel: 0
+              deutsch: Quintus ist da. Marcus sieht seinen Freund (den von Quintus).
+              satz: "eius zeigt auf einen anderen: Quīntus. Deutsch heißt beides „seinen Freund“."
+            - woerter: [Iūlia, amīcum, suum, videt.]
+              pronomen: 2
+              stamm: 2
+              ziel: 0
+              deutsch: Julia sieht ihren (eigenen) Freund.
+              satz: "suum zeigt auf Julia. Die Endung -um kommt aber von amīcum (dem Besitz), nicht von Julia."
+            - woerter: [Quīntus, adest., Mārcus, sē, laudat.]
+              pronomen: 3
+              stamm: 2
+              ziel: 2
+              deutsch: Quintus ist da. Marcus lobt sich.
+              satz: "sē zeigt aufs Subjekt Mārcus, wie deutsch „sich“."
+            - woerter: [Quīntus, adest., Mārcus, eum, laudat.]
+              pronomen: 3
+              stamm: 1
+              ziel: 0
+              deutsch: Quintus ist da. Marcus lobt ihn.
+              satz: "eum zeigt auf einen anderen: Quīntus. Auf das Subjekt zeigt nur sē."
+        nojs: |
+          Eine Zeigerkarte mit fünf Sätzen.
+
+          - *Quīntus adest. Mārcus amīcum suum videt.* – Quintus ist da. Marcus sieht seinen (eigenen) Freund. suum zeigt aufs Subjekt Mārcus.
+          - *Quīntus adest. Mārcus amīcum eius videt.* – Marcus sieht seinen Freund (den von Quintus). eius zeigt auf Quīntus.
+          - *Iūlia amīcum suum videt.* – Julia sieht ihren (eigenen) Freund. suum zeigt auf Julia; die Endung kommt von amīcum.
+          - *Quīntus adest. Mārcus sē laudat.* – Marcus lobt sich. sē zeigt aufs Subjekt Mārcus.
+          - *Quīntus adest. Mārcus eum laudat.* – Marcus lobt ihn. eum zeigt auf Quīntus.
+      - type: table
+        caption: sē – sich (Singular und Plural, alle Geschlechter)
+        header: [Fall, Form]
+        rows:
+          - [Nom., "– (gibt es nicht)"]
+          - [Gen., "suī (seiner, ihrer)"]
+          - [Dat., "sibi (sich: wem?)"]
+          - [Akk., "sē (sich: wen?)"]
+          - [Abl., "sē; sēcum (mit sich)"]
+          - [Vok., "– (gibt es nicht)"]
+      - type: text
+        text: >-
+          suus, sua, suum geht wie meus, mit der Endung nach dem Besitz. eius bleibt immer gleich. Zeigt „ihr“ auf
+          mehrere andere, steht eōrum (m., n.) oder eārum (f.): von ihnen.
+  - type: section
+    id: merke
+    title: Darauf musst du achten
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Frag zuerst: Wer ist das Subjekt? Zeigt sein, ihr oder sich auf das Subjekt, steht **suus** oder
+              **sē**. Zeigt es auf einen anderen, steht **eius, eōrum, eārum** oder is, ea, id.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du: c wie k (Cornēlia – „Kornelia“, cēna – „kena“), v wie w. Ein Strich über einem Vokal heißt:
+          lang sprechen. In suus und suum sprichst du u und u getrennt.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: Cornēlia
+            source: Cornelia (Julias Freundin)
+          - target: līberī
+            forms: [līberōrum]
+            gender: m
+            source: Kinder (nur Plural)
+          - target: cēna
+            forms: [cēnae]
+            gender: f
+            source: Essen, Mahlzeit
+          - target: catulus
+            forms: [catulī]
+            gender: m
+            source: junger Hund
+          - target: equus
+            forms: [equī]
+            gender: m
+            source: Pferd
+          - target: venit
+            source: er/sie kommt
+          - target: videt
+            source: er/sie sieht
+          - target: quaerit
+            source: er/sie sucht
+          - target: vocat
+            source: er/sie ruft
+          - target: dēfendit
+            source: er/sie verteidigt
+          - target: invenit
+            source: er/sie findet
+          - target: nōn
+            source: nicht
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: ZeigerSetzen
+        id: refl-zeiger
+        props:
+          texte:
+            frage: "Auf wen zeigt {pronomen}? Tippe die Person an."
+            tastatur: "Mit der Tastatur: Tab, dann Pfeiltasten und Enter."
+            gewaehlt: "Gewählt: {wort}"
+            keine: Noch keine Person gewählt.
+            ohne: Tippe erst eine Person an.
+          tasks:
+            - woerter: [Cornēlia, venit., Iūlia, catulum, suum, quaerit.]
+              pronomen: 4
+              stamm: 2
+              ziel: 2
+              falsch:
+                - index: 0
+                  message: "Cornēlia ist nicht das Subjekt dieses Satzes. suum zeigt aufs Subjekt: auf die, die sucht."
+                - index: 3
+                  message: "catulum ist der Besitz. Der Pfeil zeigt auf den Besitzer, bei suus also aufs Subjekt."
+              regel: "suum zeigt aufs Subjekt: auf die, die im selben Satz etwas tut."
+              deutsch: Cornelia kommt. Julia sucht ihren (eigenen) jungen Hund.
+            - woerter: [Cornēlia, venit., Iūlia, catulum, eius, quaerit.]
+              pronomen: 4
+              stamm: 1
+              ziel: 0
+              falsch:
+                - index: 2
+                  message: "Iūlia ist das Subjekt. eius zeigt auf eine andere Person."
+                - index: 3
+                  message: "catulum ist der Besitz. eius zeigt auf den Besitzer: eine andere Person."
+              regel: "eius zeigt auf eine andere Person als das Subjekt."
+              deutsch: Cornelia kommt. Julia sucht ihren jungen Hund (den von Cornelia).
+            - woerter: [Mārcus, venit., Quīntus, sē, dēfendit.]
+              pronomen: 3
+              stamm: 2
+              ziel: 2
+              falsch:
+                - index: 0
+                  message: "Mārcus ist nicht das Subjekt dieses Satzes. sē zeigt aufs Subjekt."
+              regel: "sē zeigt aufs Subjekt: auf den, der im selben Satz etwas tut."
+              deutsch: Marcus kommt. Quintus verteidigt sich.
+            - woerter: [Mārcus, venit., Quīntus, eum, nōn, invenit.]
+              pronomen: 3
+              stamm: 1
+              ziel: 0
+              falsch:
+                - index: 2
+                  message: "Quīntus ist das Subjekt. Zeigte das Pronomen auf ihn, stünde sē."
+              regel: "eum zeigt auf einen anderen als das Subjekt."
+              deutsch: Marcus kommt. Quintus findet ihn nicht.
+            - woerter: [Cornēlia, līberōs, suōs, vocat.]
+              pronomen: 2
+              stamm: 2
+              ziel: 0
+              falsch:
+                - index: 1
+                  message: "līberōs ist der Besitz; nach ihm richtet sich die Endung -ōs. Der Pfeil zeigt aufs Subjekt."
+              regel: "suōs zeigt aufs Subjekt."
+              deutsch: Cornelia ruft ihre (eigenen) Kinder.
+        examples:
+          accepted:
+            - { answer: 2, seed: 1 }
+            - { answer: 0, seed: 2 }
+          rejected:
+            - { answer: 0, seed: 1 }
+            - { answer: 2, seed: 2 }
+      - type: single-choice
+        id: refl-uebersetzen
+        text: "Was heißt: Cornēlia venit. Iūlia cēnam eius laudat."
+        options:
+          - text: Cornelia kommt. Julia lobt ihr eigenes Essen.
+            correct: false
+            info: "Für Julias eigenes Essen stünde cēnam suam."
+          - text: Cornelia kommt. Julia lobt Cornelias Essen.
+            correct: true
+            info: "eius zeigt auf eine andere Person als Julia, hier auf Cornelia."
+          - text: Cornelia kommt. Cornelia lobt Julias Essen.
+            correct: false
+            info: "Subjekt des zweiten Satzes ist Iūlia (Nominativ): Julia lobt."
+        explanation: Subjekt ist Julia. eius zeigt auf eine andere Person, also auf Cornelia.
+      - type: language-task
+        id: refl-waehlen
+        task: Wähle die passende Form. Achte auf den deutschen Satz.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Julia sieht ihren eigenen Hund.
+            target: "Iūlia catulum [suum] videt."
+            distractors: [[eius, suam]]
+            mistakes:
+              - answer: suam
+                message: "Die Endung richtet sich nach dem Besitz, nicht nach Julia. catulum ist männlich."
+              - answer: eius
+                message: "eius zeigt auf eine andere Person. Hier ist es Julias eigener Hund."
+          - source: "Quintus kommt. Marcus sieht sein Pferd (das von Quintus)."
+            target: "Quīntus venit. Mārcus equum [eius] videt."
+            distractors: [[suum, eum]]
+            mistakes:
+              - answer: suum
+                message: "suum zeigt aufs Subjekt Mārcus. Gemeint ist aber das Pferd eines anderen."
+          - source: Cornelia ruft ihre eigenen Kinder.
+            target: "Cornēlia līberōs [suōs] vocat."
+            distractors: [[eōrum, suum]]
+            mistakes:
+              - answer: eōrum
+                message: "eōrum zeigt auf andere (von ihnen). Hier sind es Cornelias eigene Kinder."
+      - type: matching
+        id: refl-zuordnen
+        text: Ordne jedem Satz die passende Bedeutung zu.
+        pairs:
+          - left: Iūlia equum suum videt.
+            right: Julias eigenes Pferd
+          - left: Iūlia equum eius videt.
+            right: das Pferd einer anderen Person
+          - left: Iūlia sē videt.
+            right: Julia sieht sich selbst.
+          - left: Iūlia eam videt.
+            right: Julia sieht sie (nicht sich).
+        explanation: suus und sē zeigen aufs Subjekt (Julia), eius und eam auf eine andere Person.
+      - type: language-task
+        id: refl-bilden
+        task: Übersetze ins Lateinische. Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - source: mit sich
+            target: sēcum
+            mistakes:
+              - answer: cum sē
+                message: "cum hängt hinten an, wie in mēcum."
+          - source: "sich (wem?)"
+            target: sibi
+            mistakes:
+              - answer: sē
+                message: "sē ist Akkusativ oder Ablativ. Gefragt ist der Dativ (wem?), wie bei mihi."
+              - answer: suī
+                message: "suī ist der Genitiv (seiner). Gefragt ist der Dativ (wem?)."
+      - type: multiple-choice
+        id: refl-alle
+        text: "Bestimme die Form sē. Kreuze alle Möglichkeiten an."
+        options:
+          - text: Akk. Sg. oder Pl.
+            correct: true
+            info: "Richtig: sē heißt „sich“ (wen?), für einen oder mehrere."
+          - text: Dativ
+            correct: false
+            info: "Der Dativ heißt sibi (sich: wem?)."
+          - text: Abl. Sg. oder Pl.
+            correct: true
+            info: "Richtig: Auch der Ablativ heißt sē, wie in sēcum."
+          - text: Nominativ
+            correct: false
+            info: "sē zeigt aufs Subjekt, ist also nie selbst das Subjekt. Einen Nominativ gibt es nicht."
+        explanation: sē ist Akkusativ oder Ablativ, im Singular und im Plural, in allen Geschlechtern.
+      - type: true-false
+        id: refl-wahr
+        text: "Iūlia amīcum suam videt. – Dieser Satz ist richtig, weil Julia weiblich ist."
+        answer: false
+        hint: Wonach richtet sich die Endung von suus?
+        explanation: "Die Endung richtet sich nach dem Besitz (amīcum), also: Iūlia amīcum suum videt."
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: >-
+          Julia fragt nach: Es ist Marcus’ eigener Hund. Lateinisch stünde also suum, nicht eius. Du hast jetzt alle
+          Zeiger von Kapitel 1:
+      - type: figure
+        image: images/zeigerkarten-kapitel-1.svg
+        alt: "Fünf Zeigerkarten: ego, tū zeigen auf Schreiber und Angesprochenen; is, ea, id zurück auf ein Wort davor; meus, tuus auf den Besitzer, die Endung nach dem Besitz; suus, sē aufs Subjekt; eius, eōrum auf einen anderen."
+        caption: "Deine Zeigerkarten nach Kapitel 1. Jeder blaue Kasten ist ein Pronomen, der Pfeil zeigt, worauf es zeigt."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Später kommen neue Zeiger dazu, zum Beispiel für „dieser hier“ (nah) und „jener dort“ (fern).
