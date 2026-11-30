@@ -292,6 +292,20 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Zeigerkarten: lateinische Pronomen"
+subject: latein
+strand: latein/formenlehre
+grades: [6, 7, 8]
+summary: >-
+  Jedes Pronomen ist ein Pfeil auf sein Bezugswort. Mit Zeigerkarten bestimmst du ego, tū, nōs, vōs, is, ea, id,
+  meus, noster, suus und sē, findest, worauf sie zeigen, und unterscheidest „sein eigenes“ (suus) von „das eines anderen“ (eius).
+  Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+url: https://rdmueller.github.io/latein-pronomen/
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+keywords: [Latein Pronomen, is ea id, suus eius, Reflexivpronomen, Personalpronomen, Possessivpronomen, Latein Klasse 6]
+source: https://github.com/rdmueller/latein-pronomen
+fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
 ```
 
 ## Retrospective
