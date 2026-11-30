@@ -113,7 +113,7 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 - personalpronomen: E ego, tū, nōs, vōs mit allen Formen; dō „ich gebe“ (fest); epistula, epistulae f. Brief.
   Ü videt er/sie sieht; exspectat er/sie wartet auf, erwartet; vocat er/sie ruft; laudat er/sie lobt; dat er/sie
   gibt; cum mit (+ Abl.); et und; quis? wer?
-- is-ea-id: E amīca, servus, servī m. Sklave; dōnum; laudat. Ü catulus, catulī m. junger Hund; via, viae f. Weg,
+- is-ea-id: E amīca, servus, servī m. Sklave; dōnum; laudat; lūna, lūnae f. Mond (nur Merke); puella (nur „dieser“-Beispiel). Ü catulus, catulī m. junger Hund; via, viae f. Weg,
   Straße; templum, templī n. Tempel; vīlla, vīllae f. Landhaus; hortus, hortī m. Garten; forum, forī n. Marktplatz;
   quaerit er/sie sucht; intrat er/sie betritt; puella.
 - possessivpronomen: E amīcus, amīca, dōnum; meus, tuus, noster, vester. Ü liber, librī m. Buch; tabula, tabulae f.

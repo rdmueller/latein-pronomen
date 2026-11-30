@@ -11,7 +11,7 @@ blocks:
         text: >-
           Marcus schreibt seiner Cousine Julia auf einer Wachstafel. (Marcus und Julia sind ausgedacht.) Nach dieser
           Seite kannst du alle Formen von **is, ea, id** bestimmen und findest das Wort, auf das sie zeigen. Auf der
-          Seite davor hast du gesehen: ego und tū zeigen auf Personen. is, ea, id zeigt zurück auf ein Wort, das
+          Seite davor hast du gesehen: ego und tū zeigen auf den Schreiber und den Angesprochenen. is, ea, id zeigt zurück auf ein Wort, das
           schon dastand.
       - type: figure
         image: images/tafel-hund.svg
@@ -64,7 +64,7 @@ blocks:
               satz: "Eum zeigt zurück auf servum: männlich, Singular."
             - woerter: [Mārcus, dōnum, videt., Id, laudat.]
               pronomen: 3
-              stamm: 2
+              stamm: 1
               ziel: 1
               deutsch: Marcus sieht das Geschenk. Er lobt es.
               satz: "Id zeigt zurück auf dōnum: sächlich, Singular."
@@ -85,7 +85,7 @@ blocks:
         text: >-
           Die Regel: **Geschlecht und Zahl** holt sich das Pronomen vom Bezugswort. **Den Fall** bekommt es aus
           seinem eigenen Satz: Eam ist Akkusativ, denn Marcus lobt sie (wen?). Viele Endungen kennst du aus dem a- und
-          o-Fach des Regals: e|am wie amīc|am, e|ōs wie amīc|ōs. Neu sind eius (Gen. Sg.) und eī (Dat. Sg.).
+          o-Fach des Regals: e|am wie amīc|am, e|ōs wie amīc|ōs. Der Stamm ist e-, nur in is und id i-. Neu sind is und id (Nom.), eius (Gen. Sg.) und eī (Dat. Sg.).
       - type: table
         caption: is, ea, id – Singular
         header: [Fall, "m. · f. · n."]
@@ -108,7 +108,7 @@ blocks:
           - [Vok., "– (gibt es nicht)"]
       - type: text
         text: >-
-          Steht is, ea, id direkt bei einem Nomen, heißt es **dieser, diese, dieses**: ea puella – dieses Mädchen.
+          Steht is, ea, id direkt bei einem Nomen, heißt es **dieser, diese, dieses**. Dann richtet es sich in Fall, Zahl und Geschlecht nach diesem Nomen: ea puella – dieses Mädchen, eam puellam – dieses Mädchen (Akk.).
   - type: section
     id: merke
     title: Darauf musst du achten
@@ -131,7 +131,8 @@ blocks:
       - type: text
         text: >-
           So sprichst du: c wie k (catulus – „katulus“), v wie w (via – „wia“), qu wie kw (quaerit – „kwairit“), ae
-          wie ai. Ein Strich über einem Vokal heißt: lang sprechen.
+          wie ai. Ein Strich über einem Vokal heißt: lang sprechen. eius sprichst du „ej-jus“; in ea und eae sprichst
+          du e und a getrennt („e-a“, „e-ai“).
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -204,7 +205,7 @@ blocks:
               deutsch: Julia sucht den jungen Hund. Sie ruft ihn.
             - woerter: [Mārcus, templum, videt., Id, intrat.]
               pronomen: 3
-              stamm: 2
+              stamm: 1
               ziel: 1
               falsch:
                 - index: 0
@@ -222,6 +223,17 @@ blocks:
                   message: "Iūlia ist weiblich Singular. Eōs ist männlich Plural."
               regel: "Eōs ist männlich Plural. Such davor ein Wort, das auch männlich Plural ist."
               deutsch: Julia sieht die Gärten und das Landhaus. Sie betritt sie.
+            - woerter: [Mārcus, viās, et, templa, videt., Ea, intrat.]
+              pronomen: 5
+              stamm: 1
+              ziel: 3
+              falsch:
+                - index: 1
+                  message: "viās ist weiblich Plural. Weiblich hieße es im Akkusativ eās. Ea ist hier sächlich Plural."
+                - index: 0
+                  message: "Mārcus ist männlich Singular. Ea ist hier Akkusativ, denn Marcus betritt etwas."
+              regel: "Ea ist hier Akk. Pl. n. Such davor ein sächliches Wort im Plural."
+              deutsch: Marcus sieht die Straßen und die Tempel. Er betritt sie.
         examples:
           accepted:
             - { answer: 3, seed: 1 }
@@ -245,7 +257,7 @@ blocks:
             right: Abl. Sg. f.
         distractors: [Nom. Sg. f.]
         explanation: >-
-          Die Endungen kennst du aus dem a- und o-Fach. Nur eius hat eine eigene Endung.
+          Die meisten Endungen kennst du aus dem a- und o-Fach. Anders sind is, id, eius und eī.
       - type: multiple-choice
         id: is-alle
         text: "Bestimme die Form ea. Kreuze alle Möglichkeiten an."
@@ -261,7 +273,7 @@ blocks:
             info: "Richtig: Sächliche Wörter enden im Nom. Pl. auf -a, wie dōna."
           - text: Akk. Sg. f.
             correct: false
-            info: "Der Akkusativ endet auf -m, wie amīcam."
+            info: "Der Akk. Sg. f. endet auf -m, wie amīcam."
           - text: Akk. Pl. n.
             correct: true
             info: "Richtig: Sächlich sind Nom. und Akk. gleich, wie bei dōna."
@@ -280,7 +292,7 @@ blocks:
             mistakes:
               - answer: eum
                 message: >-
-                  Im Deutschen heißt es „der Weg“. Das Bezugswort viam ist aber weiblich (wie rosa). Wähle die
+                  Im Deutschen heißt es „der Weg“. Das Bezugswort viam ist aber weiblich (wie amīca). Wähle die
                   weibliche Form.
           - source: Julia betritt den Tempel. Marcus lobt ihn.
             target: "Iūlia templum intrat. Mārcus [id] laudat."
@@ -320,7 +332,7 @@ blocks:
           Das Pronomen übernimmt vom Nomen Fall, Zahl und Geschlecht.
       - type: true-false
         id: is-wahr
-        text: "Mārcus forum intrat. Id laudat. – Weil id sächlich ist, übersetzt man: „Er lobt es.“"
+        text: "Mārcus forum intrat. Id laudat. – Die Übersetzung heißt: „Er betritt den Marktplatz. Er lobt es.“"
         answer: false
         hint: Wie heißt forum auf Deutsch, mit Artikel?
         explanation: >-
@@ -335,7 +347,7 @@ blocks:
             info: "eum steht direkt bei hortum. Dann heißt is, ea, id „dieser, diese, dieses“."
           - text: Julia lobt seinen Garten.
             correct: false
-            info: "„sein“ hieße eius (Genitiv: von ihm). Hier steht eum, im selben Fall wie hortum."
+            info: "„sein“ (von einem anderen) hieße eius. Hier steht eum, im selben Fall wie hortum."
           - text: Julia lobt ihn und den Garten.
             correct: false
             info: "Dann stünde et (und) dazwischen."
