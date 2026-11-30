@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -32,11 +32,11 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 - Archetyp explainer: Jede Seite muss erst zeigen, worauf ein Pronomen zeigt (Bild + Erklärung), dann üben; der Creator gibt explainer vor (lernapps/apps#530). quiz fällt weg, weil jede Seite erst erklären muss; interactive fällt weg, weil kein Spiel und kein Drill gefragt ist.
 - Strang-App `latein/formenlehre`; erste Version nur Kapitel 1 (5-6); Kapitel 2 und 3 (7-8) später als `increment/7-8`, erst nach Go des Creators (creator).
 - Sprache: nur Deutsch, lateinische Beispiele (guess: die Kurzregeln aller Latein-Apps setzen deutsche Texte voraus).
-- Bild der App: die Zeigerkarte, ein Vue-Baustein `Zeigerkarte` (kein Übungsbaustein): ein lateinischer Satz (oder zwei), das Pronomen hervorgehoben, ein Pfeil auf sein Bezugswort, darunter der deutsche Satz mit demselben Pfeil. Kein eingebauter Block zeichnet einen Pfeil zwischen Wörtern und lässt Lernende das Pronomen tauschen (suum ↔ eius) und sehen, wie der Pfeil springt (guess, Frage an den Creator).
-- Übungsbaustein `ZeigerSetzen`: Lernende tippen im Satz das Bezugswort des markierten Pronomens an; nach „Prüfen“ erscheint der Pfeil; die Meldung nennt die Regel (Genus/Numerus passt nicht; suus zeigt aufs Subjekt). Er übt genau das „Zuordnen“ der Leitidee (guess, Frage an den Creator; Rückfall: `single-choice` „Worauf zeigt …?“).
+- Bild der App: die Zeigerkarte, ein Vue-Baustein `Zeigerkarte` (kein Übungsbaustein): ein lateinischer Satz (oder zwei), das Pronomen hervorgehoben, ein Pfeil auf sein Bezugswort, darunter der deutsche Satz mit demselben Pfeil. Kein eingebauter Block zeichnet einen Pfeil zwischen Wörtern und lässt Lernende das Pronomen tauschen (suum ↔ eius) und sehen, wie der Pfeil springt (creator: Plan bestätigt).
+- Übungsbaustein `ZeigerSetzen`: Lernende tippen im Satz das Bezugswort des markierten Pronomens an; nach „Prüfen“ erscheint der Pfeil; die Meldung nennt die Regel (Genus/Numerus passt nicht; suus zeigt aufs Subjekt). Er übt genau das „Zuordnen“ der Leitidee (creator: ja, klein halten: antippen → Prüfen → Pfeil + Regel; Wörter als Buttons, Pfeiltasten, `aria-live`, 360 px; die Zeigerkarte derselben Seite zeigt nie die Lösung).
 - Stamm und Endung wie im Deklinationsbaukasten #529: Stamm mit voller Linie, Endung gestrichelt (me|us, e|am, nostr|a) in Zeigerkarte und Tabellen-Hinweisen; Verweis auf das Regal mit Link (guess).
-- Geschichte: zwei erfundene Kinder in Rom schreiben sich Briefe auf Wachstafeln – Marcus (12) und seine Cousine Julia (11). Briefe brauchen ich, du, mein, dein von selbst. Ein junger Hund (catulus, o-Deklination) läuft weg und taucht wieder auf (guess).
-- Verben nur in der 3. Person (videt, amat, vocat, laudat, dat, quaerit …) als feste Wörter mit Bedeutung im Wortblock; keine Personalendungen erklären. So fehlen keine Voraussetzungen (personalendungen ist keine Voraussetzung der Karte) (guess, Frage an den Creator).
+- Geschichte: zwei erfundene Kinder in Rom schreiben sich Briefe auf Wachstafeln – Marcus (12) und seine Cousine Julia (11), als erfunden gekennzeichnet (creator). Briefe brauchen ich, du, mein, dein von selbst. Ein junger Hund (catulus, o-Deklination) läuft weg und taucht wieder auf (guess).
+- Verben nur in der 3. Person (creator: ja). Stehen ego/tū/nōs/vōs im Nominativ, dann mit fester Verbform („ego videō – ich sehe“) oder als Ausruf/Antwort ohne Verb („Quis? – Ego!“), nie „ego videt“; ein Satz mit Link auf den Konjugationsbaukasten (https://rdmueller.github.io/latein-konjugation/), keine Wiederholungsseite (creator). Verben (videt, amat, vocat, laudat, dat, quaerit …) – als feste Wörter mit Bedeutung im Wortblock; keine Personalendungen erklären. So fehlen keine Voraussetzungen (personalendungen ist keine Voraussetzung der Karte).
 - Tabellen bei 360 px zwei Spalten: Fall | Form; bei is/ea/id und den Possessiva steht in einer Zelle „m. · f. · n.“ (eum · eam · id); Singular und Plural getrennt, alle sechs Fälle, Vokativ mit „–“ wo es keinen gibt (guess).
 - Schreibweise: ego, mihi, tibi, sibi ohne Längenzeichen am Ende (Wiktionary: egō̆, mihī̆ = schwankend; Schulbücher schreiben ego, mihi) (guess).
 - Kein `scope`: keine `open-task`, kein Material des Creators (guess).
@@ -56,9 +56,9 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 
 ### Wie Lernende hinkommen und welche Fehlvorstellung das Feedback fängt
 
-- `personalpronomen`: Sie lesen zwei Wachstafeln: In Julias Brief zeigt ego auf Julia, in Marcus’ Antwort auf Marcus. Sie leiten ab: ego/tū zeigen auf den Sprecher und den Angesprochenen, nicht auf ein Wort im Satz. Formen über die Fragen der Fälle (mihi = mir, wem?), Gen. meī „meiner“; mēcum „mit mir“ (cum hängt hinten an). Fehlvorstellungen: nostrum heißt „unser“ (nein: „von uns“, Gen.; das „unser“ kommt erst auf Seite 3 – Feedback sagt nur „Genitiv: von uns“); nōbīs nur Dativ (auch Ablativ); mē nur Akkusativ (auch Ablativ); „cum mē“ statt mēcum.
+- `personalpronomen`: Sie lesen zwei Wachstafeln: In Julias Brief zeigt ego auf Julia, in Marcus’ Antwort auf Marcus. Sie leiten ab: ego/tū zeigen auf den Sprecher und den Angesprochenen, nicht auf ein Wort im Satz. Formen über die Fragen der Fälle (mihi = mir, wem?), Gen. meī „meiner“; mēcum „mit mir“ (cum hängt hinten an). Fehlvorstellungen: nostrī/nostrum, vestrī/vestrum sind auf dieser Seite Genitive von nōs/vōs („unser/von uns“: memoria nostrī, ūnus nostrum); dass dieselben Formen auch zu noster gehören, ist der Stolperstein auf Seite 3 (creator); nōbīs nur Dativ (auch Ablativ); mē nur Akkusativ (auch Ablativ); „cum mē“ statt mēcum.
 - `is-ea-id`: Zwei Sätze, der Pfeil von eam zurück auf amīcam. Sie leiten ab: Geschlecht und Zahl kommen vom Bezugswort, der Fall aus dem eigenen Satz. Mit Nomen (ea puella) heißt es „dieses Mädchen“. Fehlvorstellungen: nach deutschem Geschlecht übersetzen (templum n. → id, deutsch „ihn“, weil „der Tempel“; via f. → eam, deutsch „ihn“, „der Weg“); eius = „sein“ immer männlich (auch „ihr“); eī nur Dativ (auch Nom. Pl. m.); ea nur „sie“ Sg. f. (auch Nom./Akk. Pl. n.).
-- `possessivpronomen`: Zwei Pfeile: einer zeigt auf den Besitzer (meus → ich, der Sprecher), einer verbindet meus mit seinem Nomen (KNG wie bonus). Sie leiten ab: Wer besitzt, sagt der Stamm (me-, tu-, nostr-, vestr-); die Endung richtet sich nach dem Besitz. Vokativ mī („Mī Mārce!“). Fehlvorstellung: Endung nach dem Besitzer (Julia sagt „amīcus mea“ – falsch, amīcus meus); noster wie bonus mit e (nein, nostra, nostrum wie pulcher).
+- `possessivpronomen`: Zwei Pfeile: einer zeigt auf den Besitzer (meus → ich, der Sprecher), einer verbindet meus mit seinem Nomen (KNG wie bonus). Sie leiten ab: Wer besitzt, sagt der Stamm (me-, tu-, nostr-, vestr-); die Endung richtet sich nach dem Besitz. Vokativ mī („Mī Mārce!“). Stolperstein (creator): nostrum/vestrum und nostrī/vestrī sind mehrdeutig – Gen. Pl. von nōs/vōs (ūnus nostrum „einer von uns“, memoria nostrī) oder Form von noster/vester (nostrum: Akk. Sg. m., Nom./Akk. Sg. n.; nostrī: Gen. Sg. m./n., Nom. Pl. m.); welche, zeigt das Bezugswort (KNG) oder ein Zahlwort davor; Übung „alle Möglichkeiten“. Fehlvorstellung: Endung nach dem Besitzer (Julia sagt „amīcus mea“ – falsch, amīcus meus); noster wie bonus mit e (nein, nostra, nostrum wie pulcher).
 - `reflexivpronomen`: Die Zeigerkarte tauscht suum ↔ eius im selben Satz „Mārcus amīcum suum videt“ / „… amīcum eius videt“; der Pfeil springt vom Subjekt (Marcus) auf einen anderen (Quintus aus dem Satz davor). Deutsch heißt beides „seinen Freund“: der deutsche Pfeil ist gestrichelt und zeigt auf beide. sē/sibi wie deutsch „sich“, zeigt aufs Subjekt; sēcum „mit sich“. Fehlvorstellungen: suus richtet sich im Geschlecht nach dem Besitzer (Iūlia amīcum suam – falsch, suum); eius richtet sich nach dem Besitz (nein, eius bleibt, es ist ein Genitiv); eōrum für „ihr eigenes“ im Plural (nein, suus); „sein“ übersetzt immer suus.
 - Alle Seiten: „Bestimmen heißt alle Möglichkeiten nennen“ (wie #529) bei nōbīs, mē, eī, eae, ea, meī, sē.
 
@@ -131,9 +131,10 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Plan freigegeben, mit einer fachlichen Korrektur: nostrum ist mehrdeutig: (a) Gen. Pl. von nōs, partitiv (ūnus nostrum), (b) Form von noster. Bitte als Stolperstein mit beiden Möglichkeiten behandeln; welche gemeint ist, zeigt das Bezugswort (KNG) bzw. ein Zahlwort davor. Gleiches gilt für vestrum, ebenso nostrī. 1. ZeigerSetzen: ja, bauen. Klein halten (antippen → Prüfen → Pfeil + Regel), per Tastatur bedienbar (Wörter als Buttons, Pfeiltasten), Zustand per aria-live, 360 px. Nicht zusätzlich die Zeigerkarte derselben Seite die Lösung zeigen lassen. 2. Verben: ja, 3. Person als feste Wörter, keine Personalendungen erklären. Wo ego/tū/nōs/vōs im Nominativ stehen, die Form fest mitgeben (ego videō – ich sehe) oder nur als Ausruf/Antwort ohne Verb (Quis? – Ego!). Kein ego videt. Optional ein Satz mit Link auf den Konjugationsbaukasten. Rest bestätigt; Suchbegriffe ok (+ Latein Klasse 6). Nächster Halt: Musterseite (b).
 
 ### Answers
 
@@ -143,10 +144,10 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 - Hurdles: „Reflexiv vs. nicht-reflexiv ist der Kern: suus/sē beziehen sich aufs Subjekt, eius/eōrum auf jemand anderen („Marcus amīcum suum videt“ vs. „… amīcum eius“). Die deutsche Übersetzung „sein“ ist mehrdeutig – genau das zeigen.“ (creator)
 - Content: Ich schreibe ihn aus Karte und Quellen; „Jedes Lemma mit Längen in Wiktionary prüfen und im Content-Guide auflisten.“ (creator) Kein eigenes Material.
 - Amount: „Erste Version = nur Kapitel 1 (5-6). Zeigerkarten so anlegen, dass Kapitel 2/3 anbauen können. Höhere Stufen später als increment/<stufe>, erst nach meinem Go.“ (creator)
-- Languages: nicht gefragt; Deutsch mit lateinischen Beispielen (guess, steht in Checkpoint a zur Bestätigung).
+- Languages: Deutsch mit lateinischen Beispielen („Rest bestätigt“, creator).
 - Look and feel: fixed by the archetype.
 - Terms: Zeigerkarte, Pfeil, Bezugswort, Fürwort (Pronomen) (creator); Stamm, Endung, Regal aus #529 (creator: „dieselbe Bildsprache“).
-- Finding the app: nicht beantwortet; Annahme „Latein Pronomen, is ea id, suus eius, Reflexivpronomen Übungen“ (guess, in Checkpoint a gefragt).
+- Finding the app: „Suchbegriffe ok (+ „Latein Klasse 6“)“ (creator) – Latein Pronomen, is ea id, suus eius, Reflexivpronomen, Latein Klasse 6.
 
 ## Plan
 
@@ -157,20 +158,21 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Plan freigegeben, mit Korrektur nostrum mehrdeutig (Gen. Pl. von nōs oder Form von noster), ebenso vestrum, nostrī. ZeigerSetzen: ja, bauen, klein halten. Verben: ja, 3. Person als feste Wörter; Nominativ ego/tū nur mit fester Form (ego videō) oder als Ausruf. Rest bestätigt. Nächster Halt: Musterseite (b).
 
 ### Content method
 
@@ -195,9 +197,9 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 
 **Pro Seite (Einstieg · Wechsel · Belohnung · Geschichte; Übungen leicht → schwer).**
 0. `das-brauchst-du` (recap): „Kannst du das schon?“ Fall/Zahl/Geschlecht, Stamm + Endung, Endungen a- und o-Fach kurz, bonus/bona/bonum (KNG); Link zum Deklinationsbaukasten. 1 Übung (`single-choice`: Welche Form passt zu amīca – bona/bonus/bonum?). Geschichte: Marcus findet eine Wachstafel von Julia.
-1. `personalpronomen`: Einstieg Wachstafel Julias auf Deutsch: „Ich vermisse dich!“ – Wer ist „ich“, wer „du“? (Antwort: Julia und Marcus – Grund: Zeiger zeigen auf den Schreiber). Erklärung Zeigerkarte (Schreiber wechselt), Tabellen ego/tū (Sg.) und nōs/vōs (Pl.), mēcum. Merke: nostrum/vestrum „von uns/euch“; Ablativ mē, tē, nōbīs. Wörter: videt, amat, vocat, exspectat, cum, et, Mārcus, Iūlia. Übungen: matching Form ↔ deutsch; table nōs/vōs; choice Lücke (Mārcus [tē] exspectat); multiple-choice nōbīs/mē alle Möglichkeiten; write „mit mir/mit euch“ → mēcum/vōbīscum; ZeigerSetzen (wer ist ego?). Belohnung: „Du kannst Julias Brief lesen.“ Weiter: Der Hund ist weg – wer ist „er“?
+1. `personalpronomen`: Einstieg Wachstafel Julias auf Deutsch: „Ich vermisse dich!“ – Wer ist „ich“, wer „du“? (Antwort: Julia und Marcus – Grund: Zeiger zeigen auf den Schreiber). Erklärung Zeigerkarte (Schreiber wechselt), Tabellen ego/tū (Sg.) und nōs/vōs (Pl.), mēcum. Merke: zwei Genitive, nostrī (memoria nostrī „die Erinnerung an uns“) und nostrum (ūnus nostrum „einer von uns“), ebenso vestrī/vestrum; Ablativ mē, tē, nōbīs. Wörter: videt, amat, vocat, exspectat, cum, et, Mārcus, Iūlia. Übungen: matching Form ↔ deutsch; table nōs/vōs; choice Lücke (Mārcus [tē] exspectat); multiple-choice nōbīs/mē alle Möglichkeiten; write „mit mir/mit euch“ → mēcum/vōbīscum; ZeigerSetzen (wer ist ego?). Belohnung: „Du kannst Julias Brief lesen.“ Weiter: Der Hund ist weg – wer ist „er“?
 2. `is-ea-id`: Einstieg deutscher Satz „Marcus sucht den Hund. Er ruft ihn.“ – Auf wen zeigt „ihn“? Erklärung Zeigerkarte (eum/eam/id wechseln mit dem Bezugswort), Regel Geschlecht+Zahl vom Bezugswort, Fall aus dem eigenen Satz; Tabellen Sg./Pl.; is mit Nomen = „dieser“. Merke: nach dem lateinischen Geschlecht wählen, deutsch frei übersetzen (via f. … eam → „ihn“, der Weg); eī doppelt. Wörter: catulus, via, templum, forum, vīlla, servus, quaerit, intrat. Übungen: ZeigerSetzen; choice Lücken (Eum/Eam/Id); matching Form ↔ Bestimmung; true-false „id übersetzt man immer mit es“ (hint templum); multiple-choice eī alle Möglichkeiten; write übersetzen „ea puella“ → „dieses Mädchen“ / „eius“ → „sein/ihr“ (single-choice). Belohnung: „Du findest jedes er, sie, es.“ Weiter: Wem gehört der Hund?
-3. `possessivpronomen`: Einstieg Julias Antwort „Mein Hund? Nein, das ist dein Hund!“ – meus oder mea für „mein Hund (catulus m.)“? Erklärung Zeigerkarte mit zwei Pfeilen (Besitzer, KNG), Tabellen meus Sg./Pl. (m. · f. · n.), noster wie pulcher, Vok. mī. Wörter: amīca, liber, epistula, tabula, fīlia, equus. Übungen: matching Besitzer ↔ Possessiv; choice KNG-Lücken; table tuus (f.); write cue (noster · amīca · Akk. Sg.); multiple-choice meī alle Möglichkeiten; true-false „Julia sagt amīcus mea“. Belohnung: „Du weißt, wem was gehört.“ Weiter: „sein“ – aber wessen?
+3. `possessivpronomen`: Einstieg Julias Antwort „Mein Hund? Nein, das ist dein Hund!“ – meus oder mea für „mein Hund (catulus m.)“? Erklärung Zeigerkarte mit zwei Pfeilen (Besitzer, KNG), Tabellen meus Sg./Pl. (m. · f. · n.), noster wie pulcher, Vok. mī. Wörter: amīca, liber, epistula, tabula, fīlia, equus. Übungen: matching Besitzer ↔ Possessiv; choice KNG-Lücken; table tuus (f.); write cue (noster · amīca · Akk. Sg.); multiple-choice nostrum und meī alle Möglichkeiten (Gen. von nōs/ego oder Form von noster/meus); true-false „Julia sagt amīcus mea“. Belohnung: „Du weißt, wem was gehört.“ Weiter: „sein“ – aber wessen?
 4. `reflexivpronomen`: Einstieg zwei deutsche Sätze „Quintus ist bei Marcus. Marcus füttert seinen Hund.“ – Wessen Hund? (nicht sicher: beides möglich). Erklärung Zeigerkarte suum ↔ eius; sē/sibi = sich; sēcum; Tabelle suī/sibi/sē; eius/eōrum/eārum bleiben unverändert. Merke: suus → Subjekt, eius → ein anderer; suus richtet sich nach dem Besitz. Wörter: Quīntus, Cornēlia, līberī, equus, cēna, nōn, dat, laudat, dēfendit. Übungen: single-choice Übersetzung; ZeigerSetzen (suam/eius); choice Lücke nach Bedeutung (Julia sieht ihre eigene Freundin → suam); matching Satz ↔ Bedeutung; write sēcum/sē; true-false „suus richtet sich nach dem Besitzer“. Rückblick des Kapitels: Bild „Deine Zeigerkarten nach Kapitel 1“, Ausblick auf hic/ille (Kap. 2).
 
 **Wortschatz.** Erklärwörter je Seite ≠ Übungswörter derselben Seite; jedes Wort vorher im Wortblock mit Bedeutung (Nomen mit Genitiv und Genus wie #529, Verben als 3. Person Sg. mit Bedeutung „er/sie sieht“). Gleiche Bedeutung wie in #529, wo das Wort dort vorkommt.
@@ -218,7 +220,7 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
@@ -229,11 +231,16 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite is-ea-id: Zeigerkarte und ZeigerSetzen (Vue, Logik, Tests), Wachstafel-SVG, Seite mit Einstieg, Erklärung, Merke, Wortblock, mind. 5 Übungen; zeigt das ganze Muster einer Seite
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Wiederholungsseite das-brauchst-du (recap der vier #529-Bausteine, Link auf den Deklinationsbaukasten); zeigt den Einstieg ins Kapitel
+- [ ] Seite personalpronomen (ego, tū, nōs, vōs, mēcum …); zeigt Zeigerkarte mit wechselndem Schreiber
+- [ ] Seite possessivpronomen (meus … vester, Vok. mī, Stolperstein nostrum/nostrī); zeigt Zeigerkarte mit zwei Pfeilen
+- [ ] Seite reflexivpronomen (sē, sibi, sēcum, suus vs. eius/eōrum) und Rückblick-SVG Deine Zeigerkarten; zeigt suum ↔ eius
+<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
