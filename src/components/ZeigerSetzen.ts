@@ -105,7 +105,7 @@ export function satz(task: Aufgabe): string {
 export function describe(task: Aufgabe, props: Props, _lang: string): { task: string; solution: string } {
   return {
     task: `${frage(task, props)} ${satz(task)}`,
-    solution: `${task.woerter[task.pronomen] ?? ""} zeigt auf ${wortVon(task, task.ziel)}. ${task.deutsch}`,
+    solution: `${task.woerter[task.pronomen] ?? ""} zeigt auf ${task.ziel === -1 ? `das Schild „${task.schild ?? ""}“` : wortVon(task, task.ziel)}. ${task.deutsch}`,
   };
 }
 

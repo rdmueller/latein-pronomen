@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: latein-pronomen, first version
@@ -238,7 +238,7 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
       change: change the pattern first.
       Creator: Musterseite is/ea/id: Ja, freigegeben – mit einer Korrektur, dann die übrigen Seiten nach diesem Muster. Fehler in is-zeiger: „Mārcus viās et templa videt. Ea intrat.“ geht nicht; ersetzen durch „… Ea laudat.“ → templa. Bitte alle Sätze der App einmal auf Subjekt–Prädikat-Kongruenz prüfen und das als Prüfpunkt in den Brief des Fachprüfers aufnehmen. Nächster Halt: Veröffentlichen (c).
 - [x] Wiederholungsseite das-brauchst-du (recap der vier #529-Bausteine, Link auf den Deklinationsbaukasten); zeigt den Einstieg ins Kapitel
-- [ ] Seite personalpronomen (ego, tū, nōs, vōs, mēcum …); zeigt Zeigerkarte mit wechselndem Schreiber
+- [x] Seite personalpronomen (ego, tū, nōs, vōs, mēcum …); zeigt Zeigerkarte mit wechselndem Schreiber
 - [ ] Seite possessivpronomen (meus … vester, Vok. mī, Stolperstein nostrum/nostrī); zeigt Zeigerkarte mit zwei Pfeilen
 - [ ] Seite reflexivpronomen (sē, sibi, sēcum, suus vs. eius/eōrum) und Rückblick-SVG Deine Zeigerkarten; zeigt suum ↔ eius
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->

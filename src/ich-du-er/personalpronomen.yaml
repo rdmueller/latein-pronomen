@@ -1,0 +1,322 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Ich und du: ego, tū, nōs, vōs"
+description: "ego, tū, nōs und vōs zeigen auf Personen: alle Fälle erkennen und übersetzen."
+competencies: [personalpronomen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Julia schreibt Marcus
+    blocks:
+      - type: text
+        text: >-
+          Marcus (12) und seine Cousine Julia (11) wohnen in Rom. Sie schreiben sich Briefe auf Wachstafeln. Die
+          beiden sind erfunden. Nach dieser Seite kannst du ego, tū, nōs und vōs in allen Fällen erkennen und
+          übersetzen.
+      - type: figure
+        image: images/tafel-brief.svg
+        alt: "Eine Wachstafel mit dem Text: Lieber Marcus, ich warte auf dich! Kommst du mit mir zum Markt? Deine Julia"
+        caption: Julias Brief an Marcus.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: "Marcus schreibt zurück: „Ja, ich komme mit dir!“"
+      - type: single-choice
+        id: pers-einstieg
+        text: "Auf wen zeigt „ich“ in Marcus’ Antwort?"
+        options:
+          - text: auf Julia
+            correct: false
+            info: "In Julias Brief zeigt „ich“ auf Julia. Jetzt schreibt aber jemand anderes."
+          - text: auf Marcus
+            correct: true
+            info: "Marcus schreibt die Antwort. „ich“ zeigt immer auf den, der schreibt."
+          - text: auf beide
+            correct: false
+            info: "Für beide zusammen stünde „wir“."
+        explanation: "„ich“ zeigt auf den, der gerade schreibt oder spricht. Wechselt der Schreiber, zeigt es auf jemand anderen."
+  - type: section
+    id: erklaerung
+    title: Zeiger auf Personen
+    blocks:
+      - type: text
+        text: >-
+          Ein Fürwort (Pronomen) steht für eine Person oder Sache. ego (ich) und tū (du) zeigen nicht auf ein Wort im
+          Satz, sondern auf Personen: ego auf den, der schreibt; tū auf den, an den er schreibt. Die Zeigerkarte zeigt
+          diese Person auf einem Schild über dem Satz. Drück auf **Anderes Pronomen ▶**.
+      - type: vue-component
+        component: Zeigerkarte
+        props:
+          texte:
+            weiter: Anderes Pronomen ▶
+            stand: "Satz {n} von {m}"
+            deutsch: "Deutsch:"
+          varianten:
+            - schild: "schreibt: Julia"
+              woerter: [Ego, tibi, epistulam, dō.]
+              pronomen: 0
+              stamm: 3
+              ziel: -1
+              deutsch: Ich gebe dir einen Brief. (dō – ich gebe)
+              satz: "Ego zeigt auf Julia, denn sie schreibt."
+            - schild: "schreibt: Marcus"
+              woerter: [Ego, tibi, epistulam, dō.]
+              pronomen: 0
+              stamm: 3
+              ziel: -1
+              deutsch: Ich gebe dir einen Brief.
+              satz: "Derselbe Satz, aber jetzt schreibt Marcus: ego zeigt auf Marcus."
+            - schild: "Brief an: Marcus"
+              woerter: [Ego, tibi, epistulam, dō.]
+              pronomen: 1
+              stamm: 4
+              ziel: -1
+              deutsch: Ich gebe dir einen Brief.
+              satz: "tibi (dir) zeigt auf Marcus, an den der Brief geht. tibi ist Dativ (wem?)."
+            - schild: "schreiben: Julia und Cornelia"
+              woerter: [Mārcus, nōs, videt.]
+              pronomen: 1
+              stamm: 3
+              ziel: -1
+              deutsch: Marcus sieht uns.
+              satz: "nōs (uns) zeigt auf Julia und ihre Freundin Cornelia. nōs ist hier Akkusativ (wen?)."
+        nojs: |
+          Eine Zeigerkarte mit vier Sätzen. Ein Schild über dem Satz nennt die Person, auf die das Pronomen zeigt.
+
+          - Julia schreibt: *Ego tibi epistulam dō.* – Ich gebe dir einen Brief. Ego zeigt auf Julia.
+          - Marcus schreibt denselben Satz: Ego zeigt jetzt auf Marcus.
+          - Der Brief geht an Marcus: tibi (dir, Dativ) zeigt auf Marcus.
+          - Julia und Cornelia schreiben: *Mārcus nōs videt.* – Marcus sieht uns. nōs zeigt auf Julia und Cornelia.
+      - type: table
+        caption: ich und du – Singular
+        header: [Fall, "ego · tū"]
+        rows:
+          - [Nom., "ego (ich) · tū (du)"]
+          - [Gen., "meī (meiner) · tuī (deiner)"]
+          - [Dat., "mihi (mir) · tibi (dir)"]
+          - [Akk., "mē (mich) · tē (dich)"]
+          - [Abl., "mē · tē; mēcum (mit mir) · tēcum"]
+          - [Vok., "– · tū (du!)"]
+      - type: table
+        caption: wir und ihr – Plural
+        header: [Fall, "nōs · vōs"]
+        rows:
+          - [Nom., "nōs (wir) · vōs (ihr)"]
+          - [Gen., "nostrī, nostrum · vestrī, vestrum"]
+          - [Dat., "nōbīs (uns) · vōbīs (euch)"]
+          - [Akk., "nōs (uns) · vōs (euch)"]
+          - [Abl., "nōbīs · vōbīs; nōbīscum · vōbīscum"]
+          - [Vok., "– · vōs (ihr!)"]
+      - type: text
+        text: >-
+          cum (mit) hängt sich hinten an: mēcum heißt „mit mir“. Die Verben auf dieser Seite stehen in der Form für
+          „er, sie“ (videt – er/sie sieht). Wie Verben ihre Formen bilden, übst du im
+          [Konjugationsbaukasten](https://rdmueller.github.io/latein-konjugation/).
+  - type: section
+    id: merke
+    title: Darauf musst du achten
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              nōs und vōs haben je zwei Genitive. nostrī: memoria nostrī – die Erinnerung an uns. nostrum: ūnus
+              nostrum – einer von uns (ūnus: einer). Ebenso vestrī und vestrum.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du: c wie k (vocat – „wokat“), v wie w (vōs – „wōs“), qu wie kw (quis – „kwis“). Ein Strich
+          über einem Vokal heißt: lang sprechen. Bei mihi und tibi ist das letzte i kurz.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: exspectat
+            source: er/sie wartet auf, erwartet
+          - target: vocat
+            source: er/sie ruft
+          - target: laudat
+            source: er/sie lobt
+          - target: dat
+            source: er/sie gibt
+          - target: dōnum
+            forms: [dōnī]
+            gender: n
+            source: Geschenk
+          - target: Quīntus
+            source: Quintus (Marcus’ Freund); Anrede Quīnte!
+          - target: quis?
+            source: wer?
+          - target: cum
+            source: mit
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: ZeigerSetzen
+        id: pers-zeiger
+        props:
+          texte:
+            frage: "Auf wen zeigt {pronomen}? Tippe das Wort oder das Schild an."
+            tastatur: "Mit der Tastatur: Tab, dann Pfeiltasten und Enter."
+            gewaehlt: "Gewählt: {wort}"
+            keine: Noch nichts gewählt.
+            ohne: Tippe erst ein Wort oder das Schild an.
+          tasks:
+            - schild: "schreibt: Marcus"
+              woerter: [Iūlia, mē, exspectat.]
+              pronomen: 1
+              stamm: 2
+              ziel: -1
+              falsch:
+                - index: 0
+                  message: "Iūlia ist die, die wartet. mē (mich) zeigt auf den, der schreibt."
+              regel: "mē (mich) zeigt auf den, der schreibt."
+              deutsch: Julia wartet auf mich (Marcus).
+            - woerter: ["Quīnte,", Iūlia, tē, vocat.]
+              pronomen: 2
+              stamm: 2
+              ziel: 0
+              falsch:
+                - index: 1
+                  message: "Iūlia ruft. tē (dich) zeigt auf den, der angeredet wird. Achte auf die Anrede."
+              regel: "tē (dich) zeigt auf den, der angeredet wird."
+              deutsch: Quintus, Julia ruft dich.
+            - schild: "schreiben: Julia und Cornelia"
+              woerter: [Quīntus, nōs, laudat.]
+              pronomen: 1
+              stamm: 3
+              ziel: -1
+              falsch:
+                - index: 0
+                  message: "Quīntus lobt. nōs (uns) zeigt auf die, die schreiben."
+              regel: "nōs (uns) zeigt auf die, die schreiben."
+              deutsch: Quintus lobt uns (Julia und Cornelia).
+            - schild: "Brief an: Quintus"
+              woerter: [Mārcus, tibi, dōnum, dat.]
+              pronomen: 1
+              stamm: 4
+              ziel: -1
+              falsch:
+                - index: 0
+                  message: "Mārcus gibt etwas. tibi (dir) zeigt auf den, an den der Brief geht."
+              regel: "tibi (dir) zeigt auf den, an den der Brief geht."
+              deutsch: Marcus gibt dir (Quintus) ein Geschenk.
+        examples:
+          accepted:
+            - { answer: -1, seed: 1 }
+            - { answer: 0, seed: 2 }
+          rejected:
+            - { answer: 0, seed: 1 }
+            - { answer: 1, seed: 2 }
+      - type: matching
+        id: pers-zuordnen
+        text: Ordne jeder lateinischen Form die deutsche Bedeutung zu.
+        pairs:
+          - left: mihi
+            right: mir
+          - left: tē
+            right: dich
+          - left: vōs
+            right: ihr
+          - left: tuī
+            right: deiner
+          - left: nōbīscum
+            right: mit uns
+        distractors: [mich, euer]
+        explanation: mihi ist Dativ (wem?), tē Akkusativ (wen?), tuī Genitiv. Bei nōbīscum hängt cum hinten an.
+      - type: multiple-choice
+        id: pers-alle
+        text: "Bestimme die Form mē. Kreuze alle Möglichkeiten an."
+        options:
+          - text: Akk. Sg.
+            correct: true
+            info: "Richtig: mē heißt „mich“, wie tē „dich“."
+          - text: Dat. Sg.
+            correct: false
+            info: "Der Dativ heißt mihi (mir)."
+          - text: Abl. Sg.
+            correct: true
+            info: "Richtig: Auch der Ablativ heißt mē, zum Beispiel in mēcum."
+          - text: Nom. Sg.
+            correct: false
+            info: "Der Nominativ heißt ego (ich)."
+        explanation: mē ist Akkusativ oder Ablativ. Welcher Fall gemeint ist, zeigt der Satz.
+      - type: language-task
+        id: pers-waehlen
+        task: Wähle die passende Form. Frag nach dem Fall.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Julia wartet auf mich.
+            target: "Iūlia [mē] exspectat."
+            distractors: [[mihi, ego]]
+            mistakes:
+              - answer: mihi
+                message: "mihi ist Dativ (wem?). Frag hier: Wen erwartet Julia? Dann brauchst du den Akkusativ."
+          - source: Marcus gibt euch ein Geschenk.
+            target: "Mārcus [vōbīs] dōnum dat."
+            distractors: [[vōs, vestrī]]
+            mistakes:
+              - answer: vōs
+                message: "vōs ist Nominativ oder Akkusativ. Frag hier: Wem gibt Marcus etwas? Dann brauchst du den Dativ."
+          - source: Wer lobt dich?
+            target: "Quis [tē] laudat?"
+            distractors: [[tū, tibi]]
+            mistakes:
+              - answer: tū
+                message: "tū ist Nominativ (wer?). Wer lobt, ist quis. Frag: Wen lobt er?"
+      - type: language-task
+        id: pers-tabelle
+        task: Schreib die lateinische Form. Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: Deutsch → Latein
+          header: [Deutsch, Latein]
+          rows:
+            - [dir (wem?), "[tibi]"]
+            - [uns (wen?), "[nōs]"]
+            - [euch (wem?), "[vōbīs]"]
+            - [ich, "[ego]"]
+            - [mit dir, "[tēcum]"]
+            - [meiner (Gen.), "[meī]"]
+        hint: Frag zuerst nach dem Fall. Bei „mit“ hängt cum hinten an.
+        explanation: dir = tibi (Dat.), uns = nōs (Akk.), euch = vōbīs (Dat.), ich = ego, mit dir = tēcum, meiner = meī (Gen.).
+      - type: language-task
+        id: pers-bilden
+        task: Übersetze ins Lateinische. Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - source: mit mir
+            target: mēcum
+            mistakes:
+              - answer: cum mē
+                message: "Bei ego, tū, nōs, vōs hängt cum hinten an, wie in tēcum."
+          - source: mit euch
+            target: vōbīscum
+            mistakes:
+              - answer: cum vōbīs
+                message: "cum hängt hinten an, wie in nōbīscum."
+              - answer: voscum
+                message: "Nach cum steht der Ablativ: nicht vōs, sondern die Form auf -īs."
+      - type: true-false
+        id: pers-wahr
+        text: "Quīntus mihi dōnum dat. – Hier heißt mihi „mich“."
+        answer: false
+        hint: "Frag: Wem gibt Quintus ein Geschenk?"
+        explanation: "mihi ist Dativ (wem?) und heißt „mir“: Quintus gibt mir ein Geschenk. „mich“ hieße mē."
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: >-
+          Du findest, auf wen ego, tū, nōs und vōs zeigen, und kennst alle ihre Fälle. Doch dann schreibt Marcus:
+          „Mein Hund ist weg! Ich suche ihn überall.“ Auf wen zeigt „ihn“? Das klärt die nächste Seite: is, ea, id.
