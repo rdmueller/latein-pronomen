@@ -25,15 +25,72 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen als Zeiger kennen: Jedes Pronomen ist ein Pfeil auf sein Bezugswort. Sie bestimmen die Formen von ego, tū, nōs, vōs, is, ea, id, meus … vester, suus und sē, ordnen jedem Pronomen sein Bezugswort zu und unterscheiden „sein eigenes“ (suus) von „das eines anderen“ (eius).
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp explainer: Jede Seite muss erst zeigen, worauf ein Pronomen zeigt (Bild + Erklärung), dann üben; der Creator gibt explainer vor (lernapps/apps#530). quiz fällt weg, weil jede Seite erst erklären muss; interactive fällt weg, weil kein Spiel und kein Drill gefragt ist.
+- Strang-App `latein/formenlehre`; erste Version nur Kapitel 1 (5-6); Kapitel 2 und 3 (7-8) später als `increment/7-8`, erst nach Go des Creators (creator).
+- Sprache: nur Deutsch, lateinische Beispiele (guess: die Kurzregeln aller Latein-Apps setzen deutsche Texte voraus).
+- Bild der App: die Zeigerkarte, ein Vue-Baustein `Zeigerkarte` (kein Übungsbaustein): ein lateinischer Satz (oder zwei), das Pronomen hervorgehoben, ein Pfeil auf sein Bezugswort, darunter der deutsche Satz mit demselben Pfeil. Kein eingebauter Block zeichnet einen Pfeil zwischen Wörtern und lässt Lernende das Pronomen tauschen (suum ↔ eius) und sehen, wie der Pfeil springt (guess, Frage an den Creator).
+- Übungsbaustein `ZeigerSetzen`: Lernende tippen im Satz das Bezugswort des markierten Pronomens an; nach „Prüfen“ erscheint der Pfeil; die Meldung nennt die Regel (Genus/Numerus passt nicht; suus zeigt aufs Subjekt). Er übt genau das „Zuordnen“ der Leitidee (guess, Frage an den Creator; Rückfall: `single-choice` „Worauf zeigt …?“).
+- Stamm und Endung wie im Deklinationsbaukasten #529: Stamm mit voller Linie, Endung gestrichelt (me|us, e|am, nostr|a) in Zeigerkarte und Tabellen-Hinweisen; Verweis auf das Regal mit Link (guess).
+- Geschichte: zwei erfundene Kinder in Rom schreiben sich Briefe auf Wachstafeln – Marcus (12) und seine Cousine Julia (11). Briefe brauchen ich, du, mein, dein von selbst. Ein junger Hund (catulus, o-Deklination) läuft weg und taucht wieder auf (guess).
+- Verben nur in der 3. Person (videt, amat, vocat, laudat, dat, quaerit …) als feste Wörter mit Bedeutung im Wortblock; keine Personalendungen erklären. So fehlen keine Voraussetzungen (personalendungen ist keine Voraussetzung der Karte) (guess, Frage an den Creator).
+- Tabellen bei 360 px zwei Spalten: Fall | Form; bei is/ea/id und den Possessiva steht in einer Zelle „m. · f. · n.“ (eum · eam · id); Singular und Plural getrennt, alle sechs Fälle, Vokativ mit „–“ wo es keinen gibt (guess).
+- Schreibweise: ego, mihi, tibi, sibi ohne Längenzeichen am Ende (Wiktionary: egō̆, mihī̆ = schwankend; Schulbücher schreiben ego, mihi) (guess).
+- Kein `scope`: keine `open-task`, kein Material des Creators (guess).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Strang und Kompetenzen
+
+- Strang `latein/formenlehre` (map/latein.yaml, `explainerFocus: competency`, hier als Strang-App). Alle vier Kompetenzen von Kapitel 1 sind Lücken (`practisedBy` leer, latein.json geöffnet 2026-11-30).
+- Kapitel 1 `ich-du-er` „Ich, du, er und mein, dein, sein“ (5-6), Reihenfolge nach `place.step`:
+  0. Wiederholung „Das brauchst du hier“ – `recap: [latein/kasus-numerus-genus, latein/a-deklination, latein/o-deklination, latein/adjektive-a-o-deklination]`. Gegen die Karte geprüft: personalpronomen braucht kasus-numerus-genus, is-ea-id braucht a- und o-Deklination, possessivpronomen braucht adjektive-a-o-deklination; nichts sonst kommt von außen. Geübt im Deklinationsbaukasten (https://rdmueller.github.io/latein-deklination/), den die Seite verlinkt.
+  1. `personalpronomen` (Schritt 3, öffnet 4): „Ich kann die Personalpronomen ego, tu, nos und vos in allen Kasus erkennen und übersetzen.“
+  2. `is-ea-id` (Schritt 4, öffnet 2): „Ich kann das Pronomen is, ea, id in allen Formen erkennen und je nach Satz mit „er, sie, es“ oder „dieser“ übersetzen.“
+  3. `possessivpronomen` (Schritt 5, öffnet 3): „Ich kann die Possessivpronomen meus, tuus, noster und vester erkennen und dem Bezugswort zuordnen.“
+  4. `reflexivpronomen` (Schritt 6, öffnet 2): „Ich kann die Reflexivpronomen se, sibi und suus erkennen und richtig übersetzen.“ Braucht laut Karte nur possessivpronomen; der Gegensatz zu eius nutzt is-ea-id von Seite 2.
+- Später: Kap. 2 `dieser-jener` (7-8): `demonstrativpronomen`, `ipse-und-idem`; Kap. 3 `welcher-wer` (7-8): `relativpronomen`, `interrogativpronomen`, `indefinitpronomen`. Die Zeigerkarte kann dafür schon Nähe/Ferne (hic/ille) und Satzgrenzen (Relativum) zeigen; gebaut wird nur, was Kapitel 1 braucht.
+
+### Wie Lernende hinkommen und welche Fehlvorstellung das Feedback fängt
+
+- `personalpronomen`: Sie lesen zwei Wachstafeln: In Julias Brief zeigt ego auf Julia, in Marcus’ Antwort auf Marcus. Sie leiten ab: ego/tū zeigen auf den Sprecher und den Angesprochenen, nicht auf ein Wort im Satz. Formen über die Fragen der Fälle (mihi = mir, wem?), Gen. meī „meiner“; mēcum „mit mir“ (cum hängt hinten an). Fehlvorstellungen: nostrum heißt „unser“ (nein: „von uns“, Gen.; das „unser“ kommt erst auf Seite 3 – Feedback sagt nur „Genitiv: von uns“); nōbīs nur Dativ (auch Ablativ); mē nur Akkusativ (auch Ablativ); „cum mē“ statt mēcum.
+- `is-ea-id`: Zwei Sätze, der Pfeil von eam zurück auf amīcam. Sie leiten ab: Geschlecht und Zahl kommen vom Bezugswort, der Fall aus dem eigenen Satz. Mit Nomen (ea puella) heißt es „dieses Mädchen“. Fehlvorstellungen: nach deutschem Geschlecht übersetzen (templum n. → id, deutsch „ihn“, weil „der Tempel“; via f. → eam, deutsch „ihn“, „der Weg“); eius = „sein“ immer männlich (auch „ihr“); eī nur Dativ (auch Nom. Pl. m.); ea nur „sie“ Sg. f. (auch Nom./Akk. Pl. n.).
+- `possessivpronomen`: Zwei Pfeile: einer zeigt auf den Besitzer (meus → ich, der Sprecher), einer verbindet meus mit seinem Nomen (KNG wie bonus). Sie leiten ab: Wer besitzt, sagt der Stamm (me-, tu-, nostr-, vestr-); die Endung richtet sich nach dem Besitz. Vokativ mī („Mī Mārce!“). Fehlvorstellung: Endung nach dem Besitzer (Julia sagt „amīcus mea“ – falsch, amīcus meus); noster wie bonus mit e (nein, nostra, nostrum wie pulcher).
+- `reflexivpronomen`: Die Zeigerkarte tauscht suum ↔ eius im selben Satz „Mārcus amīcum suum videt“ / „… amīcum eius videt“; der Pfeil springt vom Subjekt (Marcus) auf einen anderen (Quintus aus dem Satz davor). Deutsch heißt beides „seinen Freund“: der deutsche Pfeil ist gestrichelt und zeigt auf beide. sē/sibi wie deutsch „sich“, zeigt aufs Subjekt; sēcum „mit sich“. Fehlvorstellungen: suus richtet sich im Geschlecht nach dem Besitzer (Iūlia amīcum suam – falsch, suum); eius richtet sich nach dem Besitz (nein, eius bleibt, es ist ein Genitiv); eōrum für „ihr eigenes“ im Plural (nein, suus); „sein“ übersetzt immer suus.
+- Alle Seiten: „Bestimmen heißt alle Möglichkeiten nennen“ (wie #529) bei nōbīs, mē, eī, eae, ea, meī, sē.
+
+### Üben (Muster)
+
+- Einen Grundwortschatz Latein gibt es neben der Karte nicht: `https://lernapps.net/apps/map/latein/grundwortschatz/` antwortet 404. Die Wörter kommen aus dem Wortschatz des 1. Lernjahrs, den #529 schon nutzt (amīcus, puella, servus, dominus, fīlius …), jedes mit Längen aus Wiktionary.
+- Kein Hören und Sprechen (keine Stimme für Latein); Aussprache als Text vor dem Wortblock.
+- Arten wechseln: Zuordnen (`matching`), Formentabelle (`language-task` `table`), Form wählen (`choice`), Form bilden/übersetzen (`write` mit `cue`), alle Möglichkeiten (`multiple-choice`), wahr/falsch mit `hint`, Bezugswort finden (`ZeigerSetzen` oder `single-choice`), Übersetzung wählen (`single-choice`).
+
+### Umfang
+
+- Drin (Version 1): ego, tū, nōs, vōs in allen Fällen (meī/tuī, nostrī/nostrum, vestrī/vestrum; mēcum, tēcum, nōbīscum, vōbīscum); is, ea, id in allen Formen (Pl. eī/iī, eīs/iīs als gleichwertig); meus, tuus, noster, vester wie Adjektive (KNG, Vok. mī); sē, sibi, suī, sēcum; suus, sua, suum; eius/eōrum/eārum als nicht-reflexiver Gegensatz. Übersetzung von is „er/sie/es“ oder „dieser“.
+- Draußen: Reflexivum im AcI und indirekt reflexiv (#534); hic, ille, iste, ipse, idem (Kap. 2); qui, quis, aliquis (Kap. 3); Relativ- und Fragesätze (#532); Deklination der Nomen (#529, nur Wiederholung). Formen mēmē/tētē/sēsē, mīs, ī (Pl. von is) bleiben weg.
+- Wortschatz: ca. 35 Wörter, nur Nomen der a- und o-Deklination (die Wiederholung deckt nur diese ab), alle mit Makrons nach Wiktionary, jedes mit Bedeutung in einem Wortblock vor den Übungen.
+- Sprache: Deutsch (Erklärungen), lateinische Beispiele.
+
+### Seiten
+
+| Seite | Datei | Kompetenz / recap | Voraussetzungen, die die App nicht übt |
+|---|---|---|---|
+| 0 Das brauchst du hier | `ich-du-er/das-brauchst-du.yaml` | recap 4 × #529 | – (sie selbst ist die Wiederholung) |
+| 1 Ich und du | `ich-du-er/personalpronomen.yaml` | `personalpronomen` | kasus-numerus-genus (Seite 0) |
+| 2 Er, sie, es | `ich-du-er/is-ea-id.yaml` | `is-ea-id` | a- und o-Deklination (Seite 0) |
+| 3 Mein, dein, unser, euer | `ich-du-er/possessivpronomen.yaml` | `possessivpronomen` | adjektive-a-o-deklination (Seite 0) |
+| 4 Sein eigenes oder seins? | `ich-du-er/reflexivpronomen.yaml` | `reflexivpronomen` | – |
+
+### Quellen
+
+- Lernlandkarte: map/latein.yaml in lernapps/apps (geklont 2026-11-30) und https://lernapps.net/apps/map/latein.json (place, opens, practisedBy).
+- Wiktionary (en), Rohtext und Formentabellen, geöffnet 2026-11-30: ego (egō̆, meī, mihī̆, mē), tū (tuī, tibī̆, tē), nōs (nostrī/nostrum, nōbīs), vōs (vestrī/vestrum, vōbīs), is (eius, eī, eum, eam, id, eō, eā; Pl. iī/eī, eae, ea, eōrum, eārum, iīs/eīs, eōs, eās), meus (Vok. mī), tuus, noster/nostr-, vester/vestr-, suus, suī (suī, sibī̆, sē), mēcum, tēcum, nōbīscum, sēcum, eius. Die übrigen Wörter (Nomen, Verben der Übungen) prüfe ich in Code vor dem Schreiben – noch nicht geprüft.
+- Deklinationsbaukasten #529 (Repo rdmueller/latein-deklination, geklont): Bildsprache Stamm/Endung, Begriffe, Wortliste und Bedeutungen, damit beide Apps dieselben Wörter gleich übersetzen.
+- Kein Lehrplan nötig (Strang-App, Reihenfolge aus der Karte).
 
 ## Explore
 
@@ -44,35 +101,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: init hat den Archetyp explainer schon gesetzt: Skills lernapps-explainer* liegen in .agents/skills, die Aufgaben des Archetyps stehen im Plan) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -80,19 +137,16 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
-
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich weiß, dass Pronomen auf Personen und Dinge zeigen oder sie ersetzen, und kann sie bestimmen und ihrem Bezugswort zuordnen.“ (creator, Bauauftrag #530)
+- Learners: „Latein ist die 2. Fremdsprache am Gymnasium; eine Stufe ist ein Drittel des Lehrgangs (5-6 = 1. und 2. Lernjahr). Reflexionssprache, keine Kommunikationssituationen.“ (creator)
+- Model and focus: „Zeigerkarten: Jedes Pronomen ist ein Pfeil auf sein Bezugswort – is/ea/id zeigt zurück, hic nah, ille fern, das Reflexivum zurück aufs Subjekt, das Relativum über die Satzgrenze. Die Formen kommen aus dem Regal des Deklinationsbaukastens #529 – nimm dieselbe Bildsprache für Stamm/Endung auf, wo es passt.“ (creator)
+- Hurdles: „Reflexiv vs. nicht-reflexiv ist der Kern: suus/sē beziehen sich aufs Subjekt, eius/eōrum auf jemand anderen („Marcus amīcum suum videt“ vs. „… amīcum eius“). Die deutsche Übersetzung „sein“ ist mehrdeutig – genau das zeigen.“ (creator)
+- Content: Ich schreibe ihn aus Karte und Quellen; „Jedes Lemma mit Längen in Wiktionary prüfen und im Content-Guide auflisten.“ (creator) Kein eigenes Material.
+- Amount: „Erste Version = nur Kapitel 1 (5-6). Zeigerkarten so anlegen, dass Kapitel 2/3 anbauen können. Höhere Stufen später als increment/<stufe>, erst nach meinem Go.“ (creator)
+- Languages: nicht gefragt; Deutsch mit lateinischen Beispielen (guess, steht in Checkpoint a zur Bestätigung).
+- Look and feel: fixed by the archetype.
+- Terms: Zeigerkarte, Pfeil, Bezugswort, Fürwort (Pronomen) (creator); Stamm, Endung, Regal aus #529 (creator: „dieselbe Bildsprache“).
+- Finding the app: nicht beantwortet; Annahme „Latein Pronomen, is ea id, suus eius, Reflexivpronomen Übungen“ (guess, in Checkpoint a gefragt).
 
 ## Plan
 
@@ -120,11 +174,37 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Aufbau.** Ein Kapitel `ich-du-er`, fünf Seiten (Wiederholung + 4 Kompetenzen, Reihenfolge wie unter Notes). Abschnitts-ids auf jeder Seite gleich: `einstieg`, `erklaerung`, `merke` (wo nötig), `woerter`, `uebung`, `rueckblick`. Titel sagen, was der Abschnitt auf der Seite tut.
+
+**Zeigerkarte (Vue `Zeigerkarte`, kein Übungsbaustein).** Eine Karte mit ein oder zwei lateinischen Sätzen als Wortkästchen; das Pronomen ist farbig umrandet (Stamm voll, Endung gestrichelt wie im Regal), ein gebogener Pfeil führt zu seinem Bezugswort. Steht das Bezugswort nicht im Satz (ego, tū), zeigt der Pfeil auf ein Namensschild über der Karte („schreibt: Julia“). Darunter der deutsche Satz mit demselben Pfeil und ein Satz in Worten („eam zeigt zurück auf amīcam: weiblich, Singular“). Knopf „Anderes Pronomen ▶“ (oder „Wer schreibt? ▶“) schaltet zwischen Varianten desselben Satzes: Lernhandlung auf Seite 1: der Schreiber wechselt, ego zeigt auf eine andere Person; Seite 2: eum/eam/id wechseln mit dem Bezugswort (Geschlecht und Zahl kommen vom Bezugswort); Seite 3: meus/mea wechseln mit dem Nomen, der Besitzer-Pfeil bleibt; Seite 4: suum ↔ eius, der Pfeil springt vom Subjekt auf eine andere Person, der deutsche Pfeil bleibt mehrdeutig (gestrichelt auf beide). Daten: Sätze und Varianten stehen im Block der Seite (Props), keine Datei. Tastatur: Knopf mit Text, Zustand per `aria-live`; der Pfeil ist zusätzlich als Satz da (nicht nur Bild). 360 px: Wörter brechen um, der Pfeil wird neu berechnet; passt er nicht, steht er als Satz. `nojs`: Satz, Pronomen, Bezugswort, deutsche Übersetzung als Text. Er zeigt nur Erklärsätze, nie einen Übungssatz. Später: Variante „nah/fern“ (hic/ille) und Pfeil über die Satzgrenze (qui) – nur als Ausblick im Content-Guide.
+
+**Übungsbaustein `ZeigerSetzen` (Vue, emittiert `answer`).** Ein Satz (oder zwei) als Wortkästchen, ein Pronomen markiert; Lernende tippen (oder wählen mit Tab/Enter) das Wort, auf das es zeigt; für ego/tū steht ein Namensschild als wählbares Kästchen dabei. „Prüfen“ zeigt den Pfeil. `reason` nennt die Regel am Merkmal des falsch gewählten Worts: anderes Geschlecht oder andere Zahl („eam ist weiblich Singular, servum ist männlich“), Subjekt statt anderer Person bei eius, andere Person statt Subjekt bei suus/sē. Aufgaben stehen als Liste im Block (je Satz, Pronomen-Index, richtiges Wort, typische falsche Wörter mit Meldung); `generate` wählt nach Seed. Prüft: nur das gewählte Wort. Kann nicht: Übersetzungen prüfen, freie Sätze. Rückfall, falls der Creator ihn nicht will: `single-choice` „Worauf zeigt …?“ mit den Wörtern des Satzes als Optionen.
+
+**Bilder.** Je Seite eine Wachstafel als SVG im Einstieg (selbst gezeichnet, Schrift ≥ 24 bei 640 px, Namen 30, unten ≥ 50 px frei): Seite 1 Julias Brief, Seite 2 Marcus’ Nachricht über den Hund, Seite 3 Julias Antwort, Seite 4 die Nachricht mit „sein“. Sie zeigen nur den Einstiegstext, keine Lösung. Im Rückblick der Seite 4 eine Übersicht „Deine Zeigerkarten nach Kapitel 1“ (SVG: ego/tū → Sprecher/Angesprochener, is → zurück, meus → Besitzer + KNG, suus/sē → Subjekt, eius → ein anderer), jede Pfeilart in der Legende.
+
+**Muster (aus lernapps-exercise-patterns, Fremdsprachen).**
+- Formentabelle: `language-task` `table`, `form: { accents: ok }`, Spalten [Fall, Form], Singular und Plural getrennt; bei is/meus Zelle „m. · f. · n.“ nur dort, wo nicht abgefragt; abgefragt wird je Tabelle ein Geschlecht (z. B. „ea · weiblich · Singular“).
+- Form wählen: `language-task` `choice` mit `distractors` („Mārcus amīcam videt. [Eam] salūtat.“, distractors Eum, Id).
+- Form bilden / übersetzen: `write` mit `cue` („mit dir“ → tēcum; „noster · amīca · Akk. Sg.“ → nostram), `mistakes` wie Lernende schreiben (cum tē, nostrām, nosteram).
+- Alle Möglichkeiten: `multiple-choice` (nōbīs, eī, meī, sē), jede Option mit `info`, das die Regel nennt.
+- Zuordnen: `matching` (Form ↔ deutsch, Pronomen ↔ Bezugswort), rechts ≤ 35 Zeichen.
+- Wahr/falsch mit `hint` (Geschlecht vom Bezugswort, nicht vom Deutschen; suus richtet sich nach dem Besitz).
+- Bezugswort finden: `ZeigerSetzen` (oder `single-choice`).
+- Übersetzung wählen: `single-choice` („Iūlia amīcam eius videt“ → „Julia sieht seine/ihre Freundin (die eines anderen)“).
+- Keine `open-task`, kein `generated`, kein `scope`.
+
+**Pro Seite (Einstieg · Wechsel · Belohnung · Geschichte; Übungen leicht → schwer).**
+0. `das-brauchst-du` (recap): „Kannst du das schon?“ Fall/Zahl/Geschlecht, Stamm + Endung, Endungen a- und o-Fach kurz, bonus/bona/bonum (KNG); Link zum Deklinationsbaukasten. 1 Übung (`single-choice`: Welche Form passt zu amīca – bona/bonus/bonum?). Geschichte: Marcus findet eine Wachstafel von Julia.
+1. `personalpronomen`: Einstieg Wachstafel Julias auf Deutsch: „Ich vermisse dich!“ – Wer ist „ich“, wer „du“? (Antwort: Julia und Marcus – Grund: Zeiger zeigen auf den Schreiber). Erklärung Zeigerkarte (Schreiber wechselt), Tabellen ego/tū (Sg.) und nōs/vōs (Pl.), mēcum. Merke: nostrum/vestrum „von uns/euch“; Ablativ mē, tē, nōbīs. Wörter: videt, amat, vocat, exspectat, cum, et, Mārcus, Iūlia. Übungen: matching Form ↔ deutsch; table nōs/vōs; choice Lücke (Mārcus [tē] exspectat); multiple-choice nōbīs/mē alle Möglichkeiten; write „mit mir/mit euch“ → mēcum/vōbīscum; ZeigerSetzen (wer ist ego?). Belohnung: „Du kannst Julias Brief lesen.“ Weiter: Der Hund ist weg – wer ist „er“?
+2. `is-ea-id`: Einstieg deutscher Satz „Marcus sucht den Hund. Er ruft ihn.“ – Auf wen zeigt „ihn“? Erklärung Zeigerkarte (eum/eam/id wechseln mit dem Bezugswort), Regel Geschlecht+Zahl vom Bezugswort, Fall aus dem eigenen Satz; Tabellen Sg./Pl.; is mit Nomen = „dieser“. Merke: nach dem lateinischen Geschlecht wählen, deutsch frei übersetzen (via f. … eam → „ihn“, der Weg); eī doppelt. Wörter: catulus, via, templum, forum, vīlla, servus, quaerit, intrat. Übungen: ZeigerSetzen; choice Lücken (Eum/Eam/Id); matching Form ↔ Bestimmung; true-false „id übersetzt man immer mit es“ (hint templum); multiple-choice eī alle Möglichkeiten; write übersetzen „ea puella“ → „dieses Mädchen“ / „eius“ → „sein/ihr“ (single-choice). Belohnung: „Du findest jedes er, sie, es.“ Weiter: Wem gehört der Hund?
+3. `possessivpronomen`: Einstieg Julias Antwort „Mein Hund? Nein, das ist dein Hund!“ – meus oder mea für „mein Hund (catulus m.)“? Erklärung Zeigerkarte mit zwei Pfeilen (Besitzer, KNG), Tabellen meus Sg./Pl. (m. · f. · n.), noster wie pulcher, Vok. mī. Wörter: amīca, liber, epistula, tabula, fīlia, equus. Übungen: matching Besitzer ↔ Possessiv; choice KNG-Lücken; table tuus (f.); write cue (noster · amīca · Akk. Sg.); multiple-choice meī alle Möglichkeiten; true-false „Julia sagt amīcus mea“. Belohnung: „Du weißt, wem was gehört.“ Weiter: „sein“ – aber wessen?
+4. `reflexivpronomen`: Einstieg zwei deutsche Sätze „Quintus ist bei Marcus. Marcus füttert seinen Hund.“ – Wessen Hund? (nicht sicher: beides möglich). Erklärung Zeigerkarte suum ↔ eius; sē/sibi = sich; sēcum; Tabelle suī/sibi/sē; eius/eōrum/eārum bleiben unverändert. Merke: suus → Subjekt, eius → ein anderer; suus richtet sich nach dem Besitz. Wörter: Quīntus, Cornēlia, līberī, equus, cēna, nōn, dat, laudat, dēfendit. Übungen: single-choice Übersetzung; ZeigerSetzen (suam/eius); choice Lücke nach Bedeutung (Julia sieht ihre eigene Freundin → suam); matching Satz ↔ Bedeutung; write sēcum/sē; true-false „suus richtet sich nach dem Besitzer“. Rückblick des Kapitels: Bild „Deine Zeigerkarten nach Kapitel 1“, Ausblick auf hic/ille (Kap. 2).
+
+**Wortschatz.** Erklärwörter je Seite ≠ Übungswörter derselben Seite; jedes Wort vorher im Wortblock mit Bedeutung (Nomen mit Genitiv und Genus wie #529, Verben als 3. Person Sg. mit Bedeutung „er/sie sieht“). Gleiche Bedeutung wie in #529, wo das Wort dort vorkommt.
+
+**Später ein Kapitel anfügen.** Neuer Ordner `src/<kapitel>/`, neue Seiten nach demselben Aufbau; die Zeigerkarte bekommt neue Pfeilarten (nah/fern, über die Satzgrenze) als Prop-Werte; ZeigerSetzen braucht nichts Neues.
+
+**Was die App nicht kann.** Kein Hören/Sprechen; Schreibaufgaben prüfen nur Listen richtiger Antworten; die Zeigerkarte prüft nichts; ZeigerSetzen prüft nur das angetippte Wort, keine Übersetzung.
 
 ## Code
 

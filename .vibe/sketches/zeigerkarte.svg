@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="sans-serif">
+  <title>Skizze Zeigerkarte, Seite 4: suum zeigt aufs Subjekt, eius auf einen anderen</title>
+  <rect x="4" y="4" width="632" height="410" rx="14" fill="#fffdf6" stroke="#555" stroke-width="2"/>
+  <text x="24" y="40" font-size="24" fill="#333">Quīntus adest. (Quintus ist da.)</text>
+  <!-- Variante A -->
+  <text x="24" y="84" font-size="20" fill="#666">Variante 1 von 2</text>
+  <rect x="24" y="150" width="120" height="44" rx="6" fill="#fff" stroke="#333"/><text x="34" y="181" font-size="26">Mārcus</text>
+  <rect x="154" y="150" width="130" height="44" rx="6" fill="#fff" stroke="#333"/><text x="164" y="181" font-size="26">amīcum</text>
+  <rect x="294" y="150" width="56" height="44" rx="6" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3"/>
+  <rect x="350" y="150" width="54" height="44" rx="6" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="300" y="181" font-size="26" fill="#1f5fbf">su</text><text x="356" y="181" font-size="26" fill="#1f5fbf">um</text>
+  <rect x="414" y="150" width="96" height="44" rx="6" fill="#fff" stroke="#333"/><text x="424" y="181" font-size="26">videt.</text>
+  <path d="M 349 148 C 330 100, 120 100, 84 146" fill="none" stroke="#1f5fbf" stroke-width="3" marker-end="url(#a)"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker></defs>
+  <text x="24" y="234" font-size="24" fill="#333">Marcus sieht seinen (eigenen) Freund.</text>
+  <text x="24" y="270" font-size="22" fill="#1f5fbf">suum zeigt zurück auf das Subjekt: Mārcus.</text>
+  <rect x="24" y="300" width="300" height="48" rx="24" fill="#1f5fbf"/><text x="44" y="332" font-size="24" fill="#fff">Anderes Pronomen ▶</text>
+  <text x="24" y="390" font-size="20" fill="#666">Variante 2: eius statt suum → Pfeil springt auf Quīntus;</text>
+  <text x="24" y="460" font-size="18" fill="#666">Deutsch beide Male „seinen Freund“ (deutscher Pfeil gestrichelt, auf beide).</text>
+</svg>
