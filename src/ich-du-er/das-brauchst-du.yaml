@@ -50,5 +50,5 @@ blocks:
         info: "Richtig: bonam ist Akk. Sg. f., wie puellam."
       - text: bona
         correct: false
-        info: "bona ist Nom. Sg. f. puellam ist aber Akkusativ."
+        info: "bona ist Nom. Sg. f. oder Nom./Akk. Pl. n. puellam ist aber Akk. Sg. f."
     explanation: "Das Adjektiv übernimmt Fall, Zahl und Geschlecht von puellam: Akk. Sg. f., also bonam."

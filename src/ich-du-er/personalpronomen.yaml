@@ -101,7 +101,7 @@ blocks:
         header: [Fall, "nōs · vōs"]
         rows:
           - [Nom., "nōs (wir) · vōs (ihr)"]
-          - [Gen., "nostrī, nostrum · vestrī, vestrum"]
+          - [Gen., "nostrī, nostrum (unser, von uns) · vestrī, vestrum"]
           - [Dat., "nōbīs (uns) · vōbīs (euch)"]
           - [Akk., "nōs (uns) · vōs (euch)"]
           - [Abl., "nōbīs · vōbīs; nōbīscum · vōbīscum"]
@@ -121,7 +121,7 @@ blocks:
           - type: text
             text: >-
               nōs und vōs haben je zwei Genitive. nostrī: memoria nostrī – die Erinnerung an uns. nostrum: ūnus
-              nostrum – einer von uns (ūnus: einer). Ebenso vestrī und vestrum.
+              nostrum – einer von uns (ūnus: einer). Ebenso vestrī und vestrum. Später lernst du: nostrum und nostrī können auch „unser“ heißen.
   - type: section
     id: woerter
     title: Wörter für die Übungen

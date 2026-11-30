@@ -39,7 +39,7 @@ blocks:
         text: >-
           meus (mein), tuus (dein), noster (unser) und vester (euer) heißen **Possessivpronomen**, auf Deutsch
           besitzanzeigende Fürwörter. Der Pfeil zeigt auf den **Besitzer**: meus auf den, der schreibt, tuus auf
-          den, an den er schreibt. Zugleich gehört das Pronomen zu einem Nomen, dem **Besitz**. Nach ihm richtet es
+          den, an den er schreibt, noster auf die Schreiber (ich und andere), vester auf die Angesprochenen. Zugleich gehört das Pronomen zu einem Nomen, dem **Besitz**. Nach ihm richtet es
           sich wie ein Adjektiv (bonus) in Fall, Zahl und Geschlecht (KNG).
       - type: text
         text: >-
@@ -110,8 +110,8 @@ blocks:
           - [Vok., "meī · meae · mea"]
       - type: text
         text: >-
-          tuus, tua, tuum geht wie meus. noster, nostra, nostrum und vester, vestra, vestrum gehen wie pulcher: Das e
-          fällt weg (nostr|ī, vestr|am). Der Vokativ von meus heißt **mī**: Mī Mārce! – Mein lieber Marcus!
+          tuus, tua, tuum geht wie meus. noster, nostra, nostrum und vester, vestra, vestrum gehen wie pulcher,
+          pulchra, pulchrum aus dem Deklinationsbaukasten: Das e fällt weg (nostr|ī, vestr|am). Der Vokativ von meus heißt **mī**: Mī Mārce! – Mein lieber Marcus!
   - type: section
     id: merke
     title: Darauf musst du achten
@@ -121,9 +121,11 @@ blocks:
         blocks:
           - type: text
             text: >-
-              nostrum kann zweierlei sein: der Genitiv von nōs (ūnus nostrum – einer von uns) oder eine Form von
-              noster (amīcum nostrum – unseren Freund; dōnum nostrum – unser Geschenk). Welches gemeint ist, zeigt
-              ein Nomen, zu dem es passt, oder ein Zahlwort davor. Das gilt auch für nostrī, vestrī und vestrum.
+              Manche Formen gehören zu zwei Wörtern. nostrum kann der Genitiv von nōs sein, dann steht meist ein
+              Zahl- oder Fragewort davor: ūnus nostrum – einer von uns. Oder es ist eine Form von noster und passt
+              in KNG zu einem Nomen: amīcum nostrum – unseren Freund. nostrī ist der Genitiv von nōs bei Nomen wie
+              memoria (memoria nostrī – die Erinnerung an uns) oder eine Form von noster. Ebenso vestrum, vestrī,
+              und meī, tuī: Genitiv von ego, tū (meiner, deiner) oder Form von meus, tuus.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -319,16 +321,16 @@ blocks:
           - text: Quīntus librum nostrum videt.
             correct: true
             info: "nostrum passt zu librum (Akk. Sg. m.): unser Buch."
-          - text: Ūnus nostrum videt.
+          - text: Ūnus nostrum tabulam videt.
             correct: false
             info: "Vor nostrum steht ein Zahlwort (ūnus): einer von uns. Das ist der Genitiv von nōs."
           - text: Iūlia equum nostrum quaerit.
             correct: true
             info: "nostrum passt zu equum (Akk. Sg. m.): unser Pferd."
-          - text: Quis nostrum videt?
+          - text: Quis nostrum tabulam videt?
             correct: false
-            info: "Kein Nomen passt zu nostrum: wer von uns? Das ist der Genitiv von nōs."
-        explanation: Steht ein passendes Nomen dabei, ist nostrum eine Form von noster. Sonst ist es der Genitiv von nōs (von uns).
+            info: "tabulam ist weiblich, passt also nicht zu nostrum: wer von uns? Das ist der Genitiv von nōs."
+        explanation: Passt nostrum in KNG zu einem Nomen, ist es eine Form von noster. Sonst ist es meist der Genitiv von nōs (von uns).
       - type: true-false
         id: poss-wahr
         text: "Julia ruft: Mī Quīnte! – mī ist eine Form von meus."

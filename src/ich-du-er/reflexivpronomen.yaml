@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Sein eigenes oder seins? suus, sē und eius"
+title: "Sein eigener oder der eines anderen? suus, sē und eius"
 description: "suus und sē zeigen aufs Subjekt, eius auf einen anderen: erkennen und richtig übersetzen."
 competencies: [reflexivpronomen]
 blocks:
@@ -48,18 +48,18 @@ blocks:
             stand: "Satz {n} von {m}"
             deutsch: "Deutsch:"
           varianten:
-            - woerter: [Quīntus, adest., Mārcus, amīcum, suum, videt.]
+            - woerter: [Quīntus, adest., Mārcus, dōnum, suum, laudat.]
               pronomen: 4
               stamm: 2
               ziel: 2
-              deutsch: Quintus ist da. Marcus sieht seinen (eigenen) Freund.
-              satz: "suum zeigt aufs Subjekt Mārcus: Es ist Marcus’ eigener Freund."
-            - woerter: [Quīntus, adest., Mārcus, amīcum, eius, videt.]
+              deutsch: Quintus ist da. Marcus lobt sein (eigenes) Geschenk.
+              satz: "suum zeigt aufs Subjekt Mārcus: Es ist Marcus’ eigenes Geschenk."
+            - woerter: [Quīntus, adest., Mārcus, dōnum, eius, laudat.]
               pronomen: 4
               stamm: 1
               ziel: 0
-              deutsch: Quintus ist da. Marcus sieht seinen Freund (den von Quintus).
-              satz: "eius zeigt auf einen anderen: Quīntus. Deutsch heißt beides „seinen Freund“."
+              deutsch: Quintus ist da. Marcus lobt sein Geschenk (das von Quintus).
+              satz: "eius zeigt auf einen anderen: Quīntus. Deutsch heißt beides „sein Geschenk“."
             - woerter: [Iūlia, amīcum, suum, videt.]
               pronomen: 2
               stamm: 2
@@ -81,8 +81,8 @@ blocks:
         nojs: |
           Eine Zeigerkarte mit fünf Sätzen.
 
-          - *Quīntus adest. Mārcus amīcum suum videt.* – Quintus ist da. Marcus sieht seinen (eigenen) Freund. suum zeigt aufs Subjekt Mārcus.
-          - *Quīntus adest. Mārcus amīcum eius videt.* – Marcus sieht seinen Freund (den von Quintus). eius zeigt auf Quīntus.
+          - *Quīntus adest. Mārcus dōnum suum laudat.* – Quintus ist da. Marcus lobt sein (eigenes) Geschenk. suum zeigt aufs Subjekt Mārcus.
+          - *Quīntus adest. Mārcus dōnum eius laudat.* – Marcus lobt sein Geschenk (das von Quintus). eius zeigt auf Quīntus.
           - *Iūlia amīcum suum videt.* – Julia sieht ihren (eigenen) Freund. suum zeigt auf Julia; die Endung kommt von amīcum.
           - *Quīntus adest. Mārcus sē laudat.* – Marcus lobt sich. sē zeigt aufs Subjekt Mārcus.
           - *Quīntus adest. Mārcus eum laudat.* – Marcus lobt ihn. eum zeigt auf Quīntus.
@@ -110,7 +110,7 @@ blocks:
           - type: text
             text: >-
               Frag zuerst: Wer ist das Subjekt? Zeigt sein, ihr oder sich auf das Subjekt, steht **suus** oder
-              **sē**. Zeigt es auf einen anderen, steht **eius, eōrum, eārum** oder is, ea, id.
+              **sē, sibi**. Zeigt es auf einen anderen, steht **eius, eōrum, eārum** oder is, ea, id.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -125,10 +125,6 @@ blocks:
         entries:
           - target: Cornēlia
             source: Cornelia (Julias Freundin)
-          - target: līberī
-            forms: [līberōrum]
-            gender: m
-            source: Kinder (nur Plural)
           - target: cēna
             forms: [cēnae]
             gender: f
@@ -151,10 +147,6 @@ blocks:
             source: er/sie ruft
           - target: dēfendit
             source: er/sie verteidigt
-          - target: invenit
-            source: er/sie findet
-          - target: nōn
-            source: nicht
   - type: section
     id: uebung
     title: Übung
@@ -201,7 +193,7 @@ blocks:
                   message: "Mārcus ist nicht das Subjekt dieses Satzes. sē zeigt aufs Subjekt."
               regel: "sē zeigt aufs Subjekt: auf den, der im selben Satz etwas tut."
               deutsch: Marcus kommt. Quintus verteidigt sich.
-            - woerter: [Mārcus, venit., Quīntus, eum, nōn, invenit.]
+            - woerter: [Mārcus, venit., Quīntus, eum, vocat.]
               pronomen: 3
               stamm: 1
               ziel: 0
@@ -209,16 +201,16 @@ blocks:
                 - index: 2
                   message: "Quīntus ist das Subjekt. Zeigte das Pronomen auf ihn, stünde sē."
               regel: "eum zeigt auf einen anderen als das Subjekt."
-              deutsch: Marcus kommt. Quintus findet ihn nicht.
-            - woerter: [Cornēlia, līberōs, suōs, vocat.]
+              deutsch: Marcus kommt. Quintus ruft ihn.
+            - woerter: [Cornēlia, equōs, suōs, vocat.]
               pronomen: 2
               stamm: 2
               ziel: 0
               falsch:
                 - index: 1
-                  message: "līberōs ist der Besitz; nach ihm richtet sich die Endung -ōs. Der Pfeil zeigt aufs Subjekt."
+                  message: "equōs ist der Besitz; nach ihm richtet sich die Endung -ōs. Der Pfeil zeigt aufs Subjekt."
               regel: "suōs zeigt aufs Subjekt."
-              deutsch: Cornelia ruft ihre (eigenen) Kinder.
+              deutsch: Cornelia ruft ihre (eigenen) Pferde.
         examples:
           accepted:
             - { answer: 2, seed: 1 }
@@ -260,12 +252,12 @@ blocks:
             mistakes:
               - answer: suum
                 message: "suum zeigt aufs Subjekt Mārcus. Gemeint ist aber das Pferd eines anderen."
-          - source: Cornelia ruft ihre eigenen Kinder.
-            target: "Cornēlia līberōs [suōs] vocat."
+          - source: Cornelia ruft ihre eigenen Pferde.
+            target: "Cornēlia equōs [suōs] vocat."
             distractors: [[eōrum, suum]]
             mistakes:
               - answer: eōrum
-                message: "eōrum zeigt auf andere (von ihnen). Hier sind es Cornelias eigene Kinder."
+                message: "eōrum zeigt auf andere (von ihnen). Hier sind es Cornelias eigene Pferde."
       - type: matching
         id: refl-zuordnen
         text: Ordne jedem Satz die passende Bedeutung zu.
@@ -331,7 +323,7 @@ blocks:
       - type: figure
         image: images/zeigerkarten-kapitel-1.svg
         alt: "Fünf Zeigerkarten: ego, tū zeigen auf Schreiber und Angesprochenen; is, ea, id zurück auf ein Wort davor; meus, tuus auf den Besitzer, die Endung nach dem Besitz; suus, sē aufs Subjekt; eius, eōrum auf einen anderen."
-        caption: "Deine Zeigerkarten nach Kapitel 1. Jeder blaue Kasten ist ein Pronomen, der Pfeil zeigt, worauf es zeigt."
+        caption: "Deine Zeigerkarten nach Kapitel 1. Links in jedem Kasten mit Rahmen steht ein Pronomen, rechts vom Pfeil, worauf es zeigt."
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: text

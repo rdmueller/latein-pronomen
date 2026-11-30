@@ -110,18 +110,18 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 - Namen: Mārcus, Iūlia, Quīntus, Cornēlia (alle Wiktionary, la-proper noun).
 - das-brauchst-du: amīca, amīcae f. Freundin; amīcus, amīcī m. Freund; dōnum, dōnī n. Geschenk; bonus, bona, bonum
   gut; puella, puellae f. Mädchen.
-- personalpronomen: E ego, tū, nōs, vōs mit allen Formen; dō „ich gebe“ (fest); epistula, epistulae f. Brief.
-  Ü videt er/sie sieht; exspectat er/sie wartet auf, erwartet; vocat er/sie ruft; laudat er/sie lobt; dat er/sie
-  gibt; cum mit (+ Abl.); et und; quis? wer?
+- personalpronomen: E ego, tū, nōs, vōs mit allen Formen; dō „ich gebe“ (fest); epistula, epistulae f. Brief;
+  videt er/sie sieht (nur Zeigerkarte); memoria, ūnus (nur Merke). Ü exspectat er/sie wartet auf, erwartet; vocat er/sie ruft; laudat er/sie lobt; dat er/sie
+  gibt; dōnum; Quīntus (Vok. Quīnte); cum mit (+ Abl.); quis? wer?
 - is-ea-id: E amīca, servus, servī m. Sklave; dōnum (Pl. dōna); laudat; vocat; lūna, lūnae f. Mond (nur Merke); puella (nur „dieser“-Beispiel). Ü catulus, catulī m. junger Hund; via, viae f. Weg,
   Straße; templum, templī n. Tempel; vīlla, vīllae f. Landhaus; hortus, hortī m. Garten; forum, forī n. Marktplatz; magnus, magna, magnum groß; venit er/sie kommt; est er/sie/es ist;
-  quaerit er/sie sucht; intrat er/sie betritt; puella.
-- possessivpronomen: E amīcus, amīca, dōnum; meus, tuus, noster, vester. Ü liber, librī m. Buch; tabula, tabulae f.
-  Tafel, Wachstafel; fīlia, fīliae f. Tochter; equus, equī m. Pferd; ūnus, ūna, ūnum einer, eine, eines; catulus,
-  hortus, epistula.
-- reflexivpronomen: E Quīntus, amīcus, videt; suus, sē, sibi, suī, sēcum. Ü līberī, līberōrum m. (nur Pl.) Kinder;
-  cēna, cēnae f. Essen, Mahlzeit; adest er/sie ist da; dēfendit er/sie verteidigt; invenit er/sie findet; nōn nicht;
-  catulus, equus, Cornēlia.
+  quaerit er/sie sucht; intrat er/sie betritt; vocat; et.
+- possessivpronomen: E amīcus, amīca, dōnum, venit, laudat; meus, tuus, noster, vester; memoria (nur Merke). Ü liber, librī m. Buch; tabula, tabulae f.
+  Tafel, Wachstafel; fīlia, fīliae f. Tochter; equus, equī m. Pferd; ūnus, ūna, ūnum einer, eine, eines; magnus; videt; quaerit; est; hortus;
+  Quīntus (Vok.).
+- reflexivpronomen: E Quīntus, dōnum, laudat, amīcus, videt; adest er/sie ist da (nur Zeigerkarte); suus, sē, sibi, suī,
+  sēcum. Ü Cornēlia; cēna, cēnae f. Essen, Mahlzeit; catulus; equus; venit; quaerit; vocat; videt; dēfendit er/sie
+  verteidigt. (Cornelia ist 11: keine Sätze über ihre Kinder.)
 
 ## Figures
 
