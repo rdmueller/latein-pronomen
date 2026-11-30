@@ -40,6 +40,7 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 - Tabellen bei 360 px zwei Spalten: Fall | Form; bei is/ea/id und den Possessiva steht in einer Zelle „m. · f. · n.“ (eum · eam · id); Singular und Plural getrennt, alle sechs Fälle, Vokativ mit „–“ wo es keinen gibt (guess).
 - Schreibweise: ego, mihi, tibi, sibi ohne Längenzeichen am Ende (Wiktionary: egō̆, mihī̆ = schwankend; Schulbücher schreiben ego, mihi) (guess).
 - Kein `scope`: keine `open-task`, kein Material des Creators (guess).
+- Selbsteinschätzung in Kapitel 1: je Inhaltsseite ZeigerSetzen, eine „alle Möglichkeiten“- und eine Wahl-Aufgabe (12 Aufgaben, 4 Schritte) (guess).
 
 ## Notes
 
@@ -268,7 +269,7 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.

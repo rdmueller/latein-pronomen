@@ -162,8 +162,9 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 3. Jede Seite nach „Content structure“; die Zeigerkarte mit neuen Varianten (hic nah, ille fern: ein Prop für die
    Entfernung ergänzen; Relativum: Pfeil über die Satzgrenze geht schon, weil `woerter` zwei Sätze tragen darf).
 4. Neue Wörter erst in Wiktionary prüfen und in die Wortliste oben eintragen.
-5. Übungen nach „Exercise patterns“, Arten anders mischen als auf der Vorseite. Self-Assessment des Kapitels wie
-   Skill `lernapps-explainer-self-assessment` sagt.
+5. Übungen nach „Exercise patterns“, Arten anders mischen als auf der Vorseite. 1 bis 3 ihrer Übungen in
+   `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Kapitel 1: je Seite
+   `<präfix>-zeiger`, eine „alle Möglichkeiten“- und eine Wahl-Aufgabe).
 6. `npx --no -- lernapps check`, 360-px-Durchsicht, Lernenden- und Fachprüfung, Commit auf `increment/7-8`.
 
 ## Rules learned from mistakes
