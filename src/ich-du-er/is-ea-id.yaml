@@ -1,0 +1,386 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Er, sie, es: is, ea, id"
+description: "is, ea, id zeigt zurück auf ein Wort davor: Formen bestimmen, Bezugswort finden, übersetzen."
+competencies: [is-ea-id]
+blocks:
+  - type: section
+    id: einstieg
+    title: Marcus sucht seinen Hund
+    blocks:
+      - type: text
+        text: >-
+          Marcus schreibt Julia wieder auf einer Wachstafel. Nach dieser Seite
+          kannst du alle Formen von **is, ea, id** bestimmen, übersetzen und das Wort finden, auf das sie zeigen. Auf
+          der Seite davor hast du gesehen: ego und tū zeigen auf den Schreiber und den Angesprochenen.
+      - type: figure
+        image: images/tafel-hund.svg
+        alt: "Eine Wachstafel mit dem Text: Julia, mein Hund ist weg! Ich suche ihn überall. Dein Marcus"
+        caption: Marcus’ Nachricht an Julia.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: is-einstieg
+        text: "Auf wen zeigt das Wort „ihn“ in Marcus’ Nachricht?"
+        options:
+          - text: auf Julia
+            correct: false
+            info: "Julia ist die, der Marcus schreibt. Für sie stünde „dich“."
+          - text: auf den Hund
+            correct: true
+            info: "„ihn“ steht für den Hund: Marcus sucht den Hund."
+          - text: auf Marcus
+            correct: false
+            info: "Marcus schreibt selbst. Für ihn stünde „mich“."
+        explanation: "„ihn“ steht für ein Wort, das vorher schon dastand: den Hund."
+  - type: section
+    id: erklaerung
+    title: Der Pfeil zeigt zurück
+    blocks:
+      - type: text
+        text: >-
+          „ihn“ ist ein Fürwort (Pronomen), wie du es kennst. Neu ist: Es steht für ein anderes Wort im Text. Dieses
+          Wort heißt **Bezugswort**. Stell dir das Pronomen als Pfeil vor, der zurück auf sein Bezugswort zeigt.
+      - type: text
+        text: >-
+          In der Zeigerkarte steht das Pronomen in zwei Kästchen wie im Regal: der Stamm mit voller Linie, die Endung
+          gestrichelt. Der Stamm von is, ea, id ist e-, nur in is, id, iī und iīs i-. Das Bezugswort ist dick unterstrichen.
+          Drück auf **Anderes Pronomen ▶** und schau, was sich ändert.
+      - type: vue-component
+        component: Zeigerkarte
+        props:
+          texte:
+            weiter: Anderes Pronomen ▶
+            stand: "Satz {n} von {m}"
+            deutsch: "Deutsch:"
+          varianten:
+            - woerter: [Mārcus, amīcam, videt., Eam, laudat.]
+              pronomen: 3
+              stamm: 1
+              ziel: 1
+              deutsch: Marcus sieht die Freundin. Er lobt sie.
+              satz: "Eam zeigt auf amīcam: weiblich, Singular. Akkusativ, denn Marcus lobt sie (wen?)."
+            - woerter: [Mārcus, servum, videt., Eum, laudat.]
+              pronomen: 3
+              stamm: 1
+              ziel: 1
+              deutsch: Marcus sieht den Sklaven. Er lobt ihn.
+              satz: "Eum zeigt auf servum: männlich, Singular. Akkusativ (wen?)."
+            - woerter: [Mārcus, dōnum, videt., Id, laudat.]
+              pronomen: 3
+              stamm: 1
+              ziel: 1
+              deutsch: Marcus sieht das Geschenk. Er lobt es.
+              satz: "Id zeigt auf dōnum: sächlich, Singular. Akkusativ (wen oder was?)."
+            - woerter: [Mārcus, amīcam, vocat., Ea, Mārcum, videt.]
+              pronomen: 3
+              stamm: 1
+              ziel: 1
+              deutsch: Marcus ruft die Freundin. Sie sieht Marcus.
+              satz: "Ea zeigt auf amīcam: weiblich, Singular. Aber ea ist Nominativ, denn sie sieht (wer?)."
+            - woerter: [Mārcus, amīcam, videt., Dōnum, eius, laudat.]
+              pronomen: 4
+              stamm: 1
+              ziel: 1
+              deutsch: Marcus sieht die Freundin. Er lobt ihr Geschenk.
+              satz: "eius zeigt auf amīcam. eius ist Genitiv (wessen Geschenk?): ihr Geschenk."
+            - woerter: [Mārcus, dōna, videt., Ea, laudat.]
+              pronomen: 3
+              stamm: 1
+              ziel: 1
+              deutsch: Marcus sieht die Geschenke. Er lobt sie.
+              satz: "Ea zeigt auf dōna: sächlich, Plural. Akkusativ (wen oder was?)."
+        nojs: |
+          Eine Zeigerkarte mit sechs Sätzen. Das Pronomen zeigt jeweils mit einem Pfeil zurück auf sein Bezugswort.
+
+          - *Mārcus amīcam videt. Eam laudat.* – Marcus sieht die Freundin. Er lobt sie. Eam zeigt auf amīcam: weiblich, Singular, Akkusativ.
+          - *Mārcus servum videt. Eum laudat.* – Marcus sieht den Sklaven. Er lobt ihn. Eum zeigt auf servum: männlich, Singular, Akkusativ.
+          - *Mārcus dōnum videt. Id laudat.* – Marcus sieht das Geschenk. Er lobt es. Id zeigt auf dōnum: sächlich, Singular, Akkusativ.
+          - *Mārcus amīcam vocat. Ea Mārcum videt.* – Marcus ruft die Freundin. Sie sieht Marcus. Ea zeigt auf amīcam, ist aber Nominativ.
+          - *Mārcus amīcam videt. Dōnum eius laudat.* – Marcus sieht die Freundin. Er lobt ihr Geschenk. eius zeigt auf amīcam und ist Genitiv.
+          - *Mārcus dōna videt. Ea laudat.* – Marcus sieht die Geschenke. Er lobt sie. Ea zeigt auf dōna: sächlich, Plural, Akkusativ.
+      - type: text
+        text: >-
+          Die Regel: **Geschlecht und Zahl** holt sich das Pronomen vom Bezugswort. **Den Fall** bekommt es aus
+          seinem eigenen Satz. Viele Endungen kennst du aus dem a- und o-Fach: e|am wie amīc|am. Neu sind is und id
+          (Nom.), eius (Gen. Sg.) und eī (Dat. Sg.).
+      - type: table
+        caption: is, ea, id – Singular
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "is · ea · id"]
+          - [Gen., "eius · eius · eius"]
+          - [Dat., "eī · eī · eī"]
+          - [Akk., "eum · eam · id"]
+          - [Abl., "eō · eā · eō"]
+          - [Vok., "– (gibt es nicht)"]
+      - type: table
+        caption: is, ea, id – Plural
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "eī oder iī · eae · ea"]
+          - [Gen., "eōrum · eārum · eōrum"]
+          - [Dat., "eīs oder iīs, für alle drei"]
+          - [Akk., "eōs · eās · ea"]
+          - [Abl., "eīs oder iīs, für alle drei"]
+          - [Vok., "– (gibt es nicht)"]
+      - type: text
+        text: >-
+          Steht is, ea, id direkt bei einem Nomen, heißt es **dieser, diese, dieses**. Dann hat es denselben Fall,
+          dieselbe Zahl und dasselbe Geschlecht wie dieses Nomen: ea amīca – diese Freundin; eum servum – diesen
+          Sklaven.
+  - type: section
+    id: merke
+    title: Darauf musst du achten
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Wähle die Form nach dem **lateinischen** Geschlecht. Übersetze dann so, wie es im Deutschen klingt:
+              *Mārcus lūnam (den Mond) videt. Eam laudat.* lūna ist weiblich, darum eam. Deutsch heißt es aber „der
+              Mond“: Er lobt **ihn**.
+          - type: text
+            text: Achte auf die Längenstriche. ea und eā (Abl. Sg. f.) sind verschiedene Formen.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du: c wie k (catulus – „katulus“), v wie w (via – „wia“), qu wie kw (quaerit – „kwairit“), ae
+          wie ai. Ein Strich über einem Vokal heißt: lang sprechen. eius sprichst du „ej-jus“; in ea und eae sprichst
+          du e und a getrennt („e-a“, „e-ai“).
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: catulus
+            forms: [catulī]
+            gender: m
+            source: junger Hund
+          - target: via
+            forms: [viae]
+            gender: f
+            source: Weg, Straße
+          - target: templum
+            forms: [templī]
+            gender: n
+            source: Tempel
+          - target: vīlla
+            forms: [vīllae]
+            gender: f
+            source: Landhaus
+          - target: hortus
+            forms: [hortī]
+            gender: m
+            source: Garten
+          - target: forum
+            forms: [forī]
+            gender: n
+            source: Marktplatz
+          - target: magnus
+            forms: [magna, magnum]
+            source: groß
+          - target: quaerit
+            source: er/sie sucht
+          - target: intrat
+            source: er/sie betritt
+          - target: vocat
+            source: er/sie ruft
+          - target: venit
+            source: er/sie kommt
+          - target: est
+            source: er/sie/es ist
+          - target: et
+            source: und
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: ZeigerSetzen
+        id: is-zeiger
+        props:
+          texte:
+            frage: "Auf welches Wort zeigt {pronomen}? Tippe es an."
+            tastatur: "Mit der Tastatur: Tab, dann Pfeiltasten und Enter."
+            gewaehlt: "Gewählt: {wort}"
+            keine: Noch kein Wort gewählt.
+            ohne: Tippe erst ein Wort an.
+          tasks:
+            - woerter: [Mārcus, hortum, et, vīllam, videt., Ea, magna, est.]
+              pronomen: 5
+              stamm: 1
+              ziel: 3
+              falsch:
+                - index: 1
+                  message: "hortum ist männlich. Ea ist hier weiblich Singular: Such ein weibliches Wort im Singular."
+                - index: 0
+                  message: "Mārcus ist männlich. Ea ist hier weiblich Singular."
+              regel: "Ea ist hier weiblich Singular (magna est). Such ein weibliches Wort im Singular."
+              deutsch: Marcus sieht den Garten und das Landhaus. Es ist groß.
+            - woerter: [Iūlia, catulum, et, templum, videt., Is, venit.]
+              pronomen: 5
+              stamm: 1
+              ziel: 1
+              falsch:
+                - index: 3
+                  message: "templum ist sächlich. Is ist männlich: Such ein männliches Wort."
+                - index: 0
+                  message: "Iūlia ist weiblich. Is ist männlich Singular."
+              regel: "Is ist männlich Singular. Such davor ein männliches Wort im Singular."
+              deutsch: Julia sieht den jungen Hund und den Tempel. Er kommt.
+            - woerter: [Mārcus, templum, et, hortōs, videt., Id, intrat.]
+              pronomen: 5
+              stamm: 1
+              ziel: 1
+              falsch:
+                - index: 3
+                  message: "hortōs ist männlich Plural. Id ist sächlich Singular."
+                - index: 0
+                  message: "Mārcus ist männlich. Id ist sächlich: Such ein sächliches Wort."
+              regel: "Id ist sächlich Singular. Such davor ein sächliches Wort im Singular."
+              deutsch: Marcus sieht den Tempel und die Gärten. Er betritt ihn.
+            - woerter: [Iūlia, catulum, quaerit., Eum, vocat.]
+              pronomen: 3
+              stamm: 1
+              ziel: 1
+              falsch:
+                - index: 0
+                  message: "Iūlia ist weiblich. Eum ist männlich Singular: Such ein männliches Wort."
+              regel: "Eum ist männlich Singular. Such ein männliches Wort im Singular."
+              deutsch: Julia sucht den jungen Hund. Sie ruft ihn.
+            - woerter: [Mārcus, viās, et, templa, videt., Ea, laudat.]
+              pronomen: 5
+              stamm: 1
+              ziel: 3
+              falsch:
+                - index: 1
+                  message: "viās ist weiblich Plural. Weiblich Plural hieße im Akkusativ eās. Ea kann auch sächlich Plural sein."
+                - index: 0
+                  message: "Mārcus ist männlich Singular. Ea ist weiblich Singular oder sächlich Plural."
+              regel: "Ea kann weiblich Singular oder sächlich Plural sein. Prüf beide Möglichkeiten."
+              deutsch: Marcus sieht die Straßen und die Tempel. Er lobt sie.
+        examples:
+          accepted:
+            - { answer: 3, seed: 1 }
+            - { answer: 1, seed: 2 }
+          rejected:
+            - { answer: 1, seed: 1 }
+            - { answer: 3, seed: 2 }
+      - type: matching
+        id: is-zuordnen
+        text: Ordne jeder Form von is, ea, id eine Bestimmung zu.
+        pairs:
+          - left: eius
+            right: Gen. Sg. f.
+          - left: eam
+            right: Akk. Sg. f.
+          - left: eārum
+            right: Gen. Pl. f.
+          - left: eōs
+            right: Akk. Pl. m.
+          - left: eā
+            right: Abl. Sg. f.
+        distractors: [Nom. Sg. f., Dat. Sg. f.]
+        explanation: >-
+          eius ist Gen. Sg. in allen drei Geschlechtern, also auch weiblich. eā hat einen Längenstrich: Ablativ wie
+          amīcā. Ohne Strich wäre ea Nominativ.
+      - type: multiple-choice
+        id: is-alle
+        text: "Bestimme die Form ea. Kreuze alle Möglichkeiten an."
+        options:
+          - text: Nom. Sg. f.
+            correct: true
+            info: "Richtig: ea wie amīca, die Form für wer? bei weiblichen Wörtern."
+          - text: Abl. Sg. f.
+            correct: false
+            info: "Der Ablativ hat einen langen Vokal: eā, wie amīcā. Hier steht kein Strich."
+          - text: Nom. Pl. n.
+            correct: true
+            info: "Richtig: Sächliche Wörter enden im Nom. Pl. auf -a, wie dōna."
+          - text: Akk. Sg. f.
+            correct: false
+            info: "Der Akk. Sg. f. endet auf -m, wie amīcam."
+          - text: Akk. Pl. n.
+            correct: true
+            info: "Richtig: Sächlich sind Nom. und Akk. gleich, wie bei dōna."
+        explanation: ea kann Nom. Sg. f., Nom. Pl. n. oder Akk. Pl. n. sein. Welche Form gemeint ist, zeigt das Bezugswort.
+      - type: language-task
+        id: is-waehlen
+        task: Wähle die passende Form von is, ea, id.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Marcus sucht den Weg. Julia sieht ihn.
+            target: "Mārcus viam quaerit. Iūlia [eam] videt."
+            distractors: [[eum, id]]
+            mistakes:
+              - answer: eum
+                message: >-
+                  Im Deutschen heißt es „der Weg“. Das Bezugswort viam ist aber weiblich (wie amīca). Wähle die
+                  weibliche Form.
+          - source: Julia betritt den Tempel. Marcus lobt ihn.
+            target: "Iūlia templum intrat. Mārcus [id] laudat."
+            distractors: [[eum, eam]]
+            mistakes:
+              - answer: eum
+                message: >-
+                  Im Deutschen heißt es „der Tempel“. Das Bezugswort templum ist aber sächlich (wie dōnum). Wähle
+                  die sächliche Form.
+          - source: Marcus sieht die Gärten. Julia betritt sie.
+            target: "Mārcus hortōs videt. Iūlia [eōs] intrat."
+            distractors: [[eās, ea]]
+            mistakes:
+              - answer: eās
+                message: „sie“ im Deutschen sagt nichts über das Geschlecht. hortōs ist männlich Plural (wie amīcōs).
+      - type: language-task
+        id: is-tabelle
+        task: >-
+          Ersetze jedes Nomen an seiner Stelle durch is, ea, id: Dann bleibt der Fall gleich. Längenstriche musst du
+          nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok, case: ok }
+        table:
+          caption: Nomen → Pronomen
+          header: [Nomen, Pronomen]
+          rows:
+            - [vīllam, "[eam]"]
+            - ["hortī (Gen. Sg.)", "[eius]"]
+            - ["templō (Abl. Sg.)", "[eō]"]
+            - [viārum, "[eārum]"]
+            - [catulōs, "[eōs]"]
+            - ["forō (Dat. Sg.)", "[eī]"]
+        hint: Bestimme zuerst das Nomen. Achte beim Genitiv und Dativ Singular auf die neuen Formen.
+        explanation: >-
+          An derselben Stelle hat das Pronomen den Fall des Nomens.
+      - type: true-false
+        id: is-wahr
+        text: "Mārcus forum intrat. Id laudat. – Der zweite Satz heißt übersetzt: „Er lobt es.“"
+        answer: false
+        hint: Wie heißt forum auf Deutsch, mit Artikel?
+        explanation: id ist richtig, denn forum ist sächlich. Deutsch heißt es aber „der Marktplatz“, also „Er lobt ihn.“
+      - type: single-choice
+        id: is-dieser
+        text: "Was heißt: Iūlia eum hortum laudat?"
+        options:
+          - text: Julia lobt diesen Garten.
+            correct: true
+            info: "eum steht direkt bei hortum. Dann heißt is, ea, id „dieser, diese, dieses“."
+          - text: Julia lobt seinen Garten.
+            correct: false
+            info: "Dafür bräuchte es den Genitiv eius (wessen Garten?)."
+          - text: Julia lobt ihn und den Garten.
+            correct: false
+            info: "Dann stünde et (und) dazwischen."
+        explanation: is, ea, id direkt beim Nomen heißt „dieser“.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: >-
+          Du findest das Bezugswort von is, ea, id und übersetzt es mit er, sie, es oder dieser. Julia schreibt zurück: „Ich
+          habe einen jungen Hund gefunden. Ist das dein Hund?“ Auf der nächsten Seite geht es um mein, dein, unser und euer.

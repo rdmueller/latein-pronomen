@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Fall, Zahl, Geschlecht, die Endungen von a- und o-Deklination und Adjektive wie bonus."
+recap: [latein/kasus-numerus-genus, latein/a-deklination, latein/o-deklination, latein/adjektive-a-o-deklination]
+blocks:
+  - type: text
+    text: >-
+      Pronomen ändern ihre Endungen wie Nomen. Darum brauchst du hier, was du im
+      [Deklinationsbaukasten](https://rdmueller.github.io/latein-deklination/) geübt hast. Kannst du das schon?
+  - type: text
+    text: |
+      - **Kasus, Numerus und Genus:** Ich kann bei einem Nomen Fall (Kasus), Zahl (Numerus) und Geschlecht (Genus) bestimmen und die sechs Fälle nennen: Nominativ (wer?), Genitiv (wessen?), Dativ (wem?), Akkusativ (wen?), Ablativ (womit? wodurch?), Vokativ (Anrede).
+      - **a-Deklination:** Ich kann Nomen wie amīca in allen Fällen bilden und bestimmen.
+      - **o-Deklination:** Ich kann Nomen wie amīcus und dōnum in allen Fällen bilden und bestimmen.
+      - **Adjektive der a-/o-Deklination:** Ich kann Adjektive wie bonus, bona, bonum bilden und dem passenden Nomen zuordnen.
+  - type: table
+    caption: Endungen im Singular (a-Fach · o-Fach m. · o-Fach n.)
+    header: [Fall, Endungen]
+    rows:
+      - [Nom., "-a · -us · -um"]
+      - [Gen., "-ae · -ī · -ī"]
+      - [Dat., "-ae · -ō · -ō"]
+      - [Akk., "-am · -um · -um"]
+      - [Abl., "-ā · -ō · -ō"]
+      - [Vok., "-a · -e (fīlius: fīlī) · -um"]
+  - type: table
+    caption: Endungen im Plural (a-Fach · o-Fach m. · o-Fach n.)
+    header: [Fall, Endungen]
+    rows:
+      - [Nom., "-ae · -ī · -a"]
+      - [Gen., "-ārum · -ōrum · -ōrum"]
+      - [Dat., "-īs · -īs · -īs"]
+      - [Akk., "-ās · -ōs · -a"]
+      - [Abl., "-īs · -īs · -īs"]
+      - [Vok., "-ae · -ī · -a"]
+  - type: text
+    text: >-
+      Ein Wort besteht aus Stamm und Endung: amīc|a, amīc|us, dōn|um. Ein Adjektiv richtet sich in Fall, Zahl und
+      Geschlecht nach seinem Nomen: amīca bona, amīcus bonus, dōnum bonum. Diese drei heißen kurz KNG
+      (Kasus, Numerus, Genus). Bei pulcher, pulchra, pulchrum (schön) fällt das e weg: pulchr|a, pulchr|um.
+  - type: single-choice
+    id: wiederholung-kng
+    text: "Welche Form von bonus passt zu puellam (Akk. Sg. f.)?"
+    options:
+      - text: bonum
+        correct: false
+        info: "bonum ist Akk. Sg. m. oder Nom./Akk. Sg. n. puellam ist aber weiblich."
+      - text: bonam
+        correct: true
+        info: "Richtig: bonam ist Akk. Sg. f., wie puellam."
+      - text: bona
+        correct: false
+        info: "bona ist Nom. Sg. f. oder Nom./Akk. Pl. n. puellam ist aber Akk. Sg. f."
+    explanation: "Das Adjektiv übernimmt Fall, Zahl und Geschlecht von puellam: Akk. Sg. f., also bonam."

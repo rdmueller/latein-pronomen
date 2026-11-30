@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Ich, du, er und mein, dein, sein"
+summary: >-
+  Personalpronomen, is, ea, id, Possessivpronomen und Reflexivpronomen: Formen bestimmen und jedem Pronomen sein
+  Bezugswort zuordnen.
+pages: [das-brauchst-du, personalpronomen, is-ea-id, possessivpronomen, reflexivpronomen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ich-du-er/personalpronomen/#pers-zeiger
+        - /ich-du-er/personalpronomen/#pers-alle
+        - /ich-du-er/personalpronomen/#pers-waehlen
+    - exercises:
+        - /ich-du-er/is-ea-id/#is-zeiger
+        - /ich-du-er/is-ea-id/#is-alle
+        - /ich-du-er/is-ea-id/#is-waehlen
+    - exercises:
+        - /ich-du-er/possessivpronomen/#poss-zeiger
+        - /ich-du-er/possessivpronomen/#poss-alle
+        - /ich-du-er/possessivpronomen/#poss-waehlen
+    - exercises:
+        - /ich-du-er/reflexivpronomen/#refl-zeiger
+        - /ich-du-er/reflexivpronomen/#refl-waehlen
+        - /ich-du-er/reflexivpronomen/#refl-alle

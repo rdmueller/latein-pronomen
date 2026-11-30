@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: latein/formenlehre
+title: "Zeigerkarten: lateinische Pronomen"
+intro: >-
+  Ein Pronomen ist wie ein Pfeil: Es zeigt auf eine Person oder eine Sache, das Bezugswort. Mit Zeigerkarten lernst du
+  ego, tū, is, ea, id, meus, suus und ihre Freunde kennen, bestimmst ihre Formen und findest, worauf sie zeigen. Für
+  Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+languages: [de]
+chapters: [ich-du-er]

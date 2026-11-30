@@ -1,0 +1,356 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Mein, dein, unser, euer: meus, tuus, noster, vester"
+description: "meus, tuus, noster und vester zeigen auf den Besitzer und richten sich nach dem Besitz."
+competencies: [possessivpronomen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Julia findet einen Hund
+    blocks:
+      - type: text
+        text: >-
+          Nach dieser Seite kannst du meus, tuus, noster und vester erkennen und sagen, auf wen sie zeigen und zu
+          welchem Nomen sie gehören. Auf der Seite davor hast du gelernt, worauf is, ea, id zeigt.
+      - type: figure
+        image: images/tafel-fund.svg
+        alt: "Eine Wachstafel mit dem Text: Marcus, ich habe einen jungen Hund gefunden. Ist das dein Hund? Deine Julia"
+        caption: Julias Nachricht an Marcus.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: poss-einstieg
+        text: "Wem gehört der Hund, wenn Julia „dein Hund“ schreibt?"
+        options:
+          - text: Julia
+            correct: false
+            info: "Julia schreibt. Für ihren Hund stünde „mein Hund“."
+          - text: dem Hund selbst
+            correct: false
+            info: "Der Hund ist der Besitz, nicht der Besitzer."
+          - text: Marcus
+            correct: true
+            info: "Julia schreibt an Marcus. „dein“ zeigt auf den, an den sie schreibt."
+        explanation: "„dein“ zeigt auf den Besitzer: den, an den Julia schreibt."
+  - type: section
+    id: erklaerung
+    title: Ein Zeiger auf den Besitzer
+    blocks:
+      - type: text
+        text: >-
+          meus (mein), tuus (dein), noster (unser) und vester (euer) heißen **Possessivpronomen**, auf Deutsch
+          besitzanzeigende Fürwörter. Der Pfeil zeigt auf den **Besitzer**: meus auf den, der schreibt, tuus auf
+          den, an den er schreibt, noster auf die Schreiber (ich und andere), vester auf die Angesprochenen. Zugleich gehört das Pronomen zu einem Nomen, dem **Besitz**. Nach ihm richtet es
+          sich wie ein Adjektiv (bonus) in Fall, Zahl und Geschlecht (KNG).
+      - type: text
+        text: >-
+          In der Zeigerkarte steht der Besitzer auf dem Schild. Schau auf die gestrichelte Endung, wenn du **Anderes
+          Pronomen ▶** drückst.
+      - type: vue-component
+        component: Zeigerkarte
+        props:
+          texte:
+            weiter: Anderes Pronomen ▶
+            stand: "Satz {n} von {m}"
+            deutsch: "Deutsch:"
+          varianten:
+            - schild: "schreibt: Julia"
+              woerter: [Amīcus, meus, venit.]
+              pronomen: 1
+              stamm: 2
+              ziel: -1
+              deutsch: Mein Freund kommt.
+              satz: "meus zeigt auf Julia, die Besitzerin. Die Endung -us passt zu amīcus: Nom. Sg. m."
+            - schild: "schreibt: Julia"
+              woerter: [Amīca, mea, venit.]
+              pronomen: 1
+              stamm: 2
+              ziel: -1
+              deutsch: Meine Freundin kommt.
+              satz: "Der Pfeil zeigt wieder auf Julia. Nur die Endung wechselt: mea passt zu amīca."
+            - schild: "schreibt: Marcus"
+              woerter: [Iūlia, dōnum, meum, laudat.]
+              pronomen: 2
+              stamm: 2
+              ziel: -1
+              deutsch: Julia lobt mein Geschenk.
+              satz: "meum zeigt auf Marcus, denn er schreibt. Die Endung passt zu dōnum: Akk. Sg. n."
+            - schild: "schreiben: Julia und Cornelia"
+              woerter: [Amīca, nostra, venit.]
+              pronomen: 1
+              stamm: 5
+              ziel: -1
+              deutsch: Unsere Freundin kommt.
+              satz: "nostra zeigt auf Julia und Cornelia. Die Endung -a passt zu amīca."
+        nojs: |
+          Eine Zeigerkarte mit vier Sätzen. Ein Schild nennt den Besitzer, auf den das Pronomen zeigt; die Endung passt zum Nomen.
+
+          - Julia schreibt: *Amīcus meus venit.* – Mein Freund kommt. meus zeigt auf Julia; -us wie amīcus.
+          - Julia schreibt: *Amīca mea venit.* – Meine Freundin kommt. Wieder Julia; mea wie amīca.
+          - Marcus schreibt: *Iūlia dōnum meum laudat.* – Julia lobt mein Geschenk. meum zeigt auf Marcus; -um wie dōnum.
+          - Julia und Cornelia schreiben: *Amīca nostra venit.* – Unsere Freundin kommt. nostra zeigt auf beide; -a wie amīca.
+      - type: table
+        caption: meus, mea, meum – Singular
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "meus · mea · meum"]
+          - [Gen., "meī · meae · meī"]
+          - [Dat., "meō · meae · meō"]
+          - [Akk., "meum · meam · meum"]
+          - [Abl., "meō · meā · meō"]
+          - [Vok., "mī · mea · meum"]
+      - type: table
+        caption: meus, mea, meum – Plural
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "meī · meae · mea"]
+          - [Gen., "meōrum · meārum · meōrum"]
+          - [Dat., "meīs, für alle drei"]
+          - [Akk., "meōs · meās · mea"]
+          - [Abl., "meīs, für alle drei"]
+          - [Vok., "meī · meae · mea"]
+      - type: text
+        text: >-
+          tuus, tua, tuum geht wie meus. noster, nostra, nostrum und vester, vestra, vestrum gehen wie pulcher,
+          pulchra, pulchrum aus dem Deklinationsbaukasten: Das e fällt weg (nostr|ī, vestr|am). Der Vokativ von meus heißt **mī**: Mī Mārce! – Mein lieber Marcus!
+  - type: section
+    id: merke
+    title: Darauf musst du achten
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Manche Formen gehören zu zwei Wörtern. nostrum kann der Genitiv von nōs sein, dann steht meist ein
+              Zahl- oder Fragewort davor: ūnus nostrum – einer von uns. Oder es ist eine Form von noster und passt
+              in KNG zu einem Nomen: amīcum nostrum – unseren Freund. nostrī ist der Genitiv von nōs bei Nomen wie
+              memoria (memoria nostrī – die Erinnerung an uns) oder eine Form von noster. Ebenso vestrum, vestrī,
+              und meī, tuī: Genitiv von ego, tū (meiner, deiner) oder Form von meus, tuus.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du: qu wie kw (quaerit – „kwairit“, equus – „ekwus“), c wie k. Ein Strich über einem Vokal
+          heißt: lang sprechen. In meus und mea sprichst du e und u, e und a getrennt.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: liber
+            forms: [librī]
+            gender: m
+            source: Buch
+          - target: tabula
+            forms: [tabulae]
+            gender: f
+            source: Tafel, Wachstafel
+          - target: equus
+            forms: [equī]
+            gender: m
+            source: Pferd
+          - target: hortus
+            forms: [hortī]
+            gender: m
+            source: Garten
+          - target: ūnus
+            forms: [ūna, ūnum]
+            source: einer, eine, eines
+          - target: magnus
+            forms: [magna, magnum]
+            source: groß
+          - target: videt
+            source: er/sie sieht
+          - target: quaerit
+            source: er/sie sucht
+          - target: est
+            source: er/sie/es ist
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: ZeigerSetzen
+        id: poss-zeiger
+        props:
+          texte:
+            frage: "Auf wen zeigt {pronomen}? Tippe den Besitzer an: ein Wort oder das Schild."
+            tastatur: "Mit der Tastatur: Tab, dann Pfeiltasten und Enter."
+            gewaehlt: "Gewählt: {wort}"
+            keine: Noch nichts gewählt.
+            ohne: Tippe erst ein Wort oder das Schild an.
+          tasks:
+            - schild: "schreibt: Marcus"
+              woerter: [Iūlia, librum, meum, quaerit.]
+              pronomen: 2
+              stamm: 2
+              ziel: -1
+              falsch:
+                - index: 1
+                  message: "librum ist der Besitz. Nach ihm richtet sich die Endung. Der Pfeil zeigt aber auf den Besitzer."
+                - index: 0
+                  message: "Iūlia sucht. meum (mein) zeigt auf den, der schreibt."
+              regel: "meum (mein) zeigt auf den, der schreibt."
+              deutsch: Julia sucht mein Buch (das von Marcus).
+            - woerter: ["Quīnte,", Mārcus, equum, tuum, videt.]
+              pronomen: 3
+              stamm: 2
+              ziel: 0
+              falsch:
+                - index: 2
+                  message: "equum ist der Besitz. Der Pfeil zeigt auf den Besitzer: auf den, der angeredet wird."
+                - index: 1
+                  message: "Mārcus sieht. tuum (dein) zeigt auf den, der angeredet wird."
+              regel: "tuum (dein) zeigt auf den, der angeredet wird."
+              deutsch: Quintus, Marcus sieht dein Pferd.
+            - schild: "schreiben: Julia und Cornelia"
+              woerter: [Mārcus, tabulam, nostram, videt.]
+              pronomen: 2
+              stamm: 5
+              ziel: -1
+              falsch:
+                - index: 1
+                  message: "tabulam ist der Besitz. Der Pfeil zeigt auf die Besitzer: die, die schreiben."
+                - index: 0
+                  message: "Mārcus sieht. nostram (unsere) zeigt auf die, die schreiben."
+              regel: "nostram (unsere) zeigt auf die, die schreiben."
+              deutsch: Marcus sieht unsere Wachstafel.
+            - schild: "schreibt: Julia"
+              woerter: [Quīntus, hortum, meum, videt.]
+              pronomen: 2
+              stamm: 2
+              ziel: -1
+              falsch:
+                - index: 0
+                  message: "Quīntus sieht. meum (mein) zeigt auf die, die schreibt."
+                - index: 1
+                  message: "hortum ist der Besitz. Der Pfeil zeigt auf die Besitzerin."
+              regel: "meum (mein) zeigt auf die, die schreibt."
+              deutsch: Quintus sieht meinen Garten (den von Julia).
+            - schild: "schreibt: Julia"
+              woerter: ["Quīnte,", Mārcus, equum, tuum, videt.]
+              pronomen: 3
+              stamm: 2
+              ziel: 0
+              falsch:
+                - index: -1
+                  message: "Julia schreibt. tuum (dein) zeigt aber auf den, der angeredet wird."
+                - index: 2
+                  message: "equum ist der Besitz. Der Pfeil zeigt auf den Besitzer."
+              regel: "tuum (dein) zeigt auf den, der angeredet wird."
+              deutsch: Quintus, Marcus sieht dein Pferd.
+        examples:
+          accepted:
+            - { answer: -1, seed: 1 }
+            - { answer: 0, seed: 2 }
+          rejected:
+            - { answer: 1, seed: 1 }
+            - { answer: 2, seed: 2 }
+      - type: matching
+        id: poss-zuordnen
+        text: Ordne jeder deutschen Wendung die lateinische zu.
+        pairs:
+          - left: mein Garten
+            right: hortus meus
+          - left: dein Pferd
+            right: equus tuus
+          - left: unser Buch
+            right: liber noster
+          - left: eure Wachstafel
+            right: tabula vestra
+        distractors: [hortus mea, equus tua]
+        explanation: Die Endung richtet sich nach dem Nomen, also nach dem Besitz, nicht nach dem Besitzer.
+      - type: language-task
+        id: poss-waehlen
+        task: Wähle die passende Form. Achte auf den Besitz.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Quintus sieht deine Wachstafel.
+            target: "Quīntus tabulam [tuam] videt."
+            distractors: [[tuum, tua]]
+            mistakes:
+              - answer: tuum
+                message: "tuum passt zu männlichen oder sächlichen Wörtern. tabulam ist weiblich, Akk. Sg. (wie amīcam bonam)."
+          - source: Julia sucht unser Pferd.
+            target: "Iūlia equum [nostrum] quaerit."
+            distractors: [[nostram, noster]]
+            mistakes:
+              - answer: noster
+                message: "noster ist Nominativ. equum ist Akkusativ (wen sucht Julia?), wie amīcum bonum."
+          - source: "Julia sagt: Mein Buch ist groß."
+            target: "Liber [meus] magnus est."
+            distractors: [[mea, meum]]
+            mistakes:
+              - answer: mea
+                message: "Julia ist weiblich, aber die Endung richtet sich nach dem Besitz: liber ist männlich."
+      - type: language-task
+        id: poss-tabelle
+        task: "Schreib die Formen von tuus, weiblich, Singular. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: tuus · weiblich · Singular
+          header: [Fall, Form]
+          rows:
+            - [Nom., "[tua]"]
+            - [Gen., "[tuae]"]
+            - [Dat., "[tuae]"]
+            - [Akk., "[tuam]"]
+            - [Abl., "[tuā]"]
+        hint: tuus geht wie meus. Schau in der Tabelle von meus in die Spalte f.
+        explanation: "tua, tuae, tuae, tuam, tuā: die Endungen von amīca."
+      - type: language-task
+        id: poss-bilden
+        task: Setz das Pronomen in die passende Form zum Nomen. Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "amīcam + noster"
+            target: amīcam nostram
+            mistakes:
+              - answer: amīcam nosteram
+                message: "Bei noster fällt das e weg, wie bei pulcher → pulchram."
+              - answer: amīcam nostrum
+                message: "Die Endung richtet sich nach amīcam: weiblich, Akk. Sg."
+          - cue: "librīs + vester"
+            target: librīs vestrīs
+            mistakes:
+              - answer: librīs vesterīs
+                message: "Bei vester fällt das e weg, wie bei pulcher → pulchrīs."
+              - answer: librīs vester
+                message: "librīs ist Dat. oder Abl. Pl. Das Pronomen braucht dieselbe Endung."
+      - type: multiple-choice
+        id: poss-alle
+        text: "In welchen Sätzen ist nostrum eine Form von noster (unser)? Kreuze alle an."
+        options:
+          - text: Quīntus librum nostrum videt.
+            correct: true
+            info: "nostrum passt zu librum (Akk. Sg. m.): unser Buch."
+          - text: Ūnus nostrum tabulam videt.
+            correct: false
+            info: "Vor nostrum steht ein Zahlwort (ūnus): einer von uns. Das ist der Genitiv von nōs."
+          - text: Iūlia equum nostrum quaerit.
+            correct: true
+            info: "nostrum passt zu equum (Akk. Sg. m.): unser Pferd."
+          - text: Quis nostrum tabulam videt?
+            correct: false
+            info: "tabulam ist weiblich, passt also nicht zu nostrum: wer von uns? Das ist der Genitiv von nōs."
+        explanation: Passt nostrum in KNG zu einem Nomen, ist es eine Form von noster. Sonst ist es meist der Genitiv von nōs (von uns).
+      - type: true-false
+        id: poss-wahr
+        text: "Julia ruft: Mī Quīnte! – mī ist eine Form von meus."
+        answer: true
+        hint: Wer wird hier angeredet?
+        explanation: "mī ist der Vokativ Sg. m. von meus: Mein lieber Quintus!"
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: >-
+          Du weißt, auf wen meus, tuus, noster und vester zeigen und zu welchem Nomen sie gehören. Der Hund gehört
+          wirklich Marcus. Am nächsten Tag schreibt Julia: „Quintus besucht Marcus. Marcus füttert seinen Hund.“
+          Wessen Hund ist gemeint? Das klärt die nächste Seite.
