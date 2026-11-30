@@ -166,5 +166,6 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 
 - ZeigerSetzen: Übungssätze so wählen, dass die Endung des Pronomens nicht einfach zur Endung des Bezugsworts passt (anderer Fall, z. B. Nominativ is/ea nach Akkusativ, oder ein Störwort mit gleicher Endung): sonst lösen Lernende durch Buchstabenvergleich (Lernenden-Check der Musterseite).
 - Ersetzen an derselben Stelle (gleicher Fall) und Zurückzeigen aus einem neuen Satz (eigener Fall) im Text auseinanderhalten (Lernenden-Check).
+- Subjekt–Prädikat-Kongruenz in jedem Satz prüfen, auch wenn das Pronomen Subjekt sein könnte („Ea intrat“ mit ea = Neutrum Pl. als Subjekt ginge nicht; als Objekt missverständlich). Steht im Brief des Fachprüfers (Creator-Korrektur der Musterseite).
 - nostrum/vestrum und nostrī/vestrī sind mehrdeutig (Genitiv von nōs/vōs oder Form von noster/vester); nie nur eine
   Bedeutung lehren (Creator-Korrektur im Plan).

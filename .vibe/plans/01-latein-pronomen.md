@@ -233,9 +233,10 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite is-ea-id: Zeigerkarte und ZeigerSetzen (Vue, Logik, Tests), Wachstafel-SVG, Seite mit Einstieg, Erklärung, Merke, Wortblock, mind. 5 Übungen; zeigt das ganze Muster einer Seite
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
+      Creator: Musterseite is/ea/id: Ja, freigegeben – mit einer Korrektur, dann die übrigen Seiten nach diesem Muster. Fehler in is-zeiger: „Mārcus viās et templa videt. Ea intrat.“ geht nicht; ersetzen durch „… Ea laudat.“ → templa. Bitte alle Sätze der App einmal auf Subjekt–Prädikat-Kongruenz prüfen und das als Prüfpunkt in den Brief des Fachprüfers aufnehmen. Nächster Halt: Veröffentlichen (c).
 - [ ] Wiederholungsseite das-brauchst-du (recap der vier #529-Bausteine, Link auf den Deklinationsbaukasten); zeigt den Einstieg ins Kapitel
 - [ ] Seite personalpronomen (ego, tū, nōs, vōs, mēcum …); zeigt Zeigerkarte mit wechselndem Schreiber
 - [ ] Seite possessivpronomen (meus … vester, Vok. mī, Stolperstein nostrum/nostrī); zeigt Zeigerkarte mit zwei Pfeilen

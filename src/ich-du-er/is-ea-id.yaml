@@ -251,17 +251,17 @@ blocks:
                   message: "Iūlia ist weiblich. Eum ist männlich Singular: Such ein männliches Wort."
               regel: "Eum ist männlich Singular. Such ein männliches Wort im Singular."
               deutsch: Julia sucht den jungen Hund. Sie ruft ihn.
-            - woerter: [Mārcus, viās, et, templa, videt., Ea, intrat.]
+            - woerter: [Mārcus, viās, et, templa, videt., Ea, laudat.]
               pronomen: 5
               stamm: 1
               ziel: 3
               falsch:
                 - index: 1
-                  message: "viās ist weiblich Plural. Weiblich hieße es im Akkusativ eās. Ea kann auch sächlich Plural sein."
+                  message: "viās ist weiblich Plural. Weiblich Plural hieße im Akkusativ eās. Ea kann auch sächlich Plural sein."
                 - index: 0
                   message: "Mārcus ist männlich Singular. Ea ist weiblich Singular oder sächlich Plural."
               regel: "Ea kann weiblich Singular oder sächlich Plural sein. Prüf beide Möglichkeiten."
-              deutsch: Marcus sieht die Straßen und die Tempel. Er betritt sie.
+              deutsch: Marcus sieht die Straßen und die Tempel. Er lobt sie.
         examples:
           accepted:
             - { answer: 3, seed: 1 }
