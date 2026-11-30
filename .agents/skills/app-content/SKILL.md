@@ -127,10 +127,11 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 ## Figures
 
 - Vue-Baustein `Zeigerkarte` (`src/components/Zeigerkarte.vue`, Logik `Zeigerkarte.ts`, Test `Zeigerkarte.test.ts`),
-  kein Übungsbaustein. Props: `schild` (optional, Namensschild über dem Satz, z. B. „schreibt: Julia“), `varianten`
-  (Liste; je `woerter` (lateinische Wörter des Satzes), `pronomen` (Index), `stamm` (Zeichenzahl des Stamms, für die
-  gestrichelte Endung), `ziel` (Index des Bezugsworts, −1 = Namensschild), `deutsch` (deutscher Satz), `satz`
-  (Zeiger in Worten), optional `schildText` (Text des Namensschilds dieser Variante)), `texte` (Knopf, Hinweis).
+  kein Übungsbaustein. Props: `varianten` (Liste; je `woerter` (lateinische Wörter, ein oder zwei Sätze), `pronomen`
+  (Index), `stamm` (Zeichenzahl des Stamms; der Rest ist die gestrichelte Endung; = Wortlänge für ego, tū …), `ziel`
+  (Index des Bezugsworts, −1 = Namensschild), `deutsch`, `satz` (Zeiger in Worten), optional `schild`
+  (Namensschild über dem Satz, z. B. „schreibt: Julia“, „Brief an: Marcus“)), `texte` (`weiter`, `stand`, `deutsch`).
+  Das Bezugswort ist dick unterstrichen; die Seite erklärt Stamm/Endung/Unterstrich vor der Karte. Vorlage: `is-ea-id.yaml`.
   Knopf „Anderes Pronomen ▶“ schaltet die Varianten; Zustand per `aria-live`. Pfeil als SVG über den Wortkästchen,
   bei jeder Größe neu berechnet; der Satz in Worten steht immer darunter. Sie zeigt nur Erklärsätze, nie einen
   Übungssatz derselben Seite. `nojs`: alle Varianten als Text.
@@ -139,8 +140,10 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
   Wörter als Buttons (Tab, Pfeiltasten, Enter/Leertaste), Auswahl mit „●“ und `aria-pressed`, Zustand per
   `aria-live`. Kein Pfeil vor „Prüfen“; nach „Prüfen“ (checked) der Pfeil auf das gewählte Wort. `reason`: die
   `message` des gewählten Worts (`falsch`), sonst `regel`.
-- Wachstafeln (`src/images/tafel-*.svg`, eigene Zeichnung, CC-BY-4.0): brauner Rahmen, grauer Wachs, Schrift ≥ 30 bei
+- Wachstafeln (`src/images/tafel-brief.svg`, `tafel-hund.svg`, `tafel-fund.svg`, `tafel-besuch.svg`; eigene Zeichnung, CC-BY-4.0): brauner Rahmen, grauer Wachs, Schrift ≥ 30 bei
   640 px, unten ≥ 50 px frei. Sie zeigen nur den Einstiegstext, nie eine Lösung.
+- Rückblick-Bild `src/images/zeigerkarten-kapitel-1.svg` (Seite reflexivpronomen): fünf Kästen Pronomen → Ziel, Schrift
+  26, unten frei. Kapitel 2 bekommt ein eigenes Bild.
 - Farben der Bausteine: Pronomen und Pfeil in einer eigenen Farbe mit zweitem Merkmal (dicke Umrandung, Pfeilspitze);
   Stamm volle Linie, Endung gestrichelt; Texte über `--page-*`-Variablen.
 

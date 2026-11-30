@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -84,6 +84,15 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 | 2 Er, sie, es | `ich-du-er/is-ea-id.yaml` | `is-ea-id` | a- und o-Deklination (Seite 0) |
 | 3 Mein, dein, unser, euer | `ich-du-er/possessivpronomen.yaml` | `possessivpronomen` | adjektive-a-o-deklination (Seite 0) |
 | 4 Sein eigenes oder seins? | `ich-du-er/reflexivpronomen.yaml` | `reflexivpronomen` | – |
+
+### Prüfungen in Code (was behoben wurde)
+
+- Musterseite, Fachprüfung: is/id/eī als neue Endungen, I|d, dieser-Regel mit KNG, Aussprache eius/ea, Info Akk. Sg. f., eius nicht pauschal „sein“, Satz mit ea (Neutrum Pl.).
+- Musterseite, Lernenden-Check: Einleitung verriet die Einstiegsaufgabe; Pronomen/Bezugswort nur im Feedback; Zeichen der Karte unerklärt; nur Akkusative in der Karte; ZeigerSetzen per Buchstabenvergleich lösbar (jetzt anderer Fall und Störwörter); Fall-Regel beim Ersetzen; Tastaturhinweis.
+- Musterseite, Creator: „Ea intrat“ → „Ea laudat“; Kongruenzprüfung in den Brief des Fachprüfers.
+- Ganze App, Fachprüfung: Cornelia (11) ohne Kinder; Titel der Reflexivseite; Merke nostrum/nostrī/meī/tuī präzise (Zahl-/Fragewort, memoria nostrī); suum/eius-Karte mit dōnum statt amīcum (Quintus ist Marcus’ Freund); natürlichere Sätze (eum vocat, tabulam videt); pulcher in der Wiederholung; bona-Info vollständig.
+- Ganze App, Lernenden-Check: Quintus und Cornelia mit Alter auf der ersten Inhaltsseite eingeführt, keine zweite Einführung; nur Marcus hat einen Hund, keine Tochter; Brücke Seite 3→4 gleich der Wachstafel; ZeigerSetzen mit gemischten Schild-/Anrede-Sätzen und suus/sē-Sätzen mit Subjekt im ersten oder zweiten Satz; Stamm i- auch in iī/iīs; wahr/falsch eindeutig; Lösungstext ohne „Quīnte,.“.
+- Bewusst gelassen: „Loslegen“ der Startseite springt zur ersten Inhaltsseite (Laufzeit); Lösungsknopf bei Bausteinen neben „Prüfen“ (Laufzeit); Tabellen-Übungen melden nur „nicht richtig“ je Zeile (Laufzeit).
 
 ### Quellen
 
@@ -242,11 +251,11 @@ Lernende im 1. und 2. Lernjahr Latein (meist Klasse 6 und 7) lernen die Pronomen
 - [x] Seite possessivpronomen (meus … vester, Vok. mī, Stolperstein nostrum/nostrī); zeigt Zeigerkarte mit zwei Pfeilen
 - [x] Seite reflexivpronomen (sē, sibi, sēcum, suus vs. eius/eōrum) und Rückblick-SVG Deine Zeigerkarten; zeigt suum ↔ eius
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
