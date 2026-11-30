@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Ich, du, er und mein, dein, sein"
+summary: >-
+  Personalpronomen, is, ea, id, Possessivpronomen und Reflexivpronomen: Formen bestimmen und jedem Pronomen sein
+  Bezugswort zuordnen.
+pages: [is-ea-id]
