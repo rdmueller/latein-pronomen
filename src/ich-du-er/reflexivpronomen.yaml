@@ -133,6 +133,10 @@ blocks:
             forms: [catulī]
             gender: m
             source: junger Hund
+          - target: tabula
+            forms: [tabulae]
+            gender: f
+            source: Tafel, Wachstafel
           - target: equus
             forms: [equī]
             gender: m
@@ -162,18 +166,18 @@ blocks:
             keine: Noch keine Person gewählt.
             ohne: Tippe erst eine Person an.
           tasks:
-            - woerter: [Cornēlia, venit., Iūlia, catulum, suum, quaerit.]
+            - woerter: [Cornēlia, venit., Iūlia, tabulam, suam, quaerit.]
               pronomen: 4
               stamm: 2
               ziel: 2
               falsch:
                 - index: 0
-                  message: "Cornēlia ist nicht das Subjekt dieses Satzes. suum zeigt aufs Subjekt: auf die, die sucht."
+                  message: "Cornēlia ist nicht das Subjekt dieses Satzes. suam zeigt aufs Subjekt: auf die, die sucht."
                 - index: 3
-                  message: "catulum ist der Besitz. Der Pfeil zeigt auf den Besitzer, bei suus also aufs Subjekt."
-              regel: "suum zeigt aufs Subjekt: auf die, die im selben Satz etwas tut."
-              deutsch: Cornelia kommt. Julia sucht ihren (eigenen) jungen Hund.
-            - woerter: [Cornēlia, venit., Iūlia, catulum, eius, quaerit.]
+                  message: "tabulam ist der Besitz. Der Pfeil zeigt auf den Besitzer, bei suus also aufs Subjekt."
+              regel: "suam zeigt aufs Subjekt: auf die, die im selben Satz etwas tut."
+              deutsch: Cornelia kommt. Julia sucht ihre (eigene) Wachstafel.
+            - woerter: [Cornēlia, venit., Iūlia, tabulam, eius, quaerit.]
               pronomen: 4
               stamm: 1
               ziel: 0
@@ -181,18 +185,18 @@ blocks:
                 - index: 2
                   message: "Iūlia ist das Subjekt. eius zeigt auf eine andere Person."
                 - index: 3
-                  message: "catulum ist der Besitz. eius zeigt auf den Besitzer: eine andere Person."
+                  message: "tabulam ist der Besitz. eius zeigt auf den Besitzer: eine andere Person."
               regel: "eius zeigt auf eine andere Person als das Subjekt."
-              deutsch: Cornelia kommt. Julia sucht ihren jungen Hund (den von Cornelia).
-            - woerter: [Mārcus, venit., Quīntus, sē, dēfendit.]
-              pronomen: 3
+              deutsch: Cornelia kommt. Julia sucht ihre Wachstafel (die von Cornelia).
+            - woerter: [Quīntus, sē, dēfendit., Mārcus, venit.]
+              pronomen: 1
               stamm: 2
-              ziel: 2
+              ziel: 0
               falsch:
-                - index: 0
-                  message: "Mārcus ist nicht das Subjekt dieses Satzes. sē zeigt aufs Subjekt."
+                - index: 3
+                  message: "Mārcus ist das Subjekt des anderen Satzes. sē zeigt aufs Subjekt seines eigenen Satzes."
               regel: "sē zeigt aufs Subjekt: auf den, der im selben Satz etwas tut."
-              deutsch: Marcus kommt. Quintus verteidigt sich.
+              deutsch: Quintus verteidigt sich. Marcus kommt.
             - woerter: [Mārcus, venit., Quīntus, eum, vocat.]
               pronomen: 3
               stamm: 1
@@ -202,15 +206,19 @@ blocks:
                   message: "Quīntus ist das Subjekt. Zeigte das Pronomen auf ihn, stünde sē."
               regel: "eum zeigt auf einen anderen als das Subjekt."
               deutsch: Marcus kommt. Quintus ruft ihn.
-            - woerter: [Cornēlia, equōs, suōs, vocat.]
-              pronomen: 2
+            - woerter: [Quīntus, Iūliam, videt., Iūlia, catulum, Mārcī, et, tabulam, suam, quaerit.]
+              pronomen: 8
               stamm: 2
-              ziel: 0
+              ziel: 3
               falsch:
                 - index: 1
-                  message: "equōs ist der Besitz; nach ihm richtet sich die Endung -ōs. Der Pfeil zeigt aufs Subjekt."
-              regel: "suōs zeigt aufs Subjekt."
-              deutsch: Cornelia ruft ihre (eigenen) Pferde.
+                  message: "Iūliam steht im ersten Satz. suam zeigt aufs Subjekt seines eigenen Satzes."
+                - index: 0
+                  message: "Quīntus ist das Subjekt des ersten Satzes. suam zeigt aufs Subjekt seines eigenen Satzes."
+                - index: 5
+                  message: "Mārcī ist Genitiv (wessen?), nicht das Subjekt. suam zeigt aufs Subjekt seines Satzes."
+              regel: "suam zeigt aufs Subjekt des Satzes, in dem es steht."
+              deutsch: Quintus sieht Julia. Julia sucht den jungen Hund des Marcus und ihre (eigene) Wachstafel.
         examples:
           accepted:
             - { answer: 2, seed: 1 }
@@ -238,14 +246,14 @@ blocks:
         languages: { source: de, target: la }
         mode: choice
         items:
-          - source: Julia sieht ihren eigenen Hund.
-            target: "Iūlia catulum [suum] videt."
-            distractors: [[eius, suam]]
+          - source: Marcus sieht seinen eigenen Hund.
+            target: "Mārcus catulum [suum] videt."
+            distractors: [[eius, sua]]
             mistakes:
-              - answer: suam
-                message: "Die Endung richtet sich nach dem Besitz, nicht nach Julia. catulum ist männlich."
+              - answer: sua
+                message: "sua ist Nominativ. catulum ist Akkusativ (wen sieht Marcus?), männlich."
               - answer: eius
-                message: "eius zeigt auf eine andere Person. Hier ist es Julias eigener Hund."
+                message: "eius zeigt auf eine andere Person. Hier ist es Marcus’ eigener Hund."
           - source: "Quintus kommt. Marcus sieht sein Pferd (das von Quintus)."
             target: "Quīntus venit. Mārcus equum [eius] videt."
             distractors: [[suum, eum]]
@@ -318,8 +326,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Julia fragt nach: Es ist Marcus’ eigener Hund. Lateinisch stünde also suum, nicht eius. Du hast jetzt alle
-          Zeiger von Kapitel 1:
+          Julia fragt nach: Es ist Marcus’ eigener Hund. Lateinisch stünde also suum, nicht eius. Damit kennst du
+          alle Zeiger dieses Kapitels:
       - type: figure
         image: images/zeigerkarten-kapitel-1.svg
         alt: "Fünf Zeigerkarten: ego, tū zeigen auf Schreiber und Angesprochenen; is, ea, id zurück auf ein Wort davor; meus, tuus auf den Besitzer, die Endung nach dem Besitz; suus, sē aufs Subjekt; eius, eōrum auf einen anderen."

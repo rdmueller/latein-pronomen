@@ -37,7 +37,7 @@ blocks:
     text: >-
       Ein Wort besteht aus Stamm und Endung: amīc|a, amīc|us, dōn|um. Ein Adjektiv richtet sich in Fall, Zahl und
       Geschlecht nach seinem Nomen: amīca bona, amīcus bonus, dōnum bonum. Diese drei heißen kurz KNG
-      (Kasus, Numerus, Genus).
+      (Kasus, Numerus, Genus). Bei pulcher, pulchra, pulchrum (schön) fällt das e weg: pulchr|a, pulchr|um.
   - type: single-choice
     id: wiederholung-kng
     text: "Welche Form von bonus passt zu puellam (Akk. Sg. f.)?"

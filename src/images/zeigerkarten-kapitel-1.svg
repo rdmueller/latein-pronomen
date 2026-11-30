@@ -32,7 +32,7 @@
     </g>
     <g transform="translate(0,436)">
       <rect x="16" y="0" width="190" height="64" rx="10" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3"/>
-      <text x="111" y="42" text-anchor="middle" font-weight="bold" fill="#1f5fbf">eius, eōrum</text>
+      <text x="111" y="42" text-anchor="middle" font-weight="bold" fill="#1f5fbf">eius, eōrum …</text>
       <path d="M 210 32 L 290 32" stroke="#1f5fbf" stroke-width="4" marker-end="url(#s)"/>
       <text x="304" y="42">auf einen anderen</text>
     </g>

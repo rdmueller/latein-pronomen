@@ -146,10 +146,6 @@ blocks:
             forms: [tabulae]
             gender: f
             source: Tafel, Wachstafel
-          - target: fīlia
-            forms: [fīliae]
-            gender: f
-            source: Tochter
           - target: equus
             forms: [equī]
             gender: m
@@ -232,6 +228,18 @@ blocks:
                   message: "hortum ist der Besitz. Der Pfeil zeigt auf die Besitzerin."
               regel: "meum (mein) zeigt auf die, die schreibt."
               deutsch: Quintus sieht meinen Garten (den von Julia).
+            - schild: "schreibt: Julia"
+              woerter: ["Quīnte,", Mārcus, equum, tuum, videt.]
+              pronomen: 3
+              stamm: 2
+              ziel: 0
+              falsch:
+                - index: -1
+                  message: "Julia schreibt. tuum (dein) zeigt aber auf den, der angeredet wird."
+                - index: 2
+                  message: "equum ist der Besitz. Der Pfeil zeigt auf den Besitzer."
+              regel: "tuum (dein) zeigt auf den, der angeredet wird."
+              deutsch: Quintus, Marcus sieht dein Pferd.
         examples:
           accepted:
             - { answer: -1, seed: 1 }
@@ -243,15 +251,15 @@ blocks:
         id: poss-zuordnen
         text: Ordne jeder deutschen Wendung die lateinische zu.
         pairs:
-          - left: meine Tochter
-            right: fīlia mea
+          - left: mein Garten
+            right: hortus meus
           - left: dein Pferd
             right: equus tuus
           - left: unser Buch
             right: liber noster
           - left: eure Wachstafel
             right: tabula vestra
-        distractors: [fīlia meus, equus tua]
+        distractors: [hortus mea, equus tua]
         explanation: Die Endung richtet sich nach dem Nomen, also nach dem Besitz, nicht nach dem Besitzer.
       - type: language-task
         id: poss-waehlen
@@ -259,12 +267,12 @@ blocks:
         languages: { source: de, target: la }
         mode: choice
         items:
-          - source: Quintus sieht deine Tochter.
-            target: "Quīntus fīliam [tuam] videt."
+          - source: Quintus sieht deine Wachstafel.
+            target: "Quīntus tabulam [tuam] videt."
             distractors: [[tuum, tua]]
             mistakes:
               - answer: tuum
-                message: "tuum passt zu männlichen oder sächlichen Wörtern. fīliam ist weiblich, Akk. Sg. (wie amīcam bonam)."
+                message: "tuum passt zu männlichen oder sächlichen Wörtern. tabulam ist weiblich, Akk. Sg. (wie amīcam bonam)."
           - source: Julia sucht unser Pferd.
             target: "Iūlia equum [nostrum] quaerit."
             distractors: [[nostram, noster]]

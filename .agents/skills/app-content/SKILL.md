@@ -50,7 +50,8 @@ Reflexivum im AcI und indirekt reflexiv (#534), Deklination der Nomen (#529).
 - Länge: höchstens 350 Wörter Erklärtext und 350 Wörter in Aufgaben/Feedback pro Seite; höchstens 4 Textblöcke in Folge.
 - Geschichte (erfunden, auf der ersten Seite so gesagt): Marcus (12) und seine Cousine Julia (11) leben in Rom und
   schreiben sich Briefe auf Wachstafeln. Marcus hat einen jungen Hund (catulus), der wegläuft und wiederkommt.
-  Quintus ist Marcus’ Freund, Cornelia Julias Freundin. Seite 1: Julias Brief („Ich warte auf dich“). Seite 2:
+  Quintus (12) ist Marcus’ Freund, Cornelia (11) Julias Freundin; alle vier auf der Seite personalpronomen eingeführt
+  (Alter, Rom, erfunden), danach nur mit Namen. Nur Marcus hat einen Hund; niemand hat Kinder oder Töchter. Seite 1: Julias Brief („Ich warte auf dich“). Seite 2:
   Marcus schreibt, dass der Hund weg ist. Seite 3: Wem gehört was? (mein Hund, dein Buch). Seite 4: Quintus ist zu
   Besuch – wessen Hund ist gemeint? Im deutschen Text deutsche Namen (Marcus, Julia), im Latein Mārcus, Iūlia.
 - Verben: nur 3. Person als feste Wörter mit Bedeutung („videt – er/sie sieht“). Stehen ego/tū/nōs/vōs im
@@ -109,7 +110,7 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 
 - Namen: Mārcus, Iūlia, Quīntus, Cornēlia (alle Wiktionary, la-proper noun).
 - das-brauchst-du: amīca, amīcae f. Freundin; amīcus, amīcī m. Freund; dōnum, dōnī n. Geschenk; bonus, bona, bonum
-  gut; puella, puellae f. Mädchen.
+  gut; puella, puellae f. Mädchen; pulcher, pulchra, pulchrum schön (für noster/vester, e fällt weg).
 - personalpronomen: E ego, tū, nōs, vōs mit allen Formen; dō „ich gebe“ (fest); epistula, epistulae f. Brief;
   videt er/sie sieht (nur Zeigerkarte); memoria, ūnus (nur Merke). Ü exspectat er/sie wartet auf, erwartet; vocat er/sie ruft; laudat er/sie lobt; dat er/sie
   gibt; dōnum; Quīntus (Vok. Quīnte); cum mit (+ Abl.); quis? wer?
@@ -117,10 +118,10 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
   Straße; templum, templī n. Tempel; vīlla, vīllae f. Landhaus; hortus, hortī m. Garten; forum, forī n. Marktplatz; magnus, magna, magnum groß; venit er/sie kommt; est er/sie/es ist;
   quaerit er/sie sucht; intrat er/sie betritt; vocat; et.
 - possessivpronomen: E amīcus, amīca, dōnum, venit, laudat; meus, tuus, noster, vester; memoria (nur Merke). Ü liber, librī m. Buch; tabula, tabulae f.
-  Tafel, Wachstafel; fīlia, fīliae f. Tochter; equus, equī m. Pferd; ūnus, ūna, ūnum einer, eine, eines; magnus; videt; quaerit; est; hortus;
+  Tafel, Wachstafel; equus, equī m. Pferd; ūnus, ūna, ūnum einer, eine, eines; magnus; videt; quaerit; est; hortus;
   Quīntus (Vok.).
 - reflexivpronomen: E Quīntus, dōnum, laudat, amīcus, videt; adest er/sie ist da (nur Zeigerkarte); suus, sē, sibi, suī,
-  sēcum. Ü Cornēlia; cēna, cēnae f. Essen, Mahlzeit; catulus; equus; venit; quaerit; vocat; videt; dēfendit er/sie
+  sēcum. Ü Cornēlia; cēna, cēnae f. Essen, Mahlzeit; catulus; tabula; equus; venit; quaerit; vocat; videt; dēfendit er/sie
   verteidigt. (Cornelia ist 11: keine Sätze über ihre Kinder.)
 
 ## Figures
@@ -167,5 +168,7 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 - ZeigerSetzen: Übungssätze so wählen, dass die Endung des Pronomens nicht einfach zur Endung des Bezugsworts passt (anderer Fall, z. B. Nominativ is/ea nach Akkusativ, oder ein Störwort mit gleicher Endung): sonst lösen Lernende durch Buchstabenvergleich (Lernenden-Check der Musterseite).
 - Ersetzen an derselben Stelle (gleicher Fall) und Zurückzeigen aus einem neuen Satz (eigener Fall) im Text auseinanderhalten (Lernenden-Check).
 - Subjekt–Prädikat-Kongruenz in jedem Satz prüfen, auch wenn das Pronomen Subjekt sein könnte („Ea intrat“ mit ea = Neutrum Pl. als Subjekt ginge nicht; als Objekt missverständlich). Steht im Brief des Fachprüfers (Creator-Korrektur der Musterseite).
+- ZeigerSetzen auf einer Seite nicht mit einem Trick lösbar machen: Schild und Anrede im selben Satz mischen (pers, poss); bei suus/sē Sätze, in denen das Subjekt im ersten oder zweiten Satz steht und ein Störwort im Akkusativ oder Genitiv (Lernenden-Check der ganzen App).
+- Story-Fakten (Alter, wer was besitzt) vor jedem Übungssatz prüfen: keine Kinder für Elfjährige (Fachprüfung, Lernenden-Check).
 - nostrum/vestrum und nostrī/vestrī sind mehrdeutig (Genitiv von nōs/vōs oder Form von noster/vester); nie nur eine
   Bedeutung lehren (Creator-Korrektur im Plan).

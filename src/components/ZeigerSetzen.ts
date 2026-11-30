@@ -62,7 +62,7 @@ export function generate(seed: number, props: Props): Aufgabe {
 
 /** The word of an index, or the name tag. */
 export const wortVon = (task: Aufgabe, index: number): string =>
-  index === -1 ? (task.schild ?? "") : (task.woerter[index] ?? "");
+  index === -1 ? (task.schild ?? "") : (task.woerter[index] ?? "").replace(/[.,!?;:]+$/, "");
 
 /** Whether the tapped word is the reference word. */
 export function check(task: Aufgabe, answer: Answer): boolean {

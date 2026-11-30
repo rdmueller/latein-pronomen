@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Marcus schreibt seiner Cousine Julia auf einer Wachstafel. Die beiden sind erfunden. Nach dieser Seite
+          Marcus schreibt Julia wieder auf einer Wachstafel. Nach dieser Seite
           kannst du alle Formen von **is, ea, id** bestimmen, übersetzen und das Wort finden, auf das sie zeigen. Auf
           der Seite davor hast du gesehen: ego und tū zeigen auf den Schreiber und den Angesprochenen.
       - type: figure
@@ -38,12 +38,12 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Ein Wort wie „ihn“ heißt **Fürwort (Pronomen)**: Es steht für ein anderes Wort. Das Wort, für das es
-          steht, heißt **Bezugswort**. Stell dir das Pronomen als Pfeil vor, der zurück auf sein Bezugswort zeigt.
+          „ihn“ ist ein Fürwort (Pronomen), wie du es kennst. Neu ist: Es steht für ein anderes Wort im Text. Dieses
+          Wort heißt **Bezugswort**. Stell dir das Pronomen als Pfeil vor, der zurück auf sein Bezugswort zeigt.
       - type: text
         text: >-
           In der Zeigerkarte steht das Pronomen in zwei Kästchen wie im Regal: der Stamm mit voller Linie, die Endung
-          gestrichelt. Der Stamm von is, ea, id ist e-, nur in is und id i-. Das Bezugswort ist dick unterstrichen.
+          gestrichelt. Der Stamm von is, ea, id ist e-, nur in is, id, iī und iīs i-. Das Bezugswort ist dick unterstrichen.
           Drück auf **Anderes Pronomen ▶** und schau, was sich ändert.
       - type: vue-component
         component: Zeigerkarte
@@ -358,7 +358,7 @@ blocks:
           An derselben Stelle hat das Pronomen den Fall des Nomens.
       - type: true-false
         id: is-wahr
-        text: "Mārcus forum intrat. Id laudat. – Die Übersetzung heißt: „Er betritt den Marktplatz. Er lobt es.“"
+        text: "Mārcus forum intrat. Id laudat. – Der zweite Satz heißt übersetzt: „Er lobt es.“"
         answer: false
         hint: Wie heißt forum auf Deutsch, mit Artikel?
         explanation: id ist richtig, denn forum ist sächlich. Deutsch heißt es aber „der Marktplatz“, also „Er lobt ihn.“

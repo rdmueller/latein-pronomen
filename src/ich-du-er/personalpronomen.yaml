@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Marcus (12) und seine Cousine Julia (11) wohnen in Rom. Sie schreiben sich Briefe auf Wachstafeln. Die
-          beiden sind erfunden. Nach dieser Seite kannst du ego, tū, nōs und vōs in allen Fällen erkennen und
+          Marcus (12) und seine Cousine Julia (11) wohnen in Rom. Sie schreiben sich Briefe auf Wachstafeln. Quintus
+          (12) ist Marcus’ Freund, Cornelia (11) Julias Freundin. Alle vier sind erfunden. Nach dieser Seite kannst du ego, tū, nōs und vōs in allen Fällen erkennen und
           übersetzen.
       - type: figure
         image: images/tafel-brief.svg
@@ -108,7 +108,7 @@ blocks:
           - [Vok., "– · vōs (ihr!)"]
       - type: text
         text: >-
-          cum (mit) hängt sich hinten an: mēcum heißt „mit mir“. Die Verben auf dieser Seite stehen in der Form für
+          cum (mit) hängt sich hinten an: mēcum heißt „mit mir“. Die Verben in den Übungen stehen in der Form für
           „er, sie“ (videt – er/sie sieht). Wie Verben ihre Formen bilden, übst du im
           [Konjugationsbaukasten](https://rdmueller.github.io/latein-konjugation/).
   - type: section
@@ -206,6 +206,30 @@ blocks:
                   message: "Mārcus gibt etwas. tibi (dir) zeigt auf den, an den der Brief geht."
               regel: "tibi (dir) zeigt auf den, an den der Brief geht."
               deutsch: Marcus gibt dir (Quintus) ein Geschenk.
+            - schild: "schreibt: Julia"
+              woerter: ["Quīnte,", Mārcus, mē, vocat.]
+              pronomen: 2
+              stamm: 2
+              ziel: -1
+              falsch:
+                - index: 0
+                  message: "Quīntus wird angeredet. mē (mich) zeigt aber auf die, die schreibt."
+                - index: 1
+                  message: "Mārcus ruft. mē (mich) zeigt auf die, die schreibt."
+              regel: "mē (mich) zeigt auf die, die schreibt."
+              deutsch: Quintus, Marcus ruft mich (Julia).
+            - schild: "schreibt: Julia"
+              woerter: ["Quīnte,", Mārcus, tē, vocat.]
+              pronomen: 2
+              stamm: 2
+              ziel: 0
+              falsch:
+                - index: -1
+                  message: "Julia schreibt. tē (dich) zeigt aber auf den, der angeredet wird."
+                - index: 1
+                  message: "Mārcus ruft. tē (dich) zeigt auf den, der angeredet wird."
+              regel: "tē (dich) zeigt auf den, der angeredet wird."
+              deutsch: Quintus, Marcus ruft dich.
         examples:
           accepted:
             - { answer: -1, seed: 1 }
