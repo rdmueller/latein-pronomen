@@ -20,7 +20,7 @@ const props = defineProps<{
     regel: string;
     deutsch: string;
   }[];
-  texte: { frage: string; gewaehlt: string; keine: string; ohne: string };
+  texte: { frage: string; tastatur: string; gewaehlt: string; keine: string; ohne: string };
   /** The task number, which the explainer gives. */
   seed: number;
   /** Whether the explainer checked the answer given now. */
@@ -171,6 +171,7 @@ watch(
       </p>
     </div>
     <p class="zeiger-setzen-status" aria-live="polite">{{ status }}</p>
+    <p class="zeiger-setzen-tastatur">{{ texte.tastatur }}</p>
   </div>
 </template>
 
@@ -276,6 +277,12 @@ marker path.zeiger-setzen-schlecht {
 
 .zeiger-setzen-endung {
   border: 3px dashed var(--zeiger);
+}
+
+.zeiger-setzen-tastatur {
+  margin: 0.25rem 0 0;
+  color: var(--page-muted);
+  font-size: 0.875rem;
 }
 
 .zeiger-setzen-status {

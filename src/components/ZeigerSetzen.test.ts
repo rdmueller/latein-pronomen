@@ -16,6 +16,7 @@ import type { Props } from "./ZeigerSetzen.ts";
 const props: Props = {
   texte: {
     frage: "Auf welches Wort zeigt {pronomen}?",
+    tastatur: "Tab, Pfeiltasten, Enter",
     gewaehlt: "Gewählt: {wort}",
     keine: "Noch kein Wort gewählt.",
     ohne: "Tippe erst ein Wort an.",

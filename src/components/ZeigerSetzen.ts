@@ -33,6 +33,8 @@ export interface Aufgabe {
 export interface Texte {
   /** The task, with {pronomen}, e.g. "Auf welches Wort zeigt {pronomen}? Tippe es an." */
   frage: string;
+  /** How to use it with the keyboard, shown below the task. */
+  tastatur: string;
   /** The state, with {wort}, e.g. "Gewählt: {wort}". */
   gewaehlt: string;
   /** The state before a choice. */

@@ -113,8 +113,8 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 - personalpronomen: E ego, tū, nōs, vōs mit allen Formen; dō „ich gebe“ (fest); epistula, epistulae f. Brief.
   Ü videt er/sie sieht; exspectat er/sie wartet auf, erwartet; vocat er/sie ruft; laudat er/sie lobt; dat er/sie
   gibt; cum mit (+ Abl.); et und; quis? wer?
-- is-ea-id: E amīca, servus, servī m. Sklave; dōnum; laudat; lūna, lūnae f. Mond (nur Merke); puella (nur „dieser“-Beispiel). Ü catulus, catulī m. junger Hund; via, viae f. Weg,
-  Straße; templum, templī n. Tempel; vīlla, vīllae f. Landhaus; hortus, hortī m. Garten; forum, forī n. Marktplatz;
+- is-ea-id: E amīca, servus, servī m. Sklave; dōnum (Pl. dōna); laudat; vocat; lūna, lūnae f. Mond (nur Merke); puella (nur „dieser“-Beispiel). Ü catulus, catulī m. junger Hund; via, viae f. Weg,
+  Straße; templum, templī n. Tempel; vīlla, vīllae f. Landhaus; hortus, hortī m. Garten; forum, forī n. Marktplatz; magnus, magna, magnum groß; venit er/sie kommt; est er/sie/es ist;
   quaerit er/sie sucht; intrat er/sie betritt; puella.
 - possessivpronomen: E amīcus, amīca, dōnum; meus, tuus, noster, vester. Ü liber, librī m. Buch; tabula, tabulae f.
   Tafel, Wachstafel; fīlia, fīliae f. Tochter; equus, equī m. Pferd; ūnus, ūna, ūnum einer, eine, eines; catulus,
@@ -134,10 +134,10 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
   bei jeder Größe neu berechnet; der Satz in Worten steht immer darunter. Sie zeigt nur Erklärsätze, nie einen
   Übungssatz derselben Seite. `nojs`: alle Varianten als Text.
 - Übungsbaustein `ZeigerSetzen` (`src/components/ZeigerSetzen.vue`, Logik `ZeigerSetzen.ts`, Test): Props `tasks`
-  (je `woerter`, `pronomen`, `stamm`, `ziel`, optional `schild`, `wrong` (je `index`, `message`), `regel`), `texte`.
+  (je `woerter`, `pronomen`, `stamm`, `ziel`, optional `schild`, `falsch` (je `index`, `message`), `regel`, `deutsch`), `texte` (frage, tastatur, gewaehlt, keine, ohne).
   Wörter als Buttons (Tab, Pfeiltasten, Enter/Leertaste), Auswahl mit „●“ und `aria-pressed`, Zustand per
   `aria-live`. Kein Pfeil vor „Prüfen“; nach „Prüfen“ (checked) der Pfeil auf das gewählte Wort. `reason`: die
-  `message` des gewählten Worts, sonst `regel`.
+  `message` des gewählten Worts (`falsch`), sonst `regel`.
 - Wachstafeln (`src/images/tafel-*.svg`, eigene Zeichnung, CC-BY-4.0): brauner Rahmen, grauer Wachs, Schrift ≥ 30 bei
   640 px, unten ≥ 50 px frei. Sie zeigen nur den Einstiegstext, nie eine Lösung.
 - Farben der Bausteine: Pronomen und Pfeil in einer eigenen Farbe mit zweitem Merkmal (dicke Umrandung, Pfeilspitze);
@@ -164,5 +164,7 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 
 ## Rules learned from mistakes
 
+- ZeigerSetzen: Übungssätze so wählen, dass die Endung des Pronomens nicht einfach zur Endung des Bezugsworts passt (anderer Fall, z. B. Nominativ is/ea nach Akkusativ, oder ein Störwort mit gleicher Endung): sonst lösen Lernende durch Buchstabenvergleich (Lernenden-Check der Musterseite).
+- Ersetzen an derselben Stelle (gleicher Fall) und Zurückzeigen aus einem neuen Satz (eigener Fall) im Text auseinanderhalten (Lernenden-Check).
 - nostrum/vestrum und nostrī/vestrī sind mehrdeutig (Genitiv von nōs/vōs oder Form von noster/vester); nie nur eine
   Bedeutung lehren (Creator-Korrektur im Plan).
