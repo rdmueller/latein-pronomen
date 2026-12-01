@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -44,6 +44,9 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 - Relativsatz als Satzbau nur verlinkt: https://lernapps.net/apps/map/latein/c/relativsatz/ (#532) (creator).
 - Katalog: `grades: [6, 7, 8, 9]`, summary um Kapitel 2 und 3 ergänzt (creator).
 - Kein `scope` (wie Version 1).
+- Verben in allen Personen, wo der Satz es verlangt (Formen aus #531 Kap. 1–4); die Regel „nur 3. Person“ aus Version 1 gilt hier nicht (creator).
+- Geschichte bestätigt: dieselben Figuren, Rundgang (Kap. 2), Rätsel um die Wachstafel (Kap. 3); Ton für Kl. 8/9: kurze, pfiffige Nachrichten, nicht kindlich. Ortsangaben lieber allgemein („der Tempel dort drüben“) als falsch; echte Inschriften/Zitate nur mit Quelle (creator).
+- aliquī (adjektivisch) nur, wenn eine Übung es braucht; sonst aliquis/aliquid (guess).
 
 ## Notes
 
@@ -60,17 +63,17 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 
 ### Wie Lernende hinkommen und welche Fehlvorstellung das Feedback fängt
 
-- `demonstrativpronomen`: Die Zeigerkarte zeigt zusätzlich die Nähe: hic – hier bei mir (dieser hier), iste – da bei dir (dieser da, oft abwertend), ille – dort, weit weg (jener; auch „der berühmte“). Sie leiten die Formen aus is, ea, id ab: Gen. Sg. -īus (illīus wie eius), Dat. Sg. -ī (illī wie eī), sonst a-/o-Endungen; hic ist eigen (huius, huic, hunc, hanc, hōc, hāc). Stolpersteine (mit allen Möglichkeiten, nie „heißt nicht X, sondern Y“): haec (Nom. Sg. f. oder Nom./Akk. Pl. n.), illī (Dat. Sg. oder Nom. Pl. m.), illa/illā, hoc/hōc, illud (Nom./Akk. Sg. n.) neben illum. Fehlvorstellung: ille heißt „er“ (kann es, aber meist „jener“); hic…ille im Text: hic = das Nähere/Letztgenannte.
+- `demonstrativpronomen`: Die Zeigerkarte zeigt zusätzlich die Nähe: hic – hier bei mir (dieser hier), iste – da bei dir (dieser da, oft abwertend), ille – dort, weit weg (jener; auch „der berühmte“). Sie leiten die Formen von ille/iste aus is, ea, id ab: Gen. Sg. -īus (illīus wie eius), Dat. Sg. -ī (illī wie eī), sonst a-/o-Endungen. hic ist anders: huius, huic (nicht „-īus/-ī“), hunc, hanc, hōc, hāc (creator). Bedeutungsfarben je höchstens ein Satz, nur am Beispiel: iste oft abwertend („dieser da!“), ille „jener berühmte“ (creator). Stolpersteine (mit allen Möglichkeiten, nie „heißt nicht X, sondern Y“): haec (Nom. Sg. f. oder Nom./Akk. Pl. n.), illī (Dat. Sg. oder Nom. Pl. m.), illa/illā, hoc/hōc, illud (Nom./Akk. Sg. n.) neben illum. Fehlvorstellung: ille heißt „er“ (kann es, aber meist „jener“); hic…ille im Text: hic = das Nähere/Letztgenannte.
 - `ipse-und-idem`: ipse betont (Mārcus ipse – Marcus selbst) und steht beim Wort, das es betont; idem = is + -dem (eadem, eundem, eōrundem: m vor d wird n) zeigt zurück auf dasselbe. Fehlvorstellungen: ipse mit sē verwechseln (Mārcus sē laudat „lobt sich“ vs. Mārcus ipse laudat „Marcus selbst lobt“); eundem für eum halten (übersehenes -dem); idem (n.) und īdem (m.) verwechseln; ipsum = Neutrum nur.
-- `relativpronomen`: Der Pfeil springt über die Satzgrenze zurück aufs Bezugswort. Wie bei is: Geschlecht und Zahl vom Bezugswort, den Fall aus dem eigenen (Relativ-)Satz. Formen: quī, quae, quod; cuius; cui; quem, quam, quod; quō, quā, quō; Pl. quī, quae, quae; quōrum, quārum, quōrum; quibus; quōs, quās, quae. Stolpersteine: quae (Nom. Sg. f.; Nom. Pl. f.; Nom./Akk. Pl. n.), quī (Nom. Sg./Pl. m.), quibus (Dat./Abl. Pl.), quod (Nom./Akk. Sg. n.). Fehlvorstellung: der Fall des Relativpronomens richte sich nach dem Bezugswort. Den Relativsatz als Satzbau nur verlinken.
+- `relativpronomen`: Der Pfeil springt über die Satzgrenze zurück aufs Bezugswort. Wie bei is: Geschlecht und Zahl vom Bezugswort, den Fall aus dem eigenen (Relativ-)Satz. Formen: quī, quae, quod; cuius; cui; quem, quam, quod; quō, quā, quō; Pl. quī, quae, quae; quōrum, quārum, quōrum; quibus; quōs, quās, quae. Stolpersteine: quae (Nom. Sg. f.; Nom. Pl. f.; Nom./Akk. Pl. n.), quī (Nom. Sg./Pl. m.), quibus (Dat./Abl. Pl.), quod (Nom./Akk. Sg. n.). Fehlvorstellung: der Fall des Relativpronomens richte sich nach dem Bezugswort. Den Relativsatz als Satzbau nur verlinken. Hinweis: quod kommt in #532 auch als „weil“ vor; hier entscheidet der Satz, ob es ein Bezugswort im Neutrum Singular gibt (creator).
 - `interrogativpronomen`: Die Zeigerkarte zeigt Frage und Antwort: quis/quid zeigt auf das Gesuchte (Schild: die Antwort). quis? quid? stehen allein (wer? was?), quī, quae, quod beim Nomen (welcher?, quī puer? – welcher Junge?). Formen sonst wie beim Relativum (cuius, cui, quem …). Fehlvorstellung: quis für ein Relativpronomen halten; quid mit quod verwechseln.
-- `indefinitpronomen`: Baukasten aus quis + Vorsilbe/Nachsilbe: ali|quis (irgendwer), quī|dam (ein gewisser: bekannt, aber nicht genannt), quis|que (jeder). Der quis-Teil wird gebeugt, -dam/-que bleiben (Stamm/Endung-Bild). Zeigerkarte: Schild „irgendwer, unbekannt“, „ein bestimmter, Name nicht genannt“, „jeder einzelne“. Fehlvorstellung: quīdam = „irgendeiner“ (es meint einen bestimmten); quisque = „wer auch immer“; Formen im Inneren (quendam: m vor d → n, cuiusdam).
+- `indefinitpronomen`: Baukasten aus quis + Vorsilbe/Nachsilbe: ali|quis (irgendwer), quī|dam (ein gewisser: bekannt, aber nicht genannt), quis|que (jeder). Der quis-Teil wird gebeugt, -dam/-que bleiben (Stamm/Endung-Bild). Zeigerkarte: Schild „irgendwer, unbekannt“, „ein bestimmter, Name nicht genannt“, „jeder einzelne“. Fehlvorstellung: quīdam = „irgendeiner“ (es meint einen bestimmten); quisque = „wer auch immer“; Formen im Inneren (quendam, quōrundam/quārundam: m vor d → n, cuiusdam). aliquis: Neutrum Pl. aliqua (nicht *aliquae*), ebenso f. Sg. von aliquī. quisque: quidque (substantivisch) / quodque (adjektivisch); echtes Beispiel suum cuique (creator).
 
 ### Umfang
 
 - Drin: hic, iste, ille (alle Formen), ipse, īdem/eadem/idem (alle Formen), quī/quae/quod (alle Formen), quis/quid und quī/quae/quod als Fragewort, aliquis/aliquid, quīdam/quaedam/quoddam (quiddam), quisque/quidque – je die Formen, die die Seite braucht, Tabellen vollständig im Singular und Plural.
 - Draußen: Relativsatz und relativischer Satzanschluss als Satzbau (#532, nur Link), Fragesätze als Satzbau, Indefinita nach sī/nisi/nē/num, quisquam/ūllus/nēmō, uter/uterque, AcI (#534). Kapitel 1 bleibt unverändert.
-- Wörter: Nomen aller Deklinationen aus #529 (auch u-, e-Deklination, i-Stämme), je mit Bedeutung im Wortblock; Verben weiter nur 3. Person als feste Wörter; Relativsätze im Indikativ, 3. Person.
+- Wörter: Nomen aller Deklinationen aus #529 (auch u-, e-Deklination, i-Stämme), je mit Bedeutung im Wortblock; Verben in allen Personen aus #531 Kap. 1–4, wo der Satz es verlangt; Relativsätze im Indikativ.
 
 ### Quellen
 
@@ -100,8 +103,9 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: Die Zeigerkarte bekommt nur ein Feld dazu, Muster und Seitenaufbau stehen im Content-Guide) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Go für Recherche und Plan, mit Ergänzungen: hic ist anders (huius, huic; -īus/-ī gilt für ille, iste, ipse); Bedeutungsfarben iste/ille je höchstens ein Satz; eadem/eādem als Stolperstein; quod-Hinweis (#532 „weil“); aliquis Neutrum Pl. aliqua, quōrundam, quisque mit quidque/quodque, suum cuique; Verben in allen Personen aus #531 erlaubt. Geschichte: ja, dieselben Figuren, Rundgang und Rätsel, Ton für Kl. 8/9 pfiffig, Ortsangaben lieber allgemein, Inschriften nur mit Quelle. Weiter mit der Musterseite demonstrativpronomen.
 
 ### Answers
 
@@ -120,16 +124,17 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Go für Recherche und Plan, mit Ergänzungen (siehe Checkpoint research). Weiter mit der Musterseite demonstrativpronomen.
 
 ### Content method
 
@@ -145,7 +150,7 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 
 **Pro Seite (Einstieg · Wechsel · Belohnung · Geschichte).**
 1. `demonstrativpronomen`: Einstieg Wachstafel „Marcus führt Julia durchs Forum: Dieser Tempel hier ist neu, jener dort ist alt.“ – Welcher Tempel steht näher? Erklärung Zeigerkarte mit Zonen (hoc/istud/illud templum), Tabellen hic und ille (iste wie ille), -īus/-ī als Besonderheit. Übungen: ZeigerSetzen (hic…ille im Text), choice (Form nach KNG), multiple-choice haec/illī, table ille f. Pl., single-choice Nähe, true-false „ille heißt immer er“. Weiter: Marcus selbst? → ipse.
-2. `ipse-und-idem`: Einstieg „Der Kaiser selbst kommt? – Nein, derselbe Mann wie gestern.“ Erklärung ipse (betonend, beim Wort) und idem = is + -dem (Baukasten e|ius|dem, e|un|dem). Merke: ipse ≠ sē; eundem ≠ eum. Übungen: ZeigerSetzen (idem zeigt zurück), matching is ↔ idem, choice ipse-Formen, write eundem/eādem, multiple-choice eīdem, true-false sē/ipse. Rückblick Kapitel 2 mit Bild „Deine Zeigerkarten nach Kapitel 2“.
+2. `ipse-und-idem`: Einstieg „Der Kaiser selbst kommt? – Nein, derselbe Mann wie gestern.“ Erklärung ipse (betonend, beim Wort) und idem = is + -dem (Baukasten e|ius|dem, e|un|dem). Merke: ipse ≠ sē; eundem ≠ eum; eadem (Nom. Sg. f. oder Nom./Akk. Pl. n.) / eādem (Abl. Sg. f.) (creator). Übungen: ZeigerSetzen (idem zeigt zurück), matching is ↔ idem, choice ipse-Formen, write eundem/eādem, multiple-choice eīdem, true-false sē/ipse. Rückblick Kapitel 2 mit Bild „Deine Zeigerkarten nach Kapitel 2“.
 3. `relativpronomen`: Einstieg Rätsel-Tafel „Julias Wachstafel ist weg. Quintus schreibt: Der Junge, den ich gesehen habe, trug eine Tafel.“ – Auf wen zeigt „den“? Erklärung Pfeil über die Satzgrenze, Regel wie bei is, Tabellen Sg./Pl., Link Relativsatz. Übungen: ZeigerSetzen, choice (Fall aus dem Relativsatz), multiple-choice quae/quibus, table, matching, true-false Fall vom Bezugswort.
 4. `interrogativpronomen`: Einstieg „Wer hat die Tafel? Welcher Junge?“ Erklärung Frage-Antwort-Karte, quis/quid allein vs. quī/quae/quod beim Nomen, Formen wie Relativum. Übungen: ZeigerSetzen (Antwort im Fall des Fragewortes), choice quis/quī, matching Frage ↔ Antwort, multiple-choice quem/cui, true-false, single-choice Übersetzung.
 5. `indefinitpronomen`: Einstieg „Irgendwer hat sie, ein gewisser Junge – jeder verdächtigt jeden.“ Erklärung Baukasten quis + ali-/-dam/-que, Zeigerkarte mit unbestimmten Schildern, Tabellen (aliquis, quīdam Sg.). Übungen: matching Bedeutung, choice, write quendam, multiple-choice, ZeigerSetzen (nur wo eindeutig: quisque zeigt auf alle), true-false quīdam = irgendeiner. Rückblick Kapitel 3 mit Bild „Deine Zeigerkarten nach Kapitel 3“; Auflösung des Rätsels.
@@ -163,17 +168,22 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Slice demonstrativpronomen (Musterseite, Kapitel 2 dieser-jener): Zeigerkarte mit Feld naehe, Seite mit hic/iste/ille, Wachstafel, Übungen; selbst, kein Sub-Agent (neues Muster)
+- [ ] Slice ipse-und-idem (Kapitel 2) mit Rückblick-Bild Kapitel 2; selbst, nach der Musterseite
+- [ ] Slice relativpronomen (Kapitel 3 welcher-wer): Pfeil über die Satzgrenze, Link Relativsatz; selbst
+- [ ] Slice interrogativpronomen (Kapitel 3): Frage-Antwort-Karte; selbst
+- [ ] Slice indefinitpronomen (Kapitel 3) mit Rückblick-Bild Kapitel 3; selbst (Kapitel 3 baut aufeinander auf, daher kein Parallelbau)
+<!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
