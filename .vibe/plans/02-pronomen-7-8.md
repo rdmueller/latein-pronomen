@@ -85,6 +85,17 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 - Bewusst gelassen: Lösungs-Pfeil bleibt nach „Lösung“ auf dem gewählten Wort (Laufzeit zeigt die Lösung als Text); Tabellen melden nur „nicht richtig“ je Zeile (Laufzeit); Figuren 12/11 Jahre alt (aus Kapitel 1).
 - „suum cuique“ nicht verwendet: deutsch „Jedem das Seine“ stand am Tor des KZ Buchenwald (guess).
 
+### Geänderter Katalogeintrag (den Listing-PR stellt der Creator)
+
+```yaml
+grades: [6, 7, 8, 9]
+summary: >-
+  Jedes Pronomen ist ein Pfeil auf sein Bezugswort. Mit Zeigerkarten bestimmst du ego, tū, nōs, vōs, is, ea, id,
+  meus, noster, suus und sē, unterscheidest „sein eigenes“ (suus) von „das eines anderen“ (eius), zeigst mit hic,
+  iste und ille auf Nahes und Fernes, mit ipse und idem auf „selbst“ und „derselbe“ und findest das Bezugswort von
+  quī, quae, quod, quis, aliquis, quīdam und quisque. Für Latein als zweite Fremdsprache, erstes bis viertes Lernjahr.
+```
+
 ### Quellen
 
 - Lernlandkarte latein.json (geöffnet 2026-12-01), map/latein.yaml (relativsatz für den Link).
@@ -213,18 +224,19 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 
 - [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Ja, darf online. suum cuique: Deine Entscheidung ist richtig. Lass es weg, auch nicht mit Kontext. Ich gebe PR #3 an den Menschen zum Squash-Merge. Nach dem Merge: Live-Prüfung wie gehabt, Plan-PR auf main-Basis, main-SHA an mich.
+- [x] (skipped: Der Mensch hat PR 3 selbst als Squash nach main gemergt (3e092c9); laut Bauauftrag merge ich nicht selbst) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Den Listing-PR in lernapps/apps stellt laut Bauauftrag der Creator; der geänderte Eintrag steht unter Notes) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -236,12 +248,18 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Checkpoints Recherche+Plan (mit Ergänzungen), Musterseite (mit zwei Korrekturen), Veröffentlichen bestanden; PR #3 vom Menschen gemergt (3e092c9), Pages-Lauf grün, live geprüft (alle neuen Seiten und Selbsteinschätzungen bei 360 px, keine JS-Fehler). Listing macht der Creator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+2: (1) Musterseite freigegeben mit Korrekturen (Sinn gegen Regel bei hic/ille; sagen, wer spricht); (2) Veröffentlichen freigegeben, suum cuique weglassen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branch `increment/7-8` statt `increment/<NN>-<name>` (Vorgabe des Creators), Planaufgabe abgehakt.
+- iste aufgenommen, weil die Karte es nennt; aliquī nur im Merke (Plural aliqua).
+- Nähe-Leiste als optionales Feld der Zeigerkarte; ZeigerSetzen unverändert.
+- īdem/idem, illīus/ipsīus/istīus mit Längen; Nebenformen eumdem/quemdam als Fehler mit Hinweis.
+- suum cuique weggelassen (Buchenwald), vom Creator bestätigt.
+- „ille = jener berühmte“ weggelassen, weil kein Beispiel es braucht.
+- Der Pfeil nach „Lösung“ bleibt auf dem gewählten Wort: Übungsbausteine erfahren nicht, dass die Lösung gezeigt wurde (Tooling-Fund).
