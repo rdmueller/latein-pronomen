@@ -141,6 +141,9 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- un
   antīquus, -a, -um alt. Ü forum, forī n. Marktplatz, Forum; statua, statuae f. Statue; mōns, montis m. Berg; via;
   caput, capitis n. Kopf; vetus, veteris alt; pulcher; magnus; altus; ostendit er/sie zeigt; vidēs du siehst;
   videō ich sehe.
+- ipse-und-idem: E forum, statua, dux, ducis m. Führer; hodiē heute; videō; laudat; ostendit. Ü rēx, rēgis m. König;
+  cīvis, cīvis m. Bürger; urbs, urbis f. Stadt; liber; amīcus; venit; vocat; vocant sie rufen; legit er/sie liest;
+  videt; vident sie sehen; laudant sie loben. Rückblick-Bild `src/images/zeigerkarten-kapitel-2.svg`.
 
 ## Figures
 

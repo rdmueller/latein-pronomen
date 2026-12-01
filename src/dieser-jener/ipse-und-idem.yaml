@@ -1,0 +1,364 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Selbst und derselbe: ipse und idem"
+description: "ipse betont ein Wort, idem zeigt zurück auf dasselbe: Formen erkennen und übersetzen."
+competencies: [ipse-und-idem]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer hat dich geführt?
+    blocks:
+      - type: text
+        text: >-
+          Nach dieser Seite kannst du ipse (selbst) und idem (derselbe) erkennen, bestimmen und übersetzen. Du
+          brauchst is, ea, id aus Kapitel 1 und hic, iste, ille von der Seite davor. Julia antwortet auf Marcus’
+          Nachricht vom Rundgang.
+      - type: figure
+        image: images/tafel-selbst.svg
+        alt: "Eine Wachstafel mit dem Text: Wer hat dir das alles gezeigt? Du selbst? Oder derselbe Führer wie letztes Mal? J."
+        caption: Julias Antwort.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: ipse-einstieg
+        text: Was leisten „selbst“ und „derselbe“ in Julias Nachricht?
+        options:
+          - text: "„selbst“ sagt: der Gleiche wie vorher; „derselbe“ hebt hervor."
+            correct: false
+            info: "Umgekehrt: „Du selbst?“ hebt Marcus hervor, „derselbe Führer“ meint den Führer von damals."
+          - text: "„selbst“ hebt eine Person hervor; „derselbe“ meint den Gleichen wie vorher."
+            correct: true
+            info: "„Du selbst?“ betont Marcus: er und kein anderer. „derselbe Führer“ zeigt zurück auf den von damals."
+          - text: Beide Wörter bedeuten dasselbe.
+            correct: false
+            info: "„Du selbst?“ und „derselbe Führer“ tun Verschiedenes: hervorheben und zurückzeigen."
+        explanation: Latein hat für beides eigene Pronomen, ipse und idem.
+  - type: section
+    id: erklaerung
+    title: Betonen und zurückzeigen
+    blocks:
+      - type: text
+        text: >-
+          **ipse** (selbst) steht bei dem Wort, das es betont, und hat dessen Fall, Zahl und Geschlecht: Mārcus ipse –
+          Marcus selbst, kein anderer. **idem** (derselbe) zeigt zurück auf etwas, das schon vorkam. In der Zeigerkarte
+          zeigt der Pfeil bei ipse auf das betonte Wort, bei idem zurück auf das Gemeinte.
+      - type: vue-component
+        component: Zeigerkarte
+        props:
+          texte:
+            weiter: Nächster Satz ▶
+            stand: "Satz {n} von {m}"
+            deutsch: "Deutsch:"
+          varianten:
+            - woerter: [Mārcus, ipse, forum, ostendit.]
+              pronomen: 1
+              stamm: 3
+              ziel: 0
+              deutsch: Marcus selbst zeigt das Forum.
+              satz: "ipse betont Mārcus: er selbst, kein anderer. Nom. Sg. m. wie Mārcus."
+            - woerter: [Iūlia, Mārcum, ipsum, videt.]
+              pronomen: 2
+              stamm: 3
+              ziel: 1
+              deutsch: Julia sieht Marcus selbst.
+              satz: "ipsum betont Mārcum und hat dessen Fall: Akk. Sg. m."
+            - woerter: [Mārcus, statuam, laudat., Iūlia, eandem, laudat.]
+              pronomen: 4
+              stamm: 6
+              ziel: 1
+              deutsch: Marcus lobt die Statue. Julia lobt dieselbe.
+              satz: "eandem zeigt zurück auf statuam: dieselbe Statue. Akk. Sg. f."
+            - woerter: [Ducem, videō., Hodiē, eundem, ducem, videō.]
+              pronomen: 3
+              stamm: 6
+              ziel: 0
+              deutsch: Ich sehe den Führer. Heute sehe ich denselben Führer.
+              satz: "eundem zeigt zurück auf den Führer, der schon vorkam: denselben."
+        nojs: |
+          Eine Zeigerkarte mit vier Sätzen.
+
+          - *Mārcus ipse forum ostendit.* – Marcus selbst zeigt das Forum. ipse betont Mārcus.
+          - *Iūlia Mārcum ipsum videt.* – Julia sieht Marcus selbst. ipsum betont Mārcum (Akk.).
+          - *Mārcus statuam laudat. Iūlia eandem laudat.* – Julia lobt dieselbe. eandem zeigt zurück auf statuam.
+          - *Ducem videō. Hodiē eundem ducem videō.* – Heute sehe ich denselben Führer. eundem zeigt zurück auf den ersten Führer.
+      - type: text
+        text: >-
+          ipse geht wie ille, nur heißt das Neutrum ipsum: Gen. Sg. ips|īus, Dat. Sg. ips|ī. idem ist is, ea, id mit
+          angehängtem -dem. Vor d wird m zu n: eum + dem → eundem, eōrum + dem → eōrundem. Aus is + dem wird īdem.
+      - type: table
+        caption: ipse, ipsa, ipsum – Singular
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "ipse · ipsa · ipsum"]
+          - [Gen., "ipsīus, für alle drei"]
+          - [Dat., "ipsī, für alle drei"]
+          - [Akk., "ipsum · ipsam · ipsum"]
+          - [Abl., "ipsō · ipsā · ipsō"]
+      - type: table
+        caption: ipse, ipsa, ipsum – Plural
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "ipsī · ipsae · ipsa"]
+          - [Gen., "ipsōrum · ipsārum · ipsōrum"]
+          - [Dat., "ipsīs, für alle drei"]
+          - [Akk., "ipsōs · ipsās · ipsa"]
+          - [Abl., "ipsīs, für alle drei"]
+      - type: table
+        caption: īdem, eadem, idem – Singular
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "īdem · eadem · idem"]
+          - [Gen., "eiusdem, für alle drei"]
+          - [Dat., "eīdem, für alle drei"]
+          - [Akk., "eundem · eandem · idem"]
+          - [Abl., "eōdem · eādem · eōdem"]
+      - type: table
+        caption: īdem, eadem, idem – Plural
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "eīdem oder iīdem · eaedem · eadem"]
+          - [Gen., "eōrundem · eārundem · eōrundem"]
+          - [Dat., "eīsdem oder iīsdem, für alle drei"]
+          - [Akk., "eōsdem · eāsdem · eadem"]
+          - [Abl., "eīsdem oder iīsdem, für alle drei"]
+      - type: text
+        text: Einen Vokativ haben beide nicht.
+  - type: section
+    id: merke
+    title: Darauf musst du achten
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              ipse ist kein Reflexivpronomen: *Mārcus sē laudat* – Marcus lobt sich. *Mārcus ipse laudat* – Marcus
+              selbst lobt. Achte auf -dem: eum heißt „ihn“, eundem „denselben“. Und auf die Länge: eadem (Nom. Sg. f.
+              oder Nom./Akk. Pl. n.), eādem (Abl. Sg. f.).
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du: c wie k (cīvēs – „kīwēs“), v wie w, ae wie ai (eaedem – „e-ai-dem“). In eadem sprichst du e
+          und a getrennt. Ein Strich über einem Vokal heißt: lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: rēx
+            forms: [rēgis]
+            gender: m
+            source: König
+          - target: cīvis
+            forms: [cīvis]
+            gender: m
+            source: Bürger
+          - target: urbs
+            forms: [urbis]
+            gender: f
+            source: Stadt
+          - target: liber
+            forms: [librī]
+            gender: m
+            source: Buch
+          - target: amīcus
+            forms: [amīcī]
+            gender: m
+            source: Freund
+          - target: venit
+            source: er/sie kommt
+          - target: vocat
+            source: er/sie ruft
+          - target: vocant
+            source: sie rufen
+          - target: legit
+            source: er/sie liest
+          - target: videt
+            source: er/sie sieht
+          - target: vident
+            source: sie sehen
+          - target: laudant
+            source: sie loben
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: ZeigerSetzen
+        id: ipse-zeiger
+        props:
+          texte:
+            frage: "Auf welches Wort zeigt {pronomen}? Tippe es an."
+            tastatur: "Mit der Tastatur: Tab, dann Pfeiltasten und Enter."
+            gewaehlt: "Gewählt: {wort}"
+            keine: Noch kein Wort gewählt.
+            ohne: Tippe erst ein Wort an.
+          tasks:
+            - woerter: [Ipse, rēx, cīvēs, vocat.]
+              pronomen: 0
+              stamm: 3
+              ziel: 1
+              falsch:
+                - index: 2
+                  message: "cīvēs ist Plural. ipse ist Nom. Sg. m. und betont das Wort, zu dem es so passt."
+              regel: "ipse betont das Wort, mit dem es in Fall, Zahl und Geschlecht übereinstimmt."
+              deutsch: Der König selbst ruft die Bürger.
+            - woerter: [Cīvēs, rēgem, ipsum, vident.]
+              pronomen: 2
+              stamm: 3
+              ziel: 1
+              falsch:
+                - index: 0
+                  message: "Cīvēs ist Nom. Pl. ipsum ist hier Akk. Sg. m."
+              regel: "ipsum betont das Wort, mit dem es in Fall, Zahl und Geschlecht übereinstimmt."
+              deutsch: Die Bürger sehen den König selbst.
+            - woerter: [Mārcus, librum, legit., Iūlia, idem, legit.]
+              pronomen: 4
+              stamm: 4
+              ziel: 1
+              falsch:
+                - index: 0
+                  message: "Mārcus ist männlich. idem ist hier sächlich: dasselbe."
+                - index: 3
+                  message: "Iūlia ist die, die liest. idem zeigt zurück auf etwas, das schon vorkam."
+              regel: "idem zeigt zurück auf etwas, das schon vorkam: dasselbe."
+              deutsch: Marcus liest das Buch. Julia liest dasselbe.
+            - woerter: [Rēx, venit., Cīvēs, eundem, vocant.]
+              pronomen: 3
+              stamm: 6
+              ziel: 0
+              falsch:
+                - index: 2
+                  message: "Cīvēs ist Plural und Nominativ. eundem ist Akk. Sg. m."
+              regel: "eundem ist Akk. Sg. m. und zeigt zurück auf den, der schon vorkam."
+              deutsch: Der König kommt. Die Bürger rufen denselben.
+            - woerter: [Iūlia, Mārcum, videt., Mārcus, eandem, videt.]
+              pronomen: 4
+              stamm: 6
+              ziel: 0
+              falsch:
+                - index: 1
+                  message: "Mārcum ist männlich. eandem ist weiblich: dieselbe."
+                - index: 3
+                  message: "Mārcus ist männlich und sieht selbst. eandem ist weiblich."
+              regel: "eandem ist Akk. Sg. f. und zeigt zurück auf eine Person, die schon vorkam."
+              deutsch: Julia sieht Marcus. Marcus sieht dieselbe (Julia).
+        examples:
+          accepted:
+            - { answer: 1, seed: 1 }
+            - { answer: 1, seed: 2 }
+          rejected:
+            - { answer: 2, seed: 1 }
+            - { answer: 0, seed: 2 }
+      - type: matching
+        id: ipse-zuordnen
+        text: Ordne jeder Form von is die passende Form von idem zu.
+        pairs:
+          - left: eum
+            right: eundem
+          - left: eius
+            right: eiusdem
+          - left: eā
+            right: eādem
+          - left: eōrum
+            right: eōrundem
+          - left: eī (Dat. Sg.)
+            right: eīdem
+        distractors: [eiusdam]
+        explanation: An die Form von is wird -dem gehängt. Vor d wird m zu n (eundem, eōrundem).
+      - type: language-task
+        id: ipse-waehlen
+        task: Wähle die passende Form.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Der König selbst kommt.
+            target: "Rēx [ipse] venit."
+            distractors: [[ipsum, sē]]
+            mistakes:
+              - answer: sē
+                message: "sē heißt „sich“ und hat keinen Nominativ. Hier wird der König betont."
+              - answer: ipsum
+                message: "ipsum ist Akk. Sg. m. oder Neutrum. rēx ist Nom. Sg. m."
+          - source: Die Bürger loben die Stadt selbst.
+            target: "Cīvēs urbem [ipsam] laudant."
+            distractors: [[ipsum, ipsa]]
+            mistakes:
+              - answer: ipsa
+                message: "ipsa ist Nom. Sg. f. oder Nom./Akk. Pl. n. urbem ist Akk. Sg. f."
+              - answer: ipsum
+                message: "ipsum passt zu männlichen oder sächlichen Wörtern. urbs ist weiblich."
+          - source: Julia sieht denselben Freund.
+            target: "Iūlia [eundem] amīcum videt."
+            distractors: [[eum, eandem]]
+            mistakes:
+              - answer: eum
+                message: "Ohne -dem heißt es nur „diesen“. Für „denselben“ braucht es -dem."
+              - answer: eandem
+                message: "eandem ist weiblich. amīcum ist männlich."
+      - type: language-task
+        id: ipse-bilden
+        task: Häng -dem an die Form von is und bilde die Form von idem. Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "eum + -dem"
+            target: "(eundem|eumdem)"
+            mistakes:
+              - answer: eumem
+                message: "Häng -dem ganz an: eum + dem, mit m vor d meist zu n."
+          - cue: "eārum + -dem"
+            target: "(eārundem|eārumdem)"
+            mistakes:
+              - answer: eārdem
+                message: "Die ganze Form von is bleibt stehen: eārum + dem, mit m vor d zu n."
+          - cue: "eius + -dem"
+            target: eiusdem
+            mistakes:
+              - answer: eidem
+                message: "eīdem ist der Dativ. eius bleibt ganz stehen: eius + dem."
+      - type: multiple-choice
+        id: ipse-alle
+        text: "Bestimme die Form eīdem. Kreuze alle Möglichkeiten an."
+        options:
+          - text: Dat. Sg. m.
+            correct: true
+            info: "Richtig: eī + dem, Dativ Singular, wie eī."
+          - text: Abl. Pl.
+            correct: false
+            info: "Der Ablativ Plural heißt eīsdem (oder iīsdem)."
+          - text: Nom. Pl. m.
+            correct: true
+            info: "Richtig: Auch der Nom. Pl. m. heißt eīdem (oder iīdem)."
+          - text: Dat. Sg. f.
+            correct: true
+            info: "Richtig: Der Dativ Singular ist für alle drei Geschlechter gleich."
+          - text: Gen. Sg.
+            correct: false
+            info: "Der Genitiv Singular heißt eiusdem."
+        explanation: eīdem ist Dat. Sg. (m., f., n.) oder Nom. Pl. m. Den Rest zeigt der Satz.
+      - type: true-false
+        id: ipse-wahr
+        text: "Mārcus ipse sē laudat. – ipse betont hier Marcus: Marcus lobt sich selbst."
+        answer: true
+        hint: Zu welchem Wort passt ipse in Fall und Zahl?
+        explanation: ipse ist Nom. Sg. m. wie Mārcus und betont ihn. sē ist das Reflexivpronomen (sich). Deutsch sagt man „sich selbst“.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: >-
+          Marcus antwortet: „Ich selbst! Derselbe Führer wie letztes Mal war krank.“ Damit hast du alle Zeiger dieses
+          Kapitels:
+      - type: figure
+        image: images/zeigerkarten-kapitel-2.svg
+        alt: "Fünf Zeigerkarten: hic – hier bei mir; iste – da bei dir; ille – dort, weit weg; ipse – betont ein Wort (selbst); īdem – zurück auf dasselbe."
+        caption: "Deine Zeigerkarten nach Kapitel 2. Links in jedem Kasten mit Rahmen steht ein Pronomen, rechts vom Pfeil, worauf es zeigt."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: >-
+          Ein paar Tage später ist Julias Wachstafel verschwunden. Wer hat sie? Das nächste Kapitel bringt die
+          Zeiger, mit denen man fragt und sucht.
