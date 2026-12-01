@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "latein/formenlehre",
+  "recapSkip": true,
   "pages": [
     {
       "path": "ich-du-er/das-brauchst-du/",
@@ -38,6 +39,41 @@
       "title": "Sein eigener oder der eines anderen? suus, sē und eius",
       "competencies": [
         "reflexivpronomen"
+      ]
+    },
+    {
+      "path": "dieser-jener/demonstrativpronomen/",
+      "title": "Hier, da, dort: hic, iste, ille",
+      "competencies": [
+        "demonstrativpronomen"
+      ]
+    },
+    {
+      "path": "dieser-jener/ipse-und-idem/",
+      "title": "Selbst und derselbe: ipse und idem",
+      "competencies": [
+        "ipse-und-idem"
+      ]
+    },
+    {
+      "path": "welcher-wer/relativpronomen/",
+      "title": "Der, die, das: quī, quae, quod",
+      "competencies": [
+        "relativpronomen"
+      ]
+    },
+    {
+      "path": "welcher-wer/interrogativpronomen/",
+      "title": "Wer? Was? Welcher? quis, quid und quī, quae, quod",
+      "competencies": [
+        "interrogativpronomen"
+      ]
+    },
+    {
+      "path": "welcher-wer/indefinitpronomen/",
+      "title": "Irgendwer, ein gewisser, jeder: aliquis, quīdam, quisque",
+      "competencies": [
+        "indefinitpronomen"
       ]
     }
   ]

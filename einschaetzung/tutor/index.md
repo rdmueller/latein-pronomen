@@ -47,6 +47,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Mein, dein, unser, euer: meus, tuus, noster, vester“ · Aufgaben A7, A8, A9
 - „Sein eigener oder der eines anderen? suus, sē und eius“ · Aufgaben A10, A11, A12
 
+### Kapitel „Dieser, jener, selbst, derselbe“
+
+- Selbsteinschätzung des Kapitels
+- „Hier, da, dort: hic, iste, ille“ · Aufgaben A13, A14, A15
+- „Selbst und derselbe: ipse und idem“ · Aufgaben A16, A17, A18
+
+### Kapitel „Welcher, wer, irgendwer“
+
+- Selbsteinschätzung des Kapitels
+- „Der, die, das: quī, quae, quod“ · Aufgaben A19, A20, A21
+- „Wer? Was? Welcher? quis, quid und quī, quae, quod“ · Aufgaben A22, A23, A24
+- „Irgendwer, ein gewisser, jeder: aliquis, quīdam, quisque“ · Aufgaben A25, A26, A27
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe pers-zeiger der Seite „Ich und du: ego, tū, nōs, vōs“
@@ -61,3 +74,18 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A10: Aufgabe refl-zeiger der Seite „Sein eigener oder der eines anderen? suus, sē und eius“
 - A11: Aufgabe refl-waehlen der Seite „Sein eigener oder der eines anderen? suus, sē und eius“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A12: Aufgabe refl-alle der Seite „Sein eigener oder der eines anderen? suus, sē und eius“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe dem-zeiger der Seite „Hier, da, dort: hic, iste, ille“
+- A14: Aufgabe dem-alle der Seite „Hier, da, dort: hic, iste, ille“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe dem-waehlen der Seite „Hier, da, dort: hic, iste, ille“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe ipse-zeiger der Seite „Selbst und derselbe: ipse und idem“
+- A17: Aufgabe ipse-alle der Seite „Selbst und derselbe: ipse und idem“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe ipse-waehlen der Seite „Selbst und derselbe: ipse und idem“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe rel-zeiger der Seite „Der, die, das: quī, quae, quod“
+- A20: Aufgabe rel-alle der Seite „Der, die, das: quī, quae, quod“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe rel-waehlen der Seite „Der, die, das: quī, quae, quod“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A22: Aufgabe frag-zeiger der Seite „Wer? Was? Welcher? quis, quid und quī, quae, quod“
+- A23: Aufgabe frag-alle der Seite „Wer? Was? Welcher? quis, quid und quī, quae, quod“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A24: Aufgabe frag-waehlen der Seite „Wer? Was? Welcher? quis, quid und quī, quae, quod“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A25: Aufgabe indef-zeiger der Seite „Irgendwer, ein gewisser, jeder: aliquis, quīdam, quisque“
+- A26: Aufgabe indef-alle der Seite „Irgendwer, ein gewisser, jeder: aliquis, quīdam, quisque“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A27: Aufgabe indef-waehlen der Seite „Irgendwer, ein gewisser, jeder: aliquis, quīdam, quisque“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
