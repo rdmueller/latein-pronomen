@@ -34,9 +34,17 @@ Exercise ids: `<präfix>-<kurzname>`. Präfixe: `wiederholung-`, `pers-`, `is-`,
 Einstiegsaufgabe (`<präfix>-einstieg`, nicht auf der Recap-Seite), einen `ZeigerSetzen`-Block (`<präfix>-zeiger`)
 und mindestens fünf weitere Übungen in `uebung`.
 
-Geplante Kapitel (Karte, nicht gebaut): 2 `dieser-jener` „Dieser, jener, selbst, derselbe“ (7-8):
-`demonstrativpronomen`, `ipse-und-idem`; 3 `welcher-wer` „Welcher, wer, irgendwer“ (7-8): `relativpronomen`,
-`interrogativpronomen`, `indefinitpronomen`. Nicht in dieser App: Relativ- und Fragesätze als Satzbau (#532),
+Kapitel `dieser-jener` „Dieser, jener, selbst, derselbe“ (Stufe 7-8, Inkrement 7-8), Seiten in `src/dieser-jener/`:
+
+| Datei | `competencies` | Ich kann … |
+|---|---|---|
+| `demonstrativpronomen.yaml` | `demonstrativpronomen` | die Demonstrativpronomen hic, ille und iste erkennen und ihre Bedeutung unterscheiden. |
+| `ipse-und-idem.yaml` | `ipse-und-idem` | die Pronomen ipse (selbst) und idem (derselbe) erkennen und übersetzen. |
+
+Kapitel `welcher-wer` „Welcher, wer, irgendwer“ (Stufe 7-8), Seiten in `src/welcher-wer/`: `relativpronomen.yaml`,
+`interrogativpronomen.yaml`, `indefinitpronomen.yaml` (Kompetenzen gleichen Namens).
+
+Präfixe Kapitel 2/3: `dem-`, `ipse-`, `rel-`, `frag-`, `indef-`. Nicht in dieser App: Relativ- und Fragesätze als Satzbau (#532),
 Reflexivum im AcI und indirekt reflexiv (#534), Deklination der Nomen (#529).
 
 ## Content structure
@@ -54,7 +62,12 @@ Reflexivum im AcI und indirekt reflexiv (#534), Deklination der Nomen (#529).
   (Alter, Rom, erfunden), danach nur mit Namen. Nur Marcus hat einen Hund; niemand hat Kinder oder Töchter. Seite 1: Julias Brief („Ich warte auf dich“). Seite 2:
   Marcus schreibt, dass der Hund weg ist. Seite 3: Wem gehört was? (mein Hund, dein Buch). Seite 4: Quintus ist zu
   Besuch – wessen Hund ist gemeint? Im deutschen Text deutsche Namen (Marcus, Julia), im Latein Mārcus, Iūlia.
-- Verben: nur 3. Person als feste Wörter mit Bedeutung („videt – er/sie sieht“). Stehen ego/tū/nōs/vōs im
+- Verben in Kapitel 2 und 3: alle Personen aus dem Konjugationsbaukasten (#531, Kap. 1–4), wo der Satz es verlangt,
+  jede Form mit Bedeutung im Wortblock. Nomen aller Deklinationen aus #529 (auch u-, e-Deklination, i-Stämme).
+  Geschichte Kapitel 2: Marcus hat Julia durch Rom geführt (Ortsangaben allgemein: „der Tempel dort drüben“, keine
+  benannten Bauwerke); Kapitel 3: Rätsel „Wer hat Julias Wachstafel genommen?“. Ton für Kl. 8/9: kurze, pfiffige
+  Nachrichten. Jede erste Seite eines Kapitels sagt kurz, wer die Figuren sind und was sie aus Kapitel 1 braucht.
+- Verben in Kapitel 1: nur 3. Person als feste Wörter mit Bedeutung („videt – er/sie sieht“). Stehen ego/tū/nōs/vōs im
   Nominativ, dann mit fester Form („ego dō – ich gebe“) oder als Antwort ohne Verb („Quis? – Ego!“). Nie „ego videt“.
   Keine Personalendungen erklären; ein Satz mit Link auf den Konjugationsbaukasten
   (https://rdmueller.github.io/latein-konjugation/) auf der Seite personalpronomen.
@@ -106,7 +119,7 @@ derselben Seite. Auswahl im Text mit „●“ markieren, nicht „✓“.
 
 ### Wortliste (Bedeutung, Lernangabe), mit Wiktionary geprüft
 
-Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklination.
+Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- und o-Deklination.
 
 - Namen: Mārcus, Iūlia, Quīntus, Cornēlia (alle Wiktionary, la-proper noun).
 - das-brauchst-du: amīca, amīcae f. Freundin; amīcus, amīcī m. Freund; dōnum, dōnī n. Geschenk; bonus, bona, bonum
@@ -124,10 +137,18 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
   sēcum. Ü Cornēlia; cēna, cēnae f. Essen, Mahlzeit; catulus; tabula; equus; venit; quaerit; vocat; videt; dēfendit er/sie
   verteidigt. (Cornelia ist 11: keine Sätze über ihre Kinder.)
 
+- demonstrativpronomen: E templum, porta, arcus, arcūs m. Bogen (u-Dekl.); novus, -a, -um neu; altus, -a, -um hoch;
+  antīquus, -a, -um alt. Ü forum, forī n. Marktplatz, Forum; statua, statuae f. Statue; mōns, montis m. Berg; via;
+  caput, capitis n. Kopf; vetus, veteris alt; pulcher; magnus; altus; ostendit er/sie zeigt; vidēs du siehst;
+  videō ich sehe.
+
 ## Figures
 
 - Vue-Baustein `Zeigerkarte` (`src/components/Zeigerkarte.vue`, Logik `Zeigerkarte.ts`, Test `Zeigerkarte.test.ts`),
-  kein Übungsbaustein. Props: `varianten` (Liste; je `woerter` (lateinische Wörter, ein oder zwei Sätze), `pronomen`
+  kein Übungsbaustein. Seit Kapitel 2 optional je Variante `naehe` (`ich`, `du`, `fern`) mit `texte.zonen`
+  („hier bei mir“, „da bei dir“, „dort, weit weg“): ein Streifen mit drei Zonen über dem Satz, die Zone des Gemeinten
+  mit Rahmen und „●“ (Vorlage `demonstrativpronomen.yaml`). Formen von hic nicht in Stamm/Endung zerlegen
+  (`stamm` = Wortlänge): h- + Endung + -c ist kein Regal-Bild. Props: `varianten` (Liste; je `woerter` (lateinische Wörter, ein oder zwei Sätze), `pronomen`
   (Index), `stamm` (Zeichenzahl des Stamms; der Rest ist die gestrichelte Endung; = Wortlänge für ego, tū …), `ziel`
   (Index des Bezugsworts, −1 = Namensschild), `deutsch`, `satz` (Zeiger in Worten), optional `schild`
   (Namensschild über dem Satz, z. B. „schreibt: Julia“, „Brief an: Marcus“)), `texte` (`weiter`, `stand`, `deutsch`).
@@ -174,5 +195,6 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 - Subjekt–Prädikat-Kongruenz in jedem Satz prüfen, auch wenn das Pronomen Subjekt sein könnte („Ea intrat“ mit ea = Neutrum Pl. als Subjekt ginge nicht; als Objekt missverständlich). Steht im Brief des Fachprüfers (Creator-Korrektur der Musterseite).
 - ZeigerSetzen auf einer Seite nicht mit einem Trick lösbar machen: Schild und Anrede im selben Satz mischen (pers, poss); bei suus/sē Sätze, in denen das Subjekt im ersten oder zweiten Satz steht und ein Störwort im Akkusativ oder Genitiv (Lernenden-Check der ganzen App).
 - Story-Fakten (Alter, wer was besitzt) vor jedem Übungssatz prüfen: keine Kinder für Elfjährige (Fachprüfung, Lernenden-Check).
+- Ein Übungssatz darf einer Regel der Seite nicht widersprechen, auch wenn das Geschlecht die Lösung eindeutig macht (ille zeigte im Satz aufs zuletzt Genannte; Fachprüfung Kapitel 2).
 - nostrum/vestrum und nostrī/vestrī sind mehrdeutig (Genitiv von nōs/vōs oder Form von noster/vester); nie nur eine
   Bedeutung lehren (Creator-Korrektur im Plan).

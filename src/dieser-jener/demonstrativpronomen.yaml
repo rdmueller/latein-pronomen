@@ -54,7 +54,7 @@ blocks:
           varianten:
             - woerter: [Hoc, templum, novum, est.]
               pronomen: 0
-              stamm: 1
+              stamm: 3
               ziel: 1
               naehe: ich
               deutsch: Dieser Tempel hier ist neu.
@@ -73,33 +73,34 @@ blocks:
               naehe: fern
               deutsch: Jener Tempel dort ist neu.
               satz: "Illud: Der Tempel steht weit weg. Der Pfeil zeigt immer noch auf templum."
-            - woerter: [Illa, porta, alta, est.]
+            - woerter: [Haec, porta, alta, est.]
+              pronomen: 0
+              stamm: 4
+              ziel: 1
+              naehe: ich
+              deutsch: Dieses Tor hier ist hoch.
+              satz: "Haec zeigt auf porta: weiblich, Singular, nah beim Sprecher."
+            - woerter: [Ille, arcus, antīquus, est.]
               pronomen: 0
               stamm: 3
               ziel: 1
               naehe: fern
-              deutsch: Jenes Tor dort ist hoch.
-              satz: "Illa zeigt auf porta: weiblich, Singular."
-            - woerter: [Hic, arcus, antīquus, est.]
-              pronomen: 0
-              stamm: 1
-              ziel: 1
-              naehe: ich
-              deutsch: Dieser Bogen hier ist alt.
-              satz: "Hic zeigt auf arcus: männlich, Singular, nah beim Sprecher."
+              deutsch: Jener Bogen dort ist alt.
+              satz: "Ille zeigt auf arcus: männlich, Singular, weit weg."
         nojs: |
           Eine Zeigerkarte mit fünf Sätzen. Ein Streifen zeigt, wo das Gemeinte steht: hier bei mir, da bei dir oder dort, weit weg.
 
           - *Hoc templum novum est.* – Dieser Tempel hier ist neu. (hier bei mir)
           - *Istud templum novum est.* – Dieser Tempel da (bei dir) ist neu. (da bei dir)
           - *Illud templum novum est.* – Jener Tempel dort ist neu. (dort, weit weg)
-          - *Illa porta alta est.* – Jenes Tor dort ist hoch. (dort, weit weg; weiblich wie porta)
-          - *Hic arcus antīquus est.* – Dieser Bogen hier ist alt. (hier bei mir; männlich wie arcus)
+          - *Haec porta alta est.* – Dieses Tor hier ist hoch. (hier bei mir; weiblich wie porta)
+          - *Ille arcus antīquus est.* – Jener Bogen dort ist alt. (dort, weit weg; männlich wie arcus)
       - type: text
         text: >-
-          Die Formen von ille und iste kennst du fast schon: Sie gehen wie is, ea, id und die Endungen des a- und
-          o-Fachs. Besonders sind, wie bei eius und eī, der Genitiv Singular auf -īus (ill|īus) und der Dativ
-          Singular auf -ī (ill|ī). iste geht genau wie ille. hic ist anders: Genitiv huius, Dativ huic.
+          Die Formen von ille und iste kennst du fast schon: meist die Endungen des a- und o-Fachs. Besonders sind
+          der Nom. Sg. m. auf -e (ill|e), der Nom./Akk. Sg. n. auf -ud (ill|ud, ähnlich wie id), der Genitiv Singular
+          auf -īus (ill|īus, ähnlich wie eius) und der Dativ Singular auf -ī (ill|ī, wie eī). iste geht genau wie
+          ille. hic ist anders und wird nicht in Stamm und Endung zerlegt: Genitiv huius, Dativ huic.
       - type: table
         caption: ille, illa, illud – Singular
         header: [Fall, "m. · f. · n."]
@@ -143,7 +144,7 @@ blocks:
       - type: text
         text: >-
           Im Text zeigen hic und ille auch zurück: hic auf das zuletzt Genannte (das Nähere), ille auf das weiter
-          vorn Genannte. Steht ille allein, kann es auch „er, sie, es“ heißen.
+          vorn Genannte. Allein kann ille betont „er (dort), der da“ heißen; ohne Betonung steht is.
   - type: section
     id: merke
     title: Darauf musst du achten
@@ -153,15 +154,15 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Längenstriche unterscheiden Formen: hoc (Nom./Akk. Sg. n.) und hōc (Abl. Sg. m./n.), illa und illā
-              (Abl. Sg. f.). iste klingt in Reden oft abwertend: „dieser da!“
+              Längenstriche unterscheiden Formen: hoc (Nom./Akk. Sg. n.) und hōc (Abl. Sg. m./n.); illa (Nom. Sg. f.
+              oder Nom./Akk. Pl. n.) und illā (Abl. Sg. f.). iste klingt in Reden oft abwertend: „dieser da!“
   - type: section
     id: woerter
     title: Wörter für die Übungen
     blocks:
       - type: text
         text: >-
-          So sprichst du: h wird gehaucht (hic – „hik“), c wie k (huic – „huik“), v wie w (vidēs – „widēs“). Ein Strich über einem Vokal heißt: lang sprechen.
+          So sprichst du: h wird gehaucht, c wie k: hic „hik“ (kurzes i; hīc mit langem ī ist ein anderes Wort: „hier“), huic „huik“ (eine Silbe), ae wie ai (haec „haik“), i zwischen Vokalen wie j (huius „hujjus“), v wie w (vidēs „widēs“). Ein Strich über einem Vokal heißt: lang sprechen.
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
@@ -195,6 +196,9 @@ blocks:
           - target: magnus
             forms: [magna, magnum]
             source: groß
+          - target: altus
+            forms: [alta, altum]
+            source: hoch
           - target: ostendit
             source: er/sie zeigt
           - target: vidēs
@@ -218,7 +222,7 @@ blocks:
           tasks:
             - woerter: [Forum, et, statuam, videō., Haec, pulchra, "est,", illud, magnum.]
               pronomen: 4
-              stamm: 1
+              stamm: 4
               ziel: 2
               falsch:
                 - index: 0
@@ -234,9 +238,9 @@ blocks:
                   message: "statuam ist weiblich. illud ist sächlich Singular."
               regel: "ille zeigt auf das weiter vorn Genannte und passt in Geschlecht und Zahl."
               deutsch: Ich sehe das Forum und die Statue. Diese ist schön, jenes groß.
-            - woerter: [Mārcus, viam, et, templum, ostendit., Hoc, novum, est.]
+            - woerter: [Mārcus, viam, et, forum, ostendit., Hoc, magnum, est.]
               pronomen: 5
-              stamm: 1
+              stamm: 3
               ziel: 3
               falsch:
                 - index: 1
@@ -244,18 +248,18 @@ blocks:
                 - index: 0
                   message: "Mārcus ist männlich. Hoc ist sächlich Singular."
               regel: "Hoc ist sächlich Singular. Such ein sächliches Wort."
-              deutsch: Marcus zeigt die Straße und den Tempel. Dieser ist neu.
-            - woerter: [Iūlia, statuās, et, montem, videt., Ille, altus, est.]
+              deutsch: Marcus zeigt die Straße und das Forum. Dieses ist groß.
+            - woerter: [Iūlia, montem, et, statuās, videt., Ille, altus, est.]
               pronomen: 5
               stamm: 3
-              ziel: 3
+              ziel: 1
               falsch:
-                - index: 1
+                - index: 3
                   message: "statuās ist weiblich Plural. Ille ist männlich Singular."
                 - index: 0
                   message: "Iūlia ist weiblich. Ille ist männlich Singular."
               regel: "Ille ist männlich Singular. Such ein männliches Wort im Singular."
-              deutsch: Julia sieht die Statuen und den Berg. Jener ist hoch.
+              deutsch: Julia sieht den Berg und die Statuen. Jener ist hoch.
         examples:
           accepted:
             - { answer: 2, seed: 1 }
@@ -265,17 +269,17 @@ blocks:
             - { answer: 2, seed: 2 }
       - type: single-choice
         id: dem-naehe
-        text: "Julia steht neben einer Statue. Marcus ruft ihr zu: „… statua pulchra est!“ Welches Wort passt?"
+        text: "Julia hält eine kleine Statue in der Hand. Marcus steht ein paar Schritte weg und ruft: „… statua pulchra est!“ Welches Wort passt?"
         options:
           - text: Haec
             correct: false
-            info: "haec zeigt auf etwas hier beim Sprecher, also bei Marcus."
+            info: "haec zeigt auf etwas hier beim Sprecher. Die Statue ist aber bei Julia."
           - text: Ista
             correct: true
             info: "Die Statue steht bei Julia, der Angesprochenen: iste, ista, istud."
           - text: Illa
             correct: false
-            info: "illa zeigt auf etwas weit weg von beiden."
+            info: "illa zeigt auf etwas weit weg. Die Statue ist bei der Angesprochenen."
         explanation: Die Statue steht da bei dir, also iste. ista passt zu statua (weiblich, Nom. Sg.).
       - type: language-task
         id: dem-waehlen
@@ -289,18 +293,24 @@ blocks:
             mistakes:
               - answer: illud
                 message: "illud ist sächlich. mōns, montis ist männlich. Der Akk. Sg. m. endet auf -um."
-          - source: Das Tor dieses Tempels ist hoch.
-            target: "Porta [huius] templī alta est."
+              - answer: illam
+                message: "illam ist weiblich. mōns, montis ist männlich."
+          - source: Die Statue dieses Forums ist groß.
+            target: "Statua [huius] forī magna est."
             distractors: [[hunc, hōc]]
             mistakes:
               - answer: hunc
-                message: "hunc ist Akk. Sg. m. templī ist Genitiv (wessen Tor?). hic hat im Genitiv eine eigene Form."
+                message: "hunc ist Akk. Sg. m. forī ist Genitiv (wessen Statue?). hic hat im Genitiv eine eigene Form."
+              - answer: hōc
+                message: "hōc ist Abl. Sg. m./n. Gefragt ist der Genitiv (wessen Statue?)."
           - source: Der Kopf jener Statue ist schön.
             target: "Caput [illīus] statuae pulchrum est."
             distractors: [[illae, illā]]
             mistakes:
               - answer: illae
-                message: "Gefragt ist der Genitiv (wessen Kopf?). ille bildet den Gen. Sg. auf -īus, wie eius."
+                message: "Gefragt ist der Genitiv Sg. (wessen Kopf?). ille bildet ihn auf -īus, ähnlich wie eius."
+              - answer: illā
+                message: "illā ist Abl. Sg. f. Gefragt ist der Genitiv (wessen Kopf?)."
       - type: multiple-choice
         id: dem-alle
         text: "Bestimme die Form haec. Kreuze alle Möglichkeiten an."
