@@ -149,6 +149,11 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- un
   legit; dat; laudat; est/sunt; videō; rīdent. Link Relativsatz: https://lernapps.net/apps/map/latein/c/relativsatz/.
   Zeiger über die Satzgrenze: Bezugswort nicht immer das erste Wort; der Numerus kann aus dem Relativsatz kommen
   (quī … novī sunt).
+- interrogativpronomen: E puer; tabula; portat; quaeris du suchst; epistula; dat; vocat. Ü servus; amīcus; equus;
+  liber; dōnum; abest; habet; est; videt; venit; legis du liest; vocās du rufst; vocō ich rufe; dās du gibst; dō
+  ich gebe. Zeigerkarte: Schild „Antwort: …“ als Ziel von quis/quid/quem/cui; ZeigerSetzen: Frage und Antwort in
+  `woerter`, Ziel ist das Wort der Antwort im Fall des Fragewortes. Geschichte: Antworten verraten den Täter nicht
+  (Auflösung erst auf der Seite indefinitpronomen).
 
 ## Figures
 
