@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -74,6 +74,16 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 - Drin: hic, iste, ille (alle Formen), ipse, īdem/eadem/idem (alle Formen), quī/quae/quod (alle Formen), quis/quid und quī/quae/quod als Fragewort, aliquis/aliquid, quīdam/quaedam/quoddam (quiddam), quisque/quidque – je die Formen, die die Seite braucht, Tabellen vollständig im Singular und Plural.
 - Draußen: Relativsatz und relativischer Satzanschluss als Satzbau (#532, nur Link), Fragesätze als Satzbau, Indefinita nach sī/nisi/nē/num, quisquam/ūllus/nēmō, uter/uterque, AcI (#534). Kapitel 1 bleibt unverändert.
 - Wörter: Nomen aller Deklinationen aus #529 (auch u-, e-Deklination, i-Stämme), je mit Bedeutung im Wortblock; Verben in allen Personen aus #531 Kap. 1–4, wo der Satz es verlangt; Relativsätze im Indikativ.
+
+### Prüfungen in Code (was behoben wurde)
+
+- Musterseite, Fachprüfung: ille im Satz gegen die Regel; Besonderheiten ill|e, ill|ud ergänzt; „ähnlich wie eius“; H|oc nicht zerlegt; Aussprache; Störer-Meldungen.
+- Musterseite, Lernenden-Check: ZeigerSetzen markierte „magnum.“ statt „illud“ (Index, per Skript alle Paare der App geprüft); hic/ille-Aufgaben mit gleichem Geschlecht; Zonen als Leiste; Fall beim Nomen; Einstieg.
+- Musterseite, Creator: Sinn gegen Regel („Haec pulchra, illa longa“ umgedreht); dem-naehe sagt, wer spricht.
+- Kapitel 2/3, Fachprüfung: Meldung am falschen Wort (rel); falsche Regel „Bezugswort direkt davor“; qua|e zerlegt; Frage ohne Antwort (frag) entfernt; Zuordnen übers Verb lösbar; quīdam aus quī gebaut; eundem/eandem natürlicher; ipse-Zuordnen per Buchstaben lösbar → Bestimmung; urbem quandam statt epistulam quandam; īdem/īsdem als Formen; Wörter ergänzt.
+- Kapitel 2/3, Lernenden-Check: Geschichte (Julia war beim Rundgang dabei → fragt nach Quintus; Rätsel ohne Widerspruch, der Junge hatte seine eigene Tafel); idem zeigte auf ein Maskulinum; Relativsatz mit Störwort direkt davor; Nebenformen eumdem/quemdam als Hinweis statt still richtig; Ton („ausgedacht“ nur einmal).
+- Bewusst gelassen: Lösungs-Pfeil bleibt nach „Lösung“ auf dem gewählten Wort (Laufzeit zeigt die Lösung als Text); Tabellen melden nur „nicht richtig“ je Zeile (Laufzeit); Figuren 12/11 Jahre alt (aus Kapitel 1).
+- „suum cuique“ nicht verwendet: deutsch „Jedem das Seine“ stand am Tor des KZ Buchenwald (guess).
 
 ### Quellen
 
@@ -184,12 +194,13 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 - [x] Slice interrogativpronomen (Kapitel 3): Frage-Antwort-Karte; selbst
 - [x] Slice indefinitpronomen (Kapitel 3) mit Rückblick-Bild Kapitel 3; selbst (Kapitel 3 baut aufeinander auf, daher kein Parallelbau)
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Musterseite freigegeben, mit zwei Korrekturen (Sinn stützt die Regel bei hic/ille; dem-naehe: sagen, wer spricht). Danach dürfen ipse-und-idem, relativ-, interrogativ- und indefinitpronomen diesem Muster folgen.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -200,7 +211,7 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
 - [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.

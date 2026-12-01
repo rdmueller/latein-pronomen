@@ -15,7 +15,7 @@ blocks:
       - type: figure
         image: images/tafel-selbst.svg
         alt: "Eine Wachstafel mit dem Text: Quintus war gestern auch in Rom. Wer hat ihn geführt? Er selbst? Oder derselbe Führer wie uns? J."
-        caption: Julias Antwort.
+        caption: Julias Nachricht.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: single-choice

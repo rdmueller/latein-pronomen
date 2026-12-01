@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Der, die, das: quī, quae, quod"
-description: "Das Relativpronomen zeigt über die Satzgrenze zurück aufs Bezugswort: alle Formen erkennen und bestimmen."
+description: "Das Relativpronomen zeigt aus dem Nebensatz zurück aufs Bezugswort: alle Formen erkennen und bestimmen."
 competencies: [relativpronomen]
 blocks:
   - type: section
@@ -34,7 +34,7 @@ blocks:
         explanation: "„den“ leitet einen Nebensatz ein und zeigt zurück auf „der Junge“."
   - type: section
     id: erklaerung
-    title: Der Pfeil springt über die Satzgrenze
+    title: Der Pfeil springt aus dem Nebensatz zurück
     blocks:
       - type: text
         text: >-
@@ -332,5 +332,5 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Du findest das Bezugswort jedes Relativpronomens, auch über die Satzgrenze. Aber wer war der Junge mit der
+          Du findest das Bezugswort jedes Relativpronomens, auch aus dem Nebensatz heraus. Aber wer war der Junge mit der
           Tafel? Julia fragt zurück: „Wer? Welcher Junge?“ Fragen mit quis und quī: die nächste Seite.

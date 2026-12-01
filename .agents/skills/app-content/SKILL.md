@@ -147,7 +147,7 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- un
 - relativpronomen: E puer, puerī m. Junge; puella; tabula; portat er/sie trägt; rīdet er/sie lacht; abest er/sie/es
   fehlt; parvus; Quīntus; ostendit; quaerit. Ü amīcus; amīca; liber; epistula; dōnum; novus; longus; habet; scrībit;
   legit; dat; laudat; est/sunt; videō; rīdent. Link Relativsatz: https://lernapps.net/apps/map/latein/c/relativsatz/.
-  Zeiger über die Satzgrenze: Bezugswort nicht immer das erste Wort; der Numerus kann aus dem Relativsatz kommen
+  Zeiger aus dem Nebensatz zurück: Bezugswort nicht immer das erste Wort; der Numerus kann aus dem Relativsatz kommen
   (quī … novī sunt).
 - interrogativpronomen: E puer; tabula; portat; quaeris du suchst; epistula; dat; vocat. Ü servus; amīcus; equus;
   liber; dōnum; abest; habet; est; videt; venit; legis du liest; vocās du rufst; vocō ich rufe; dās du gibst; dō
@@ -198,7 +198,7 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- un
 1. Kompetenzen aus `map/latein.yaml` (Strang formenlehre) mit ihren ids; Reihenfolge nach `requires`.
 2. Ordner `src/<kapitel-id>/` mit `chapter.yaml` (title, summary, pages); in `src/app.yaml` an `chapters` anhängen.
 3. Jede Seite nach „Content structure“; die Zeigerkarte mit neuen Varianten (hic nah, ille fern: ein Prop für die
-   Entfernung ergänzen; Relativum: Pfeil über die Satzgrenze geht schon, weil `woerter` zwei Sätze tragen darf).
+   Entfernung ergänzen; Relativum: Pfeil aus dem Nebensatz zurück geht schon, weil `woerter` zwei Sätze tragen darf).
 4. Neue Wörter erst in Wiktionary prüfen und in die Wortliste oben eintragen.
 5. Übungen nach „Exercise patterns“, Arten anders mischen als auf der Vorseite. 1 bis 3 ihrer Übungen in
    `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Kapitel 1: je Seite
