@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" role="img" aria-labelledby="t d">
+  <title id="t">Deine Zeigerkarten nach Kapitel 3</title>
+  <desc id="d">Sechs Zeiger: quī, quae, quod zeigt über die Satzgrenze zurück; quis und quid zeigen auf das Gesuchte; quī, quae, quod als Frage zeigt aufs Nomen (welcher?); aliquis auf irgendwen, unbekannt; quīdam auf einen bestimmten, nicht genannt; quisque auf jeden einzelnen.</desc>
+  <defs>
+    <marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="700" fill="#ffffff"/>
+  <g font-family="sans-serif" font-size="26" fill="#1a1a1a">
+    <g transform="translate(0,20)">
+      <rect x="16" y="0" width="190" height="64" rx="10" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3"/>
+      <text x="111" y="42" text-anchor="middle" font-weight="bold" fill="#1f5fbf">quī, quae …</text>
+      <path d="M 210 32 L 290 32" stroke="#1f5fbf" stroke-width="4" marker-end="url(#s)"/>
+      <text x="304" y="26">zurück über die</text><text x="304" y="56">Satzgrenze</text>
+    </g>
+    <g transform="translate(0,124)">
+      <rect x="16" y="0" width="190" height="64" rx="10" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3"/>
+      <text x="111" y="42" text-anchor="middle" font-weight="bold" fill="#1f5fbf">quis? quid?</text>
+      <path d="M 210 32 L 290 32" stroke="#1f5fbf" stroke-width="4" marker-end="url(#s)"/>
+      <text x="304" y="26">auf das Gesuchte</text><text x="304" y="56">(die Antwort)</text>
+    </g>
+    <g transform="translate(0,228)">
+      <rect x="16" y="0" width="190" height="64" rx="10" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3"/>
+      <text x="111" y="42" text-anchor="middle" font-weight="bold" fill="#1f5fbf">quī puer?</text>
+      <path d="M 210 32 L 290 32" stroke="#1f5fbf" stroke-width="4" marker-end="url(#s)"/>
+      <text x="304" y="26">aufs Nomen:</text><text x="304" y="56">welcher?</text>
+    </g>
+    <g transform="translate(0,332)">
+      <rect x="16" y="0" width="190" height="64" rx="10" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3"/>
+      <text x="111" y="42" text-anchor="middle" font-weight="bold" fill="#1f5fbf">aliquis</text>
+      <path d="M 210 32 L 290 32" stroke="#1f5fbf" stroke-width="4" marker-end="url(#s)"/>
+      <text x="304" y="26">irgendwer,</text><text x="304" y="56">unbekannt</text>
+    </g>
+    <g transform="translate(0,436)">
+      <rect x="16" y="0" width="190" height="64" rx="10" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3"/>
+      <text x="111" y="42" text-anchor="middle" font-weight="bold" fill="#1f5fbf">quīdam</text>
+      <path d="M 210 32 L 290 32" stroke="#1f5fbf" stroke-width="4" marker-end="url(#s)"/>
+      <text x="304" y="26">ein bestimmter,</text><text x="304" y="56">nicht genannt</text>
+    </g>
+    <g transform="translate(0,540)">
+      <rect x="16" y="0" width="190" height="64" rx="10" fill="#e6f0ff" stroke="#1f5fbf" stroke-width="3"/>
+      <text x="111" y="42" text-anchor="middle" font-weight="bold" fill="#1f5fbf">quisque</text>
+      <path d="M 210 32 L 290 32" stroke="#1f5fbf" stroke-width="4" marker-end="url(#s)"/>
+      <text x="304" y="42">jeder einzelne</text>
+    </g>
+  </g>
+</svg>

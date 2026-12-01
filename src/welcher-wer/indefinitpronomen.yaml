@@ -1,0 +1,334 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Irgendwer, ein gewisser, jeder: aliquis, quīdam, quisque"
+description: "aliquis, quīdam und quisque zeigen auf jemand Unbestimmten: Formen erkennen und richtig übersetzen."
+competencies: [indefinitpronomen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Irgendwer hat sie
+    blocks:
+      - type: text
+        text: >-
+          Nach dieser Seite kannst du aliquis, quīdam und quisque erkennen und richtig übersetzen. Sie sind aus quis
+          gebaut, das du von der Seite davor kennst. Quintus schreibt Julia noch einmal.
+      - type: figure
+        image: images/tafel-irgendwer.svg
+        alt: "Eine Wachstafel mit dem Text: Irgendwer aus der Nachbarschaft hat sie. Ein gewisser Kleiner, den jeder kennt. Q."
+        caption: Quintus’ zweite Nachricht.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: indef-einstieg
+        text: Welches Wort zeigt, dass Quintus weiß, wer es war, den Namen aber nicht verrät?
+        options:
+          - text: irgendwer
+            correct: false
+            info: "„Irgendwer“ sagt: Man weiß nicht, wer es ist."
+          - text: jeder
+            correct: false
+            info: "„jeder“ meint alle, einen nach dem anderen."
+          - text: ein gewisser
+            correct: true
+            info: "„ein gewisser Kleiner“: Quintus kennt ihn, nennt ihn aber nicht."
+        explanation: "Irgendwer, ein gewisser, jeder: Für jedes hat Latein ein eigenes Pronomen."
+  - type: section
+    id: erklaerung
+    title: Drei Zeiger ins Unbestimmte
+    blocks:
+      - type: text
+        text: >-
+          **Indefinitpronomen** (unbestimmte Fürwörter) zeigen auf jemanden, den man nicht nennt. Alle drei sind aus
+          quis gebaut: **ali|quis** – irgendwer (unbekannt); **quī|dam** – ein gewisser (bekannt, aber nicht
+          genannt); **quis|que** – jeder (einzeln). Gebeugt wird der quis-Teil; -dam und -que bleiben. Die Zeigerkarte
+          zeigt auf einem Schild, wen das Pronomen meint.
+      - type: vue-component
+        component: Zeigerkarte
+        props:
+          texte:
+            weiter: Nächster Satz ▶
+            stand: "Satz {n} von {m}"
+            deutsch: "Deutsch:"
+          varianten:
+            - schild: "irgendwer – unbekannt"
+              woerter: [Aliquis, tabulam, habet.]
+              pronomen: 0
+              stamm: 3
+              ziel: -1
+              deutsch: Irgendwer hat die Tafel.
+              satz: "aliquis: Man weiß nicht, wer. Gebeugt wird -quis (gestrichelt)."
+            - schild: "ein bestimmter – Name nicht genannt"
+              woerter: [Puer, quīdam, tabulam, habet.]
+              pronomen: 1
+              stamm: 6
+              ziel: -1
+              deutsch: Ein gewisser Junge hat die Tafel.
+              satz: "quīdam: Der Sprecher kennt den Jungen, nennt ihn aber nicht. Es passt zu puer (Nom. Sg. m.)."
+            - schild: "jeder einzelne"
+              woerter: [Quisque, tabulam, suam, quaerit.]
+              pronomen: 0
+              stamm: 7
+              ziel: -1
+              deutsch: Jeder sucht seine (eigene) Tafel.
+              satz: "quisque: einer nach dem anderen, alle. suam zeigt auf quisque, das Subjekt."
+            - schild: "irgendwer – unbekannt"
+              woerter: [Iūlia, aliquem, vocat.]
+              pronomen: 1
+              stamm: 3
+              ziel: -1
+              deutsch: Julia ruft irgendjemanden.
+              satz: "aliquem ist Akkusativ: ali + quem. Nur der quis-Teil ändert sich."
+        nojs: |
+          Eine Zeigerkarte mit vier Sätzen. Ein Schild sagt, wen das Pronomen meint.
+
+          - *Aliquis tabulam habet.* – Irgendwer hat die Tafel. (unbekannt)
+          - *Puer quīdam tabulam habet.* – Ein gewisser Junge hat die Tafel. (bekannt, nicht genannt)
+          - *Quisque tabulam suam quaerit.* – Jeder sucht seine eigene Tafel. (jeder einzelne)
+          - *Iūlia aliquem vocat.* – Julia ruft irgendjemanden. (aliquem: Akkusativ)
+      - type: table
+        caption: aliquis, aliquid – irgendwer, irgendetwas (Singular)
+        header: [Fall, "m./f. · n."]
+        rows:
+          - [Nom., "aliquis · aliquid"]
+          - [Gen., "alicuius, für beide"]
+          - [Dat., "alicui, für beide"]
+          - [Akk., "aliquem · aliquid"]
+          - [Abl., "aliquō, für beide"]
+      - type: table
+        caption: quīdam, quaedam, quoddam – ein gewisser (Singular)
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "quīdam · quaedam · quoddam"]
+          - [Gen., "cuiusdam, für alle drei"]
+          - [Dat., "cuidam, für alle drei"]
+          - [Akk., "quendam · quandam · quoddam"]
+          - [Abl., "quōdam · quādam · quōdam"]
+      - type: table
+        caption: quīdam, quaedam, quoddam – Plural
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "quīdam · quaedam · quaedam"]
+          - [Gen., "quōrundam · quārundam · quōrundam"]
+          - [Dat., "quibusdam, für alle drei"]
+          - [Akk., "quōsdam · quāsdam · quaedam"]
+          - [Abl., "quibusdam, für alle drei"]
+      - type: text
+        text: >-
+          quisque geht wie quis mit -que: quisque, cuiusque, cuique, quemque, quōque; das Neutrum heißt allein quidque,
+          beim Nomen quodque. Allein heißt „etwas Gewisses“ quiddam.
+  - type: section
+    id: merke
+    title: Darauf musst du achten
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Vor -dam wird m zu n: quendam, quandam, quōrundam, quārundam. Im Plural von aliquis heißt das Neutrum
+              aliqua, ohne -e (aliquī, aliquae, aliqua).
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du: qu wie kw (quīdam – „kwīdam“), c wie k (cuique „kuikwe“, cuidam „kuidam“), v wie w (vir –
+          „wir“). Ein Strich über einem Vokal heißt: lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: vir
+            forms: [virī]
+            gender: m
+            source: Mann
+          - target: amīcus
+            forms: [amīcī]
+            gender: m
+            source: Freund
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: Brief
+          - target: liber
+            forms: [librī]
+            gender: m
+            source: Buch
+          - target: venit
+            source: er/sie kommt
+          - target: videt
+            source: er/sie sieht
+          - target: legit
+            source: er/sie liest
+          - target: dat
+            source: er/sie gibt
+          - target: habet
+            source: er/sie hat
+          - target: tabula
+            forms: [tabulae]
+            gender: f
+            source: Tafel, Wachstafel
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: ZeigerSetzen
+        id: indef-zeiger
+        props:
+          texte:
+            frage: "Zu welchem Nomen gehört {pronomen}? Tippe es an."
+            tastatur: "Mit der Tastatur: Tab, dann Pfeiltasten und Enter."
+            gewaehlt: "Gewählt: {wort}"
+            keine: Noch kein Wort gewählt.
+            ohne: Tippe erst ein Wort an.
+          tasks:
+            - woerter: [Vir, quīdam, Iūliam, vocat.]
+              pronomen: 1
+              stamm: 6
+              ziel: 0
+              falsch:
+                - index: 2
+                  message: "Iūliam ist weiblich und Akkusativ. quīdam ist hier Nom. Sg. m."
+              regel: "quīdam passt zu seinem Nomen in Fall, Zahl und Geschlecht."
+              deutsch: Ein gewisser Mann ruft Julia.
+            - woerter: [Iūlia, amīcum, quendam, videt.]
+              pronomen: 2
+              stamm: 7
+              ziel: 1
+              falsch:
+                - index: 0
+                  message: "Iūlia ist Nominativ und weiblich. quendam ist Akk. Sg. m."
+              regel: "quendam ist Akk. Sg. m. Such ein Nomen im Akkusativ Singular, männlich."
+              deutsch: Julia sieht einen gewissen Freund.
+            - woerter: [Cuique, amīcō, Mārcus, librum, dat.]
+              pronomen: 0
+              stamm: 6
+              ziel: 1
+              falsch:
+                - index: 2
+                  message: "Mārcus ist Nominativ: Er gibt. cuique ist Dativ: jedem."
+                - index: 3
+                  message: "librum ist Akkusativ: was gibt er? cuique ist Dativ: jedem."
+              regel: "cuique ist Dativ Singular. Such ein Nomen im Dativ."
+              deutsch: Jedem Freund gibt Marcus ein Buch.
+            - woerter: [Mārcus, quandam, epistulam, legit.]
+              pronomen: 1
+              stamm: 7
+              ziel: 2
+              falsch:
+                - index: 0
+                  message: "Mārcus ist Nominativ und männlich. quandam ist Akk. Sg. f."
+              regel: "quandam ist Akk. Sg. f. Such ein weibliches Nomen im Akkusativ."
+              deutsch: Marcus liest einen gewissen Brief.
+        examples:
+          accepted:
+            - { answer: 0, seed: 1 }
+            - { answer: 1, seed: 2 }
+          rejected:
+            - { answer: 2, seed: 1 }
+            - { answer: 0, seed: 2 }
+      - type: matching
+        id: indef-bedeutung
+        text: Ordne jedem Satz seine Bedeutung zu.
+        pairs:
+          - left: Aliquis venit.
+            right: Irgendwer kommt.
+          - left: Vir quīdam venit.
+            right: Ein gewisser Mann kommt.
+          - left: Quisque venit.
+            right: Jeder kommt.
+          - left: Quis venit?
+            right: Wer kommt?
+        explanation: aliquis – irgendwer, quīdam – ein gewisser, quisque – jeder, quis? – wer?
+      - type: language-task
+        id: indef-waehlen
+        task: Wähle das passende Pronomen.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: "Ich weiß, wer es ist, sage es aber nicht: Ein gewisser Mann hat die Tafel."
+            target: "Vir [quīdam] tabulam habet."
+            distractors: [[aliquis, quisque]]
+            mistakes:
+              - answer: aliquis
+                message: "aliquis heißt irgendwer: Den kennt man nicht. Hier weiß der Sprecher, wer es ist."
+              - answer: quisque
+                message: "quisque heißt jeder."
+          - source: Julia ruft irgendjemanden.
+            target: "Iūlia [aliquem] vocat."
+            distractors: [[aliquis, quendam]]
+            mistakes:
+              - answer: aliquis
+                message: "aliquis ist Nominativ. Frag: Wen ruft Julia? Dann brauchst du den Akkusativ."
+              - answer: quendam
+                message: "quendam heißt „einen gewissen“: Den kennt man. Gesucht ist irgendjemand."
+          - source: Marcus gibt jedem Freund ein Buch.
+            target: "Mārcus [cuique] amīcō librum dat."
+            distractors: [[quisque, quemque]]
+            mistakes:
+              - answer: quisque
+                message: "quisque ist Nominativ. Frag: Wem gibt Marcus ein Buch? Dann brauchst du den Dativ."
+              - answer: quemque
+                message: "quemque ist Akkusativ. amīcō ist Dativ: wem?"
+      - type: language-task
+        id: indef-bilden
+        task: Bilde die Form. Längenstriche musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "quīdam · Akk. Sg. m."
+            target: "(quendam|quemdam)"
+            mistakes:
+              - answer: quidam
+                message: "quīdam ist der Nominativ. Für den Akkusativ wird der quis-Teil gebeugt: quem + dam."
+          - cue: "quīdam · Gen. Pl. f."
+            target: "(quārundam|quārumdam)"
+            mistakes:
+              - answer: quorundam
+                message: "quōrundam ist männlich oder sächlich. Für weiblich steht -ārum-: quārum + dam."
+          - cue: "aliquis · Nom. Pl. n."
+            target: aliqua
+            mistakes:
+              - answer: aliquae
+                message: "Das Neutrum Plural endet auf -a, wie dōna. Das -e gehört zum Femininum."
+      - type: multiple-choice
+        id: indef-alle
+        text: "Bestimme die Form quaedam. Kreuze alle Möglichkeiten an."
+        options:
+          - text: Nom. Sg. f.
+            correct: true
+            info: "Richtig: quīdam, quaedam, quoddam."
+          - text: Akk. Sg. f.
+            correct: false
+            info: "Der Akk. Sg. f. heißt quandam."
+          - text: Nom. Pl. f.
+            correct: true
+            info: "Richtig: Im Nom. Pl. f. heißt es quaedam."
+          - text: Nom. Pl. n.
+            correct: true
+            info: "Richtig: Auch der Nom. Pl. n. heißt quaedam."
+          - text: Akk. Pl. n.
+            correct: true
+            info: "Richtig: Sächlich sind Nom. und Akk. gleich."
+        explanation: quaedam kann Nom. Sg. f., Nom. Pl. f. oder Nom./Akk. Pl. n. sein, wie quae.
+      - type: true-false
+        id: indef-wahr
+        text: "Puer quīdam tabulam habet. – quīdam heißt hier: irgendein Junge, den keiner kennt."
+        answer: false
+        hint: Kennt der Sprecher den Jungen?
+        explanation: "quīdam meint einen bestimmten, den der Sprecher kennt, aber nicht nennt: ein gewisser Junge. Irgendwer hieße aliquis."
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: >-
+          Und der gewisse Kleine? Quintus löst das Rätsel: „Catulus Mārcī tabulam habet!“ – Der junge Hund von Marcus
+          hat die Tafel. Damit kennst du alle Zeiger dieses Kapitels:
+      - type: figure
+        image: images/zeigerkarten-kapitel-3.svg
+        alt: "Sechs Zeigerkarten: quī, quae – zurück über die Satzgrenze; quis? quid? – auf das Gesuchte; quī puer? – aufs Nomen, welcher?; aliquis – irgendwer, unbekannt; quīdam – ein bestimmter, nicht genannt; quisque – jeder einzelne."
+        caption: "Deine Zeigerkarten nach Kapitel 3. Links in jedem Kasten mit Rahmen steht ein Pronomen, rechts vom Pfeil, worauf es zeigt."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0

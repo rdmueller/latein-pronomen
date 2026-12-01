@@ -182,7 +182,7 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 - [x] Slice ipse-und-idem (Kapitel 2) mit Rückblick-Bild Kapitel 2; selbst, nach der Musterseite
 - [x] Slice relativpronomen (Kapitel 3 welcher-wer): Pfeil über die Satzgrenze, Link Relativsatz; selbst
 - [x] Slice interrogativpronomen (Kapitel 3): Frage-Antwort-Karte; selbst
-- [ ] Slice indefinitpronomen (Kapitel 3) mit Rückblick-Bild Kapitel 3; selbst (Kapitel 3 baut aufeinander auf, daher kein Parallelbau)
+- [x] Slice indefinitpronomen (Kapitel 3) mit Rückblick-Bild Kapitel 3; selbst (Kapitel 3 baut aufeinander auf, daher kein Parallelbau)
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it

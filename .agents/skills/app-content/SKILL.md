@@ -154,6 +154,10 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- un
   ich gebe. Zeigerkarte: Schild „Antwort: …“ als Ziel von quis/quid/quem/cui; ZeigerSetzen: Frage und Antwort in
   `woerter`, Ziel ist das Wort der Antwort im Fall des Fragewortes. Geschichte: Antworten verraten den Täter nicht
   (Auflösung erst auf der Seite indefinitpronomen).
+- indefinitpronomen: E tabula; puer; quaerit; vocat; habet. Ü vir, virī m. Mann; amīcus; epistula; liber; tabula;
+  venit; videt; legit; dat; habet. Auflösung des Rätsels: „Catulus Mārcī tabulam habet!“ (der Hund aus Kapitel 1).
+  „suum cuique“ bewusst nicht verwendet: die deutsche Übersetzung „Jedem das Seine“ stand am Tor des KZ Buchenwald.
+  Rückblick-Bild `src/images/zeigerkarten-kapitel-3.svg`.
 
 ## Figures
 
