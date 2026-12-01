@@ -144,6 +144,11 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- un
 - ipse-und-idem: E forum, statua, dux, ducis m. Führer; hodiē heute; videō; laudat; ostendit. Ü rēx, rēgis m. König;
   cīvis, cīvis m. Bürger; urbs, urbis f. Stadt; liber; amīcus; venit; vocat; vocant sie rufen; legit er/sie liest;
   videt; vident sie sehen; laudant sie loben. Rückblick-Bild `src/images/zeigerkarten-kapitel-2.svg`.
+- relativpronomen: E puer, puerī m. Junge; puella; tabula; portat er/sie trägt; rīdet er/sie lacht; abest er/sie/es
+  fehlt; parvus; Quīntus; ostendit; quaerit. Ü amīcus; amīca; liber; epistula; dōnum; novus; longus; habet; scrībit;
+  legit; dat; laudat; est/sunt; videō; rīdent. Link Relativsatz: https://lernapps.net/apps/map/latein/c/relativsatz/.
+  Zeiger über die Satzgrenze: Bezugswort nicht immer das erste Wort; der Numerus kann aus dem Relativsatz kommen
+  (quī … novī sunt).
 
 ## Figures
 

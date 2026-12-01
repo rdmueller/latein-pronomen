@@ -1,0 +1,335 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Der, die, das: quī, quae, quod"
+description: "Das Relativpronomen zeigt über die Satzgrenze zurück aufs Bezugswort: alle Formen erkennen und bestimmen."
+competencies: [relativpronomen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Tafel ist weg
+    blocks:
+      - type: text
+        text: >-
+          Julias Wachstafel ist verschwunden. Marcus’ Freund Quintus meldet sich (alle drei sind ausgedacht, du
+          kennst sie aus Kapitel 1). Nach dieser Seite kannst du quī, quae, quod in allen Formen erkennen und das
+          Wort finden, auf das es zeigt. Du brauchst die Fälle und die Regel von is, ea, id: Geschlecht und Zahl kommen
+          vom Bezugswort.
+      - type: figure
+        image: images/tafel-raetsel.svg
+        alt: "Eine Wachstafel mit dem Text: Deine Tafel ist weg? Der Junge, den ich am Forum gesehen habe, trug eine Tafel. Q."
+        caption: Quintus’ Nachricht an Julia.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: rel-einstieg
+        text: "Auf wen zeigt „den“ in Quintus’ Nachricht?"
+        options:
+          - text: auf Quintus
+            correct: false
+            info: "Quintus schreibt. Für ihn stünde „ich“."
+          - text: auf die Tafel
+            correct: false
+            info: "Die Tafel ist weiblich. Für sie stünde „die“."
+          - text: auf den Jungen
+            correct: true
+            info: "„den“ steht für den Jungen, den Quintus gesehen hat."
+        explanation: "„den“ leitet einen Nebensatz ein und zeigt zurück auf „der Junge“."
+  - type: section
+    id: erklaerung
+    title: Der Pfeil springt über die Satzgrenze
+    blocks:
+      - type: text
+        text: >-
+          Das **Relativpronomen** (bezügliches Fürwort) quī, quae, quod leitet einen Nebensatz ein, den Relativsatz.
+          Wie is zeigt es zurück auf ein Bezugswort, aber über die Satzgrenze hinweg: vom Relativsatz in den
+          Hauptsatz. Die Regel ist dieselbe wie bei is: **Geschlecht und Zahl** vom Bezugswort, **den Fall** aus dem
+          eigenen Satz, also aus dem Relativsatz.
+      - type: vue-component
+        component: Zeigerkarte
+        props:
+          texte:
+            weiter: Nächster Satz ▶
+            stand: "Satz {n} von {m}"
+            deutsch: "Deutsch:"
+          varianten:
+            - woerter: ["Puer,", quī, tabulam, "portat,", rīdet.]
+              pronomen: 1
+              stamm: 3
+              ziel: 0
+              deutsch: Der Junge, der eine Tafel trägt, lacht.
+              satz: "quī zeigt zurück auf puer: männlich, Singular. Nominativ, denn im Relativsatz: Wer trägt?"
+            - woerter: ["Puer,", quem, "videō,", tabulam, portat.]
+              pronomen: 1
+              stamm: 4
+              ziel: 0
+              deutsch: Der Junge, den ich sehe, trägt eine Tafel.
+              satz: "quem zeigt auf denselben Jungen. Akkusativ, denn im Relativsatz: Wen sehe ich?"
+            - woerter: ["Puella,", cuius, tabula, "abest,", Iūlia, est.]
+              pronomen: 1
+              stamm: 5
+              ziel: 0
+              deutsch: Das Mädchen, dessen Tafel fehlt, ist Julia.
+              satz: "cuius zeigt auf puella. Genitiv: Wessen Tafel fehlt?"
+            - woerter: ["Tabula,", quam, Iūlia, "quaerit,", parva, est.]
+              pronomen: 1
+              stamm: 4
+              ziel: 0
+              deutsch: Die Tafel, die Julia sucht, ist klein.
+              satz: "quam zeigt auf tabula: weiblich, Singular. Akkusativ: Was sucht Julia?"
+            - woerter: ["Puerī,", quibus, Quīntus, tabulam, "ostendit,", rīdent.]
+              pronomen: 1
+              stamm: 6
+              ziel: 0
+              deutsch: Die Jungen, denen Quintus eine Tafel zeigt, lachen.
+              satz: "quibus zeigt auf puerī: Plural. Dativ: Wem zeigt Quintus etwas?"
+        nojs: |
+          Eine Zeigerkarte mit fünf Sätzen. Der Pfeil springt vom Relativpronomen zurück aufs Bezugswort im Hauptsatz.
+
+          - *Puer, quī tabulam portat, rīdet.* – Der Junge, der eine Tafel trägt, lacht. (quī: Nominativ)
+          - *Puer, quem videō, tabulam portat.* – Der Junge, den ich sehe, trägt eine Tafel. (quem: Akkusativ)
+          - *Puella, cuius tabula abest, Iūlia est.* – Das Mädchen, dessen Tafel fehlt, ist Julia. (cuius: Genitiv)
+          - *Tabula, quam Iūlia quaerit, parva est.* – Die Tafel, die Julia sucht, ist klein. (quam: Akkusativ)
+          - *Puerī, quibus Quīntus tabulam ostendit, rīdent.* – Die Jungen, denen Quintus eine Tafel zeigt, lachen. (quibus: Dativ)
+      - type: table
+        caption: quī, quae, quod – Singular
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "quī · quae · quod"]
+          - [Gen., "cuius, für alle drei"]
+          - [Dat., "cui, für alle drei"]
+          - [Akk., "quem · quam · quod"]
+          - [Abl., "quō · quā · quō"]
+      - type: table
+        caption: quī, quae, quod – Plural
+        header: [Fall, "m. · f. · n."]
+        rows:
+          - [Nom., "quī · quae · quae"]
+          - [Gen., "quōrum · quārum · quōrum"]
+          - [Dat., "quibus, für alle drei"]
+          - [Akk., "quōs · quās · quae"]
+          - [Abl., "quibus, für alle drei"]
+      - type: text
+        text: >-
+          Einen Vokativ gibt es nicht. Wie man einen Relativsatz baut und ganz übersetzt, übst du beim
+          [Relativsatz](https://lernapps.net/apps/map/latein/c/relativsatz/).
+  - type: section
+    id: merke
+    title: Darauf musst du achten
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              quod kann auch „weil“ heißen; das lernst du beim Relativsatz. Hier ist es das Relativpronomen. Der Satz
+              entscheidet: Gibt es davor ein Bezugswort im Neutrum Singular, auf das quod zeigen kann?
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          So sprichst du: qu wie kw (quī – „kwī“, quae – „kwai“), c wie k, cuius „kujjus“, cui einsilbig („kui“). Ein
+          Strich über einem Vokal heißt: lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: amīcus
+            forms: [amīcī]
+            gender: m
+            source: Freund
+          - target: amīca
+            forms: [amīcae]
+            gender: f
+            source: Freundin
+          - target: liber
+            forms: [librī]
+            gender: m
+            source: Buch
+          - target: epistula
+            forms: [epistulae]
+            gender: f
+            source: Brief
+          - target: dōnum
+            forms: [dōnī]
+            gender: n
+            source: Geschenk
+          - target: novus
+            forms: [nova, novum]
+            source: neu
+          - target: longus
+            forms: [longa, longum]
+            source: lang
+          - target: habet
+            source: er/sie hat
+          - target: scrībit
+            source: er/sie schreibt
+          - target: legit
+            source: er/sie liest
+          - target: dat
+            source: er/sie gibt
+          - target: videō
+            source: ich sehe
+          - target: rīdent
+            source: sie lachen
+          - target: laudat
+            source: er/sie lobt
+          - target: est
+            source: er/sie/es ist; sunt – sie sind
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: ZeigerSetzen
+        id: rel-zeiger
+        props:
+          texte:
+            frage: "Auf welches Wort zeigt {pronomen}? Tippe es an."
+            tastatur: "Mit der Tastatur: Tab, dann Pfeiltasten und Enter."
+            gewaehlt: "Gewählt: {wort}"
+            keine: Noch kein Wort gewählt.
+            ohne: Tippe erst ein Wort an.
+          tasks:
+            - woerter: [Iūlia, epistulam, et, librum, "habet,", quem, Mārcus, legit.]
+              pronomen: 5
+              stamm: 4
+              ziel: 3
+              falsch:
+                - index: 1
+                  message: "epistulam ist auch Akkusativ, aber weiblich. quem ist männlich Singular: Geschlecht und Zahl zählen, nicht der Fall."
+                - index: 6
+                  message: "Mārcus steht im Relativsatz selbst und liest. quem zeigt zurück in den Hauptsatz."
+              regel: "quem ist männlich Singular. Such im Hauptsatz ein männliches Wort im Singular."
+              deutsch: Julia hat den Brief und das Buch, das Marcus liest.
+            - woerter: ["Amīca,", cui, Mārcus, librum, "dat,", Cornēlia, est.]
+              pronomen: 1
+              stamm: 3
+              ziel: 0
+              falsch:
+                - index: 2
+                  message: "Mārcus steht im Relativsatz und gibt. cui zeigt zurück in den Hauptsatz."
+                - index: 5
+                  message: "Cornēlia steht hinten im Hauptsatz. Das Bezugswort steht direkt vor dem Relativsatz."
+              regel: "cui zeigt zurück auf das Wort direkt vor dem Relativsatz."
+              deutsch: Die Freundin, der Marcus ein Buch gibt, ist Cornelia.
+            - woerter: [Mārcus, librōs, "legit,", quī, novī, sunt.]
+              pronomen: 3
+              stamm: 3
+              ziel: 1
+              falsch:
+                - index: 0
+                  message: "quī kann Singular oder Plural sein. Im Relativsatz steht novī sunt, also Plural. Mārcus ist Singular."
+              regel: "quī ist hier männlich Plural (novī sunt). Such ein männliches Wort im Plural."
+              deutsch: Marcus liest die Bücher, die neu sind.
+            - woerter: [Mārcus, dōna, "laudat,", quae, Iūlia, habet.]
+              pronomen: 3
+              stamm: 3
+              ziel: 1
+              falsch:
+                - index: 2
+                  message: "Iūlia ist im Relativsatz das Subjekt: Julia hat etwas. quae ist hier Akk. Pl. n. und zeigt zurück."
+                - index: 0
+                  message: "Mārcus ist männlich Singular. quae ist hier sächlich Plural."
+              regel: "quae kann auch Neutrum Plural sein. Such ein sächliches Wort im Plural."
+              deutsch: Marcus lobt die Geschenke, die Julia hat.
+            - woerter: ["Epistula,", quam, Mārcus, "scrībit,", longa, est.]
+              pronomen: 1
+              stamm: 3
+              ziel: 0
+              falsch:
+                - index: 2
+                  message: "Mārcus ist männlich und schreibt selbst. quam ist weiblich Singular."
+              regel: "quam ist weiblich Singular. Such ein weibliches Wort im Singular."
+              deutsch: Der Brief, den Marcus schreibt, ist lang.
+        examples:
+          accepted:
+            - { answer: 3, seed: 1 }
+            - { answer: 0, seed: 2 }
+          rejected:
+            - { answer: 1, seed: 1 }
+            - { answer: 2, seed: 2 }
+      - type: language-task
+        id: rel-waehlen
+        task: Wähle die passende Form des Relativpronomens.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Der Freund, den ich sehe, liest.
+            target: "Amīcus, [quem] videō, legit."
+            distractors: [[quī, cui]]
+            mistakes:
+              - answer: quī
+                message: "quī ist Nominativ. Frag im Relativsatz: Wen sehe ich? Den Fall bestimmt der Relativsatz."
+              - answer: cui
+                message: "cui ist Dativ (wem?). Frag im Relativsatz: Wen sehe ich?"
+          - source: Das Buch, das Julia liest, ist neu.
+            target: "Liber, [quem] Iūlia legit, novus est."
+            distractors: [[quod, quam]]
+            mistakes:
+              - answer: quod
+                message: "Im Deutschen „das Buch“. liber ist aber männlich: Das Geschlecht kommt vom lateinischen Bezugswort."
+              - answer: quam
+                message: "quam ist weiblich. liber ist männlich."
+          - source: Die Freundinnen, denen Marcus Bücher gibt, lachen.
+            target: "Amīcae, [quibus] Mārcus librōs dat, rīdent."
+            distractors: [[quae, quārum]]
+            mistakes:
+              - answer: quae
+                message: "quae ist Nominativ oder Akkusativ. Frag im Relativsatz: Wem gibt Marcus Bücher? Das ist der Dativ."
+              - answer: quārum
+                message: "quārum ist Genitiv (wessen?). Frag im Relativsatz: Wem gibt Marcus Bücher?"
+      - type: multiple-choice
+        id: rel-alle
+        text: "Bestimme die Form quae. Kreuze alle Möglichkeiten an."
+        options:
+          - text: Nom. Sg. f.
+            correct: true
+            info: "Richtig: quī, quae, quod."
+          - text: Akk. Sg. f.
+            correct: false
+            info: "Der Akk. Sg. f. heißt quam."
+          - text: Nom. Pl. f.
+            correct: true
+            info: "Richtig: quī, quae, quae im Nom. Pl."
+          - text: Nom. Pl. n.
+            correct: true
+            info: "Richtig: Auch der Nom. Pl. n. heißt quae."
+          - text: Akk. Pl. n.
+            correct: true
+            info: "Richtig: Sächlich sind Nom. und Akk. gleich."
+        explanation: quae kann Nom. Sg. f., Nom. Pl. f. oder Nom./Akk. Pl. n. sein. Das Bezugswort und der Relativsatz entscheiden.
+      - type: language-task
+        id: rel-tabelle
+        task: >-
+          Bezugswort und Fall im Relativsatz sind gegeben. Schreib das passende Relativpronomen. Längenstriche musst
+          du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: Bezugswort · Fall → Relativpronomen
+          header: [Bezugswort · Fall, Relativpronomen]
+          rows:
+            - [amīcus · Akk., "[quem]"]
+            - [amīca · Dat., "[cui]"]
+            - [dōnum · Nom., "[quod]"]
+            - [librī · Gen., "[quōrum]"]
+            - [epistulae (Pl.) · Abl., "[quibus]"]
+            - [amīca · Akk., "[quam]"]
+        hint: Geschlecht und Zahl vom Bezugswort, den Fall aus der Angabe.
+        explanation: "quem (m. Sg. Akk.), cui (Dat. Sg.), quod (n. Sg. Nom.), quōrum (m. Pl. Gen.), quibus (Abl. Pl.), quam (f. Sg. Akk.)."
+      - type: true-false
+        id: rel-wahr
+        text: "Amīcus, quem videō, legit. – quem steht im Akkusativ, weil amīcus im Akkusativ steht."
+        answer: false
+        hint: Welchen Fall hat amīcus hier?
+        explanation: amīcus ist Nominativ (der Freund liest). quem ist Akkusativ, weil es im Relativsatz Objekt ist (wen sehe ich?).
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: >-
+          Du findest das Bezugswort jedes Relativpronomens, auch über die Satzgrenze. Aber wer war der Junge mit der
+          Tafel? Julia fragt zurück: „Wer? Welcher Junge?“ Fragen mit quis und quī: die nächste Seite.

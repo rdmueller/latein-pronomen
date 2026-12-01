@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Welcher, wer, irgendwer"
+summary: >-
+  Das Relativpronomen zeigt über die Satzgrenze zurück, das Fragepronomen auf das Gesuchte, das Indefinitpronomen auf
+  jemand Unbestimmten.
+pages: [relativpronomen]
