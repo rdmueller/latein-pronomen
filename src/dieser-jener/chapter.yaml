@@ -4,3 +4,13 @@ summary: >-
   hic, iste und ille zeigen auf Nahes, auf etwas beim Angesprochenen und auf Fernes; ipse betont, idem zeigt auf
   dasselbe.
 pages: [demonstrativpronomen, ipse-und-idem]
+selfAssessment:
+  pages:
+    - exercises:
+        - /dieser-jener/demonstrativpronomen/#dem-zeiger
+        - /dieser-jener/demonstrativpronomen/#dem-alle
+        - /dieser-jener/demonstrativpronomen/#dem-waehlen
+    - exercises:
+        - /dieser-jener/ipse-und-idem/#ipse-zeiger
+        - /dieser-jener/ipse-und-idem/#ipse-alle
+        - /dieser-jener/ipse-und-idem/#ipse-waehlen

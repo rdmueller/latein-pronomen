@@ -4,3 +4,17 @@ summary: >-
   Das Relativpronomen zeigt über die Satzgrenze zurück, das Fragepronomen auf das Gesuchte, das Indefinitpronomen auf
   jemand Unbestimmten.
 pages: [relativpronomen, interrogativpronomen, indefinitpronomen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /welcher-wer/relativpronomen/#rel-zeiger
+        - /welcher-wer/relativpronomen/#rel-alle
+        - /welcher-wer/relativpronomen/#rel-waehlen
+    - exercises:
+        - /welcher-wer/interrogativpronomen/#frag-zeiger
+        - /welcher-wer/interrogativpronomen/#frag-alle
+        - /welcher-wer/interrogativpronomen/#frag-waehlen
+    - exercises:
+        - /welcher-wer/indefinitpronomen/#indef-zeiger
+        - /welcher-wer/indefinitpronomen/#indef-alle
+        - /welcher-wer/indefinitpronomen/#indef-waehlen
