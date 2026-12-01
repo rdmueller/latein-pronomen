@@ -238,8 +238,9 @@ summary: >-
 - [x] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
 - [x] (skipped: Den Listing-PR in lernapps/apps stellt laut Bauauftrag der Creator; der geänderte Eintrag steht unter Notes) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
+      Creator: Fachlich geprüft, das stimmt: … die Entry-Änderung. (Den Listing-PR stellt laut Bauauftrag der Creator.)
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
