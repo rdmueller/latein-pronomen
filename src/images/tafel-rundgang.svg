@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-labelledby="t">
+  <title id="t">Wachstafel von Marcus an Julia: Dieser Tempel hier ist neu. Jener Bogen dort drüben ist uralt. Und dieser Hut da auf deinem Kopf? Na ja. M.</title>
+  <rect x="10" y="10" width="620" height="310" rx="18" fill="#8a5a2b"/>
+  <rect x="34" y="34" width="572" height="262" rx="8" fill="#d9d2c3"/>
+  <circle cx="22" cy="165" r="6" fill="#5a3a1a"/>
+  <g font-family="Georgia, serif" fill="#2b2118" font-size="30">
+    <text x="60" y="80">Dieser Tempel hier ist neu.</text>
+    <text x="60" y="124">Jener Bogen dort drüben ist uralt.</text>
+    <text x="60" y="168">Und dieser Hut da auf</text>
+    <text x="60" y="212">deinem Kopf? Na ja.</text>
+    <text x="520" y="264" font-style="italic">M.</text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Dieser, jener, selbst, derselbe"
+summary: >-
+  hic, iste und ille zeigen auf Nahes, auf etwas beim Angesprochenen und auf Fernes; ipse betont, idem zeigt auf
+  dasselbe.
+pages: [demonstrativpronomen]

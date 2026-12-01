@@ -17,7 +17,12 @@ export interface Variante {
   satz: string;
   /** The name tag above the sentence for this variant, e.g. "schreibt: Julia". */
   schild?: string;
+  /** Where the meant thing stands: near the speaker, near the one spoken to, far away (hic, iste, ille). */
+  naehe?: "ich" | "du" | "fern";
 }
+
+/** The zones of the nearness strip, from the speaker outwards. */
+export const ZONEN = ["ich", "du", "fern"] as const;
 
 /** The variant after `index`, from the last back to the first. */
 export const naechste = (index: number, anzahl: number): number => (anzahl <= 0 ? 0 : (index + 1) % anzahl);
