@@ -173,23 +173,23 @@ function weiter(): void {
 .zeigerkarte-zonen {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 0.4rem;
   margin: 0 0 0.75rem;
   padding: 0;
+  border-bottom: 2px solid var(--page-border);
   list-style: none;
 }
 
+/* the zones are a ruler, not buttons: no frame, only the meant one filled, with a dot and bold text */
 .zeigerkarte-zone {
-  padding: 0.35rem 0.4rem;
-  border: 1px solid var(--page-border);
-  border-radius: 0.5rem;
+  padding: 0.3rem 0.25rem;
   color: var(--page-muted);
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   text-align: center;
 }
 
 .zeigerkarte-zone-aktiv {
-  border: 3px solid var(--zeiger);
+  border-bottom: 4px solid var(--zeiger);
+  margin-bottom: -2px;
   color: var(--page-text);
   font-weight: 700;
 }

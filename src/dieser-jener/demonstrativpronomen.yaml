@@ -9,10 +9,9 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Marcus und seine Cousine Julia sind erfunden; du kennst sie aus Kapitel 1. Marcus hat Julia durch Rom
-          geführt und schreibt ihr danach. Nach dieser Seite kannst du hic, iste und ille bestimmen und sagen, ob sie
-          auf etwas Nahes, auf etwas beim Angesprochenen oder auf etwas Fernes zeigen. Du brauchst dafür is, ea, id:
-          Ein Pronomen holt sich Geschlecht und Zahl von seinem Bezugswort.
+          Marcus hat seine Cousine Julia durch Rom geführt (beide sind ausgedacht, du kennst sie aus Kapitel 1). Nach
+          dieser Seite kannst du hic, iste und ille bestimmen und ihren Abstand unterscheiden. Du brauchst is, ea, id:
+          Ein Pronomen holt sich Geschlecht und Zahl vom Bezugswort.
       - type: figure
         image: images/tafel-rundgang.svg
         alt: "Eine Wachstafel mit dem Text: Dieser Tempel hier ist neu. Jener Bogen dort drüben ist uralt. Und dieser Hut da auf deinem Kopf? Na ja. M."
@@ -21,33 +20,33 @@ blocks:
         licence: CC-BY-4.0
       - type: single-choice
         id: dem-einstieg
-        text: Welches Ding in Marcus’ Nachricht ist bei Julia selbst?
+        text: "Marcus nutzt drei Zeigewörter: hier, dort und da. Welches zeigt auf etwas bei Julia, der Angesprochenen?"
         options:
-          - text: der Tempel
+          - text: hier
             correct: false
-            info: "„dieser Tempel hier“: Er steht nah bei Marcus, der schreibt."
-          - text: der Bogen
+            info: "„dieser Tempel hier“: hier ist beim Schreiber, bei Marcus."
+          - text: dort
             correct: false
-            info: "„jener Bogen dort drüben“: Er steht weit weg von beiden."
-          - text: der Hut
+            info: "„jener Bogen dort drüben“: dort ist weit weg von beiden."
+          - text: da
             correct: true
-            info: "„dieser Hut da auf deinem Kopf“: Er ist bei Julia, der Angesprochenen."
-        explanation: Deutsch unterscheidet mit hier, da und dort. Latein hat dafür drei eigene Wörter.
+            info: "„dieser Hut da auf deinem Kopf“: da ist bei Julia."
+        explanation: "Deutsch unterscheidet mit hier, da und dort. Latein hat dafür drei eigene Wörter."
   - type: section
     id: erklaerung
     title: Zeiger mit Abstand
     blocks:
       - type: text
         text: >-
-          **Demonstrativpronomen** (hinweisende Fürwörter) zeigen wie ein Finger. **hic** zeigt auf etwas hier bei
-          mir (dieser hier), **iste** auf etwas da bei dir (dieser da), **ille** auf etwas dort, weit weg (jener). Der
-          Streifen über der Zeigerkarte zeigt, wo das Gemeinte steht. Der Pfeil zeigt wie bei is, ea, id auf das
-          Bezugswort.
+          **Demonstrativpronomen** (hinweisende Fürwörter) zeigen wie ein Finger: **hic** auf etwas hier bei mir
+          (dieser hier), **iste** da bei dir (dieser da), **ille** dort, weit weg (jener). Der Streifen der Zeigerkarte
+          zeigt, wo das Gemeinte steht. Stamm mit voller Linie, Endung gestrichelt, Bezugswort unterstrichen: wie in
+          Kapitel 1. Beim Nomen hat das Pronomen dessen Fall, Zahl und Geschlecht.
       - type: vue-component
         component: Zeigerkarte
         props:
           texte:
-            weiter: Anderes Pronomen ▶
+            weiter: Nächster Satz ▶
             stand: "Satz {n} von {m}"
             deutsch: "Deutsch:"
             zonen: [hier bei mir, da bei dir, "dort, weit weg"]
@@ -58,14 +57,14 @@ blocks:
               ziel: 1
               naehe: ich
               deutsch: Dieser Tempel hier ist neu.
-              satz: "Hoc zeigt auf templum (sächlich, Singular). Der Tempel steht nah beim Sprecher."
+              satz: "Hoc zeigt auf templum (sächlich, Singular). Der Tempel steht hier bei mir."
             - woerter: [Istud, templum, novum, est.]
               pronomen: 0
               stamm: 3
               ziel: 1
               naehe: du
               deutsch: Dieser Tempel da (bei dir) ist neu.
-              satz: "Istud zeigt auf dasselbe Wort. Jetzt steht der Tempel beim Angesprochenen."
+              satz: "Istud zeigt auf dasselbe Wort. Jetzt steht der Tempel da bei dir."
             - woerter: [Illud, templum, novum, est.]
               pronomen: 0
               stamm: 3
@@ -79,7 +78,7 @@ blocks:
               ziel: 1
               naehe: ich
               deutsch: Dieses Tor hier ist hoch.
-              satz: "Haec zeigt auf porta: weiblich, Singular, nah beim Sprecher."
+              satz: "Haec zeigt auf porta: weiblich, Singular, hier bei mir."
             - woerter: [Ille, arcus, antīquus, est.]
               pronomen: 0
               stamm: 3
@@ -87,20 +86,27 @@ blocks:
               naehe: fern
               deutsch: Jener Bogen dort ist alt.
               satz: "Ille zeigt auf arcus: männlich, Singular, weit weg."
+            - woerter: [Mārcus, illum, arcum, ostendit.]
+              pronomen: 1
+              stamm: 3
+              ziel: 2
+              naehe: fern
+              deutsch: Marcus zeigt jenen Bogen.
+              satz: "illum steht bei arcum und hat dessen Fall: Akkusativ, männlich, Singular."
         nojs: |
-          Eine Zeigerkarte mit fünf Sätzen. Ein Streifen zeigt, wo das Gemeinte steht: hier bei mir, da bei dir oder dort, weit weg.
+          Eine Zeigerkarte mit sechs Sätzen. Ein Streifen zeigt, wo das Gemeinte steht: hier bei mir, da bei dir oder dort, weit weg.
 
           - *Hoc templum novum est.* – Dieser Tempel hier ist neu. (hier bei mir)
           - *Istud templum novum est.* – Dieser Tempel da (bei dir) ist neu. (da bei dir)
           - *Illud templum novum est.* – Jener Tempel dort ist neu. (dort, weit weg)
           - *Haec porta alta est.* – Dieses Tor hier ist hoch. (hier bei mir; weiblich wie porta)
           - *Ille arcus antīquus est.* – Jener Bogen dort ist alt. (dort, weit weg; männlich wie arcus)
+          - *Mārcus illum arcum ostendit.* – Marcus zeigt jenen Bogen. (illum hat den Fall von arcum: Akkusativ)
       - type: text
         text: >-
-          Die Formen von ille und iste kennst du fast schon: meist die Endungen des a- und o-Fachs. Besonders sind
-          der Nom. Sg. m. auf -e (ill|e), der Nom./Akk. Sg. n. auf -ud (ill|ud, ähnlich wie id), der Genitiv Singular
-          auf -īus (ill|īus, ähnlich wie eius) und der Dativ Singular auf -ī (ill|ī, wie eī). iste geht genau wie
-          ille. hic ist anders und wird nicht in Stamm und Endung zerlegt: Genitiv huius, Dativ huic.
+          ille und iste haben meist die Endungen der a- und o-Deklination (der Strich trennt Stamm und Endung).
+          Besonders sind Nom. Sg. m. ill|e, Nom./Akk. Sg. n. ill|ud (wie id), Gen. Sg. ill|īus (ähnlich wie eius) und
+          Dat. Sg. ill|ī (wie eī). iste geht wie ille. hic ist anders: huius, huic.
       - type: table
         caption: ille, illa, illud – Singular
         header: [Fall, "m. · f. · n."]
@@ -199,6 +205,13 @@ blocks:
           - target: altus
             forms: [alta, altum]
             source: hoch
+          - target: longus
+            forms: [longa, longum]
+            source: lang
+          - target: hortus
+            forms: [hortī]
+            gender: m
+            source: Garten
           - target: ostendit
             source: er/sie zeigt
           - target: vidēs
@@ -220,24 +233,42 @@ blocks:
             keine: Noch kein Wort gewählt.
             ohne: Tippe erst ein Wort an.
           tasks:
-            - woerter: [Forum, et, statuam, videō., Haec, pulchra, "est,", illud, magnum.]
+            - woerter: [Statuam, et, viam, videō., Haec, pulchra, "est,", illa, longa.]
               pronomen: 4
               stamm: 4
               ziel: 2
               falsch:
                 - index: 0
-                  message: "forum ist sächlich. Haec ist hier weiblich Singular (pulchra est)."
-              regel: "hic zeigt auf das zuletzt Genannte und passt in Geschlecht und Zahl."
-              deutsch: Ich sehe das Forum und die Statue. Diese ist schön, jenes groß.
-            - woerter: [Forum, et, statuam, videō., Haec, pulchra, "est,", illud, magnum.]
-              pronomen: 8
+                  message: "statuam ist auch weiblich Singular. Entscheidend ist die Stelle: hic zeigt auf das zuletzt Genannte."
+              regel: "Beide Nomen passen in Geschlecht und Zahl. hic zeigt auf das zuletzt Genannte."
+              deutsch: Ich sehe die Statue und die Straße. Diese ist schön, jene lang.
+            - woerter: [Statuam, et, viam, videō., Haec, pulchra, "est,", illa, longa.]
+              pronomen: 7
               stamm: 3
               ziel: 0
               falsch:
                 - index: 2
-                  message: "statuam ist weiblich. illud ist sächlich Singular."
-              regel: "ille zeigt auf das weiter vorn Genannte und passt in Geschlecht und Zahl."
-              deutsch: Ich sehe das Forum und die Statue. Diese ist schön, jenes groß.
+                  message: "viam ist auch weiblich Singular. Entscheidend ist die Stelle: ille zeigt auf das weiter vorn Genannte."
+              regel: "Beide Nomen passen in Geschlecht und Zahl. ille zeigt auf das weiter vorn Genannte."
+              deutsch: Ich sehe die Statue und die Straße. Diese ist schön, jene lang.
+            - woerter: [Hortum, et, montem, videō., Hic, altus, "est,", ille, pulcher.]
+              pronomen: 4
+              stamm: 3
+              ziel: 2
+              falsch:
+                - index: 0
+                  message: "hortum ist auch männlich Singular. hic zeigt auf das zuletzt Genannte."
+              regel: "Beide Nomen sind männlich Singular. hic zeigt auf das zuletzt Genannte."
+              deutsch: Ich sehe den Garten und den Berg. Dieser ist hoch, jener schön.
+            - woerter: [Hortum, et, montem, videō., Hic, altus, "est,", ille, pulcher.]
+              pronomen: 7
+              stamm: 3
+              ziel: 0
+              falsch:
+                - index: 2
+                  message: "montem ist auch männlich Singular. ille zeigt auf das weiter vorn Genannte."
+              regel: "Beide Nomen sind männlich Singular. ille zeigt auf das weiter vorn Genannte."
+              deutsch: Ich sehe den Garten und den Berg. Dieser ist hoch, jener schön.
             - woerter: [Mārcus, viam, et, forum, ostendit., Hoc, magnum, est.]
               pronomen: 5
               stamm: 3
@@ -249,17 +280,6 @@ blocks:
                   message: "Mārcus ist männlich. Hoc ist sächlich Singular."
               regel: "Hoc ist sächlich Singular. Such ein sächliches Wort."
               deutsch: Marcus zeigt die Straße und das Forum. Dieses ist groß.
-            - woerter: [Iūlia, montem, et, statuās, videt., Ille, altus, est.]
-              pronomen: 5
-              stamm: 3
-              ziel: 1
-              falsch:
-                - index: 3
-                  message: "statuās ist weiblich Plural. Ille ist männlich Singular."
-                - index: 0
-                  message: "Iūlia ist weiblich. Ille ist männlich Singular."
-              regel: "Ille ist männlich Singular. Such ein männliches Wort im Singular."
-              deutsch: Julia sieht den Berg und die Statuen. Jener ist hoch.
         examples:
           accepted:
             - { answer: 2, seed: 1 }
@@ -269,7 +289,7 @@ blocks:
             - { answer: 2, seed: 2 }
       - type: single-choice
         id: dem-naehe
-        text: "Julia hält eine kleine Statue in der Hand. Marcus steht ein paar Schritte weg und ruft: „… statua pulchra est!“ Welches Wort passt?"
+        text: "Julia hält eine kleine Statue in der Hand und zeigt sie Marcus. Er sagt: „… statua pulchra est!“ Welches Wort passt?"
         options:
           - text: Haec
             correct: false
@@ -283,7 +303,7 @@ blocks:
         explanation: Die Statue steht da bei dir, also iste. ista passt zu statua (weiblich, Nom. Sg.).
       - type: language-task
         id: dem-waehlen
-        task: Wähle die passende Form. Achte auf das Bezugswort.
+        task: Wähle die Form, die zum Bezugswort und zum deutschen Satz passt.
         languages: { source: de, target: la }
         mode: choice
         items:
@@ -336,7 +356,7 @@ blocks:
         task: "Schreib die Formen von iste, männlich, Singular. Sie gehen wie ille. Längenstriche musst du nicht schreiben."
         languages: { source: de, target: la }
         mode: table
-        form: { accents: ok }
+        form: { accents: ok, case: ok }
         table:
           caption: iste · männlich · Singular
           header: [Fall, Form]
@@ -346,20 +366,19 @@ blocks:
             - [Dat., "[istī]"]
             - [Akk., "[istum]"]
             - [Abl., "[istō]"]
-        hint: Tausche in der Tabelle von ille den Anfang ill- gegen ist-.
+        hint: iste hat dieselben Endungen wie ille.
         explanation: "iste, istīus, istī, istum, istō: wie ille, illīus, illī, illum, illō."
       - type: true-false
         id: dem-wahr
         text: "Illud forum vetus est. – Hier heißt illud „es“."
         answer: false
         hint: Steht illud allein oder bei einem Nomen?
-        explanation: "illud steht bei forum und heißt darum „jenes“: Jenes Forum ist alt. Allein kann ille auch „er, sie, es“ heißen."
+        explanation: "illud steht bei forum und heißt darum „jenes“: Jenes Forum ist alt. Allein kann ille betont „er (dort)“ heißen."
   - type: section
     id: rueckblick
     title: Das kannst du jetzt
     blocks:
       - type: text
         text: >-
-          Du bestimmst hic, iste und ille und weißt, ob sie auf Nahes, auf etwas beim Angesprochenen oder auf Fernes
-          zeigen. Julia antwortet: „Wer hat dir das alles gezeigt? Du selbst? Oder derselbe Führer wie letztes Mal?“
+          Hier, da, dort: Diese drei Zeiger hast du jetzt sicher. Julia antwortet: „Wer hat dir das alles gezeigt? Du selbst? Oder derselbe Führer wie letztes Mal?“
           Selbst und derselbe: Das ist die nächste Seite.

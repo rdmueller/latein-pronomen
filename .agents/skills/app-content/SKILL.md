@@ -195,6 +195,8 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- un
 - Subjekt–Prädikat-Kongruenz in jedem Satz prüfen, auch wenn das Pronomen Subjekt sein könnte („Ea intrat“ mit ea = Neutrum Pl. als Subjekt ginge nicht; als Objekt missverständlich). Steht im Brief des Fachprüfers (Creator-Korrektur der Musterseite).
 - ZeigerSetzen auf einer Seite nicht mit einem Trick lösbar machen: Schild und Anrede im selben Satz mischen (pers, poss); bei suus/sē Sätze, in denen das Subjekt im ersten oder zweiten Satz steht und ein Störwort im Akkusativ oder Genitiv (Lernenden-Check der ganzen App).
 - Story-Fakten (Alter, wer was besitzt) vor jedem Übungssatz prüfen: keine Kinder für Elfjährige (Fachprüfung, Lernenden-Check).
+- `pronomen`/`ziel` zählen jedes Element von `woerter` (auch „est,“): nach jedem neuen Satz Paar Pronomen → Ziel ausgeben und prüfen (ZeigerSetzen markierte „magnum.“ statt „illud“; Lernenden-Check Kapitel 2).
+- ZeigerSetzen mit hic/ille: zwei Nomen gleichen Geschlechts und gleicher Zahl, damit die Stelle entscheidet, nicht das Geschlecht (Lernenden-Check Kapitel 2).
 - Ein Übungssatz darf einer Regel der Seite nicht widersprechen, auch wenn das Geschlecht die Lösung eindeutig macht (ille zeigte im Satz aufs zuletzt Genannte; Fachprüfung Kapitel 2).
 - nostrum/vestrum und nostrī/vestrī sind mehrdeutig (Genitiv von nōs/vōs oder Form von noster/vester); nie nur eine
   Bedeutung lehren (Creator-Korrektur im Plan).

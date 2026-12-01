@@ -178,7 +178,7 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Slice demonstrativpronomen (Musterseite, Kapitel 2 dieser-jener): Zeigerkarte mit Feld naehe, Seite mit hic/iste/ille, Wachstafel, Übungen; selbst, kein Sub-Agent (neues Muster)
+- [x] Slice demonstrativpronomen (Musterseite, Kapitel 2 dieser-jener): Zeigerkarte mit Feld naehe, Seite mit hic/iste/ille, Wachstafel, Übungen; selbst, kein Sub-Agent (neues Muster)
 - [ ] Slice ipse-und-idem (Kapitel 2) mit Rückblick-Bild Kapitel 2; selbst, nach der Musterseite
 - [ ] Slice relativpronomen (Kapitel 3 welcher-wer): Pfeil über die Satzgrenze, Link Relativsatz; selbst
 - [ ] Slice interrogativpronomen (Kapitel 3): Frage-Antwort-Karte; selbst
