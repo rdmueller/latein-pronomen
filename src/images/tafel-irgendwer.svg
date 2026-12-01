@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-labelledby="t">
-  <title id="t">Wachstafel von Quintus an Julia: Irgendwer aus der Nachbarschaft hat sie. Ein gewisser Kleiner, den jeder kennt. Q.</title>
+  <title id="t">Wachstafel von Quintus an Julia: Irgendwer aus der Nachbarschaft hat sie. Ein gewisser Kleiner, den ich kenne. Q.</title>
   <rect x="10" y="10" width="620" height="270" rx="18" fill="#8a5a2b"/>
   <rect x="34" y="34" width="572" height="222" rx="8" fill="#d9d2c3"/>
   <circle cx="22" cy="145" r="6" fill="#5a3a1a"/>
   <g font-family="Georgia, serif" fill="#2b2118" font-size="30">
     <text x="60" y="80">Irgendwer aus der Nachbarschaft</text>
     <text x="60" y="124">hat sie. Ein gewisser Kleiner,</text>
-    <text x="60" y="168">den jeder kennt.</text>
+    <text x="60" y="168">den ich kenne.</text>
     <text x="530" y="226" font-style="italic">Q.</text>
   </g>
 </svg>

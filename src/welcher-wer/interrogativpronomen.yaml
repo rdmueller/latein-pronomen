@@ -39,7 +39,7 @@ blocks:
         text: >-
           Ein **Fragepronomen** (Interrogativpronomen) zeigt auf das, was man sucht; die Antwort füllt die Lücke.
           **quis?** (wer?) und **quid?** (was?) stehen allein. **quī, quae, quod?** (welcher, welche, welches?) stehen
-          bei einem Nomen und haben dessen Fall, Zahl und Geschlecht. In der Zeigerkarte steht die Antwort auf dem
+          bei einem Nomen und haben dessen Fall, Zahl und Geschlecht (manchmal steht auch quis beim Nomen). In der Zeigerkarte steht die Antwort auf dem
           Schild; bei quī, quae, quod zeigt der Pfeil auf das Nomen.
       - type: vue-component
         component: Zeigerkarte
@@ -110,7 +110,7 @@ blocks:
       - type: text
         text: >-
           quī, quae, quod als Fragewort hat dieselben Formen wie das Relativpronomen (quī, cuius, cui, quem, quam,
-          quod …), im Plural auch quis: quī, quae, quae. Neu sind nur quis und quid.
+          quod …). Im Plural hat auch quis die Formen quī, quae, quae. Neu sind nur quis und quid.
   - type: section
     id: merke
     title: Darauf musst du achten
@@ -120,9 +120,9 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Ob quī, quae, quod fragt oder ein Relativpronomen ist, zeigt der Satz: Am Satzanfang mit Fragezeichen
-              fragt es (Quī puer …? – Welcher Junge …?), nach einem Bezugswort mit Komma leitet es einen Relativsatz
-              ein (puer, quī … – der Junge, der …).
+              Ob quī, quae, quod fragt oder ein Relativpronomen ist, zeigt der Satz: Die Frage endet mit Fragezeichen
+              und hat kein Bezugswort (Quī puer venit? – Welcher Junge kommt?). Das Relativpronomen hat ein
+              Bezugswort im übergeordneten Satz, meist davor (puer, quī … – der Junge, der …).
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -173,6 +173,12 @@ blocks:
             source: ich rufe
           - target: dās
             source: du gibst
+          - target: dat
+            source: er/sie gibt
+          - target: tabula
+            forms: [tabulae]
+            gender: f
+            source: Tafel, Wachstafel
           - target: dō
             source: ich gebe
   - type: section
@@ -234,15 +240,6 @@ blocks:
                   message: "Das ist die Frage selbst. Gesucht ist das Wort der Antwort im Genitiv."
               regel: "cuius fragt nach dem Genitiv (wessen?)."
               deutsch: Wessen Tafel fehlt? Julias Tafel fehlt.
-            - woerter: [Iūlia, quod, dōnum, habet?]
-              pronomen: 1
-              stamm: 4
-              ziel: 2
-              falsch:
-                - index: 0
-                  message: "Iūlia ist weiblich und hat etwas. quod ist sächlich Singular und gehört zu einem Nomen."
-              regel: "quod steht bei einem Nomen und passt zu ihm in Fall, Zahl und Geschlecht."
-              deutsch: Welches Geschenk hat Julia?
         examples:
           accepted:
             - { answer: 5, seed: 1 }
@@ -293,13 +290,13 @@ blocks:
         text: Ordne jeder Frage die passende Antwort zu.
         pairs:
           - left: Quis venit?
-            right: Mārcus venit.
+            right: Mārcus.
           - left: Quem vocās?
-            right: Iūliam vocō.
+            right: Iūliam.
           - left: Cui librum dās?
-            right: Quīntō librum dō.
+            right: Quīntō.
           - left: Cuius equus est?
-            right: Equus Cornēliae est.
+            right: Mārcī.
         explanation: Fragewort und gesuchtes Wort der Antwort stehen im selben Fall.
       - type: multiple-choice
         id: frag-alle
@@ -325,7 +322,7 @@ blocks:
         mode: table
         form: { accents: ok, case: ok }
         table:
-          caption: Deutsch → Latein
+          caption: Deutsch → Latein (Singular)
           header: [Deutsch, Latein]
           rows:
             - [wer?, "[quis]"]
@@ -333,7 +330,7 @@ blocks:
             - [wessen?, "[cuius]"]
             - [wem?, "[cui]"]
             - [wen? (eine Person), "[quem]"]
-            - [mit wem?, "[quōcum|cum quō]"]
+            - [mit wem?, "[quōcum|cum quō|quīcum]"]
         hint: "Die Formen außer quis und quid kennst du vom Relativpronomen. Bei „mit wem“ hängt cum gern hinten an, wie bei mēcum."
         explanation: "quis, quid, cuius, cui, quem, quōcum (oder cum quō)."
       - type: true-false

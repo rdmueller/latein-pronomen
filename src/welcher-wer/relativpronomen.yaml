@@ -40,8 +40,8 @@ blocks:
       - type: text
         text: >-
           Das **Relativpronomen** (bezügliches Fürwort) quī, quae, quod leitet einen Nebensatz ein, den Relativsatz.
-          Wie is zeigt es zurück auf ein Bezugswort, aber über die Satzgrenze hinweg: vom Relativsatz in den
-          Hauptsatz. Die Regel ist dieselbe wie bei is: **Geschlecht und Zahl** vom Bezugswort, **den Fall** aus dem
+          Wie is zeigt es zurück auf ein Bezugswort, aber über die Grenze des Nebensatzes hinweg (das Komma): vom
+          Relativsatz in den Hauptsatz. Die Regel ist dieselbe wie bei is: **Geschlecht und Zahl** vom Bezugswort, **den Fall** aus dem
           eigenen Satz, also aus dem Relativsatz.
       - type: vue-component
         component: Zeigerkarte
@@ -210,8 +210,8 @@ blocks:
                 - index: 2
                   message: "Mārcus steht im Relativsatz und gibt. cui zeigt zurück in den Hauptsatz."
                 - index: 5
-                  message: "Cornēlia steht hinten im Hauptsatz. Das Bezugswort steht direkt vor dem Relativsatz."
-              regel: "cui zeigt zurück auf das Wort direkt vor dem Relativsatz."
+                  message: "Der Relativsatz steht zwischen Amīca und est und gehört zu Amīca. Cornēlia steht im Hauptsatz (… ist Cornelia)."
+              regel: "cui passt zu jedem Geschlecht. Such das Wort im Hauptsatz, an das der Relativsatz angehängt ist."
               deutsch: Die Freundin, der Marcus ein Buch gibt, ist Cornelia.
             - woerter: [Mārcus, librōs, "legit,", quī, novī, sunt.]
               pronomen: 3
@@ -224,10 +224,10 @@ blocks:
               deutsch: Marcus liest die Bücher, die neu sind.
             - woerter: [Mārcus, dōna, "laudat,", quae, Iūlia, habet.]
               pronomen: 3
-              stamm: 3
+              stamm: 4
               ziel: 1
               falsch:
-                - index: 2
+                - index: 4
                   message: "Iūlia ist im Relativsatz das Subjekt: Julia hat etwas. quae ist hier Akk. Pl. n. und zeigt zurück."
                 - index: 0
                   message: "Mārcus ist männlich Singular. quae ist hier sächlich Plural."
@@ -235,7 +235,7 @@ blocks:
               deutsch: Marcus lobt die Geschenke, die Julia hat.
             - woerter: ["Epistula,", quam, Mārcus, "scrībit,", longa, est.]
               pronomen: 1
-              stamm: 3
+              stamm: 4
               ziel: 0
               falsch:
                 - index: 2
@@ -314,7 +314,7 @@ blocks:
             - [amīcus · Akk., "[quem]"]
             - [amīca · Dat., "[cui]"]
             - [dōnum · Nom., "[quod]"]
-            - [librī · Gen., "[quōrum]"]
+            - [librī (Pl.) · Gen., "[quōrum]"]
             - [epistulae (Pl.) · Abl., "[quibus]"]
             - [amīca · Akk., "[quam]"]
         hint: Geschlecht und Zahl vom Bezugswort, den Fall aus der Angabe.

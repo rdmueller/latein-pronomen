@@ -67,11 +67,11 @@ blocks:
               ziel: 1
               deutsch: Marcus lobt die Statue. Julia lobt dieselbe.
               satz: "eandem zeigt zurück auf statuam: dieselbe Statue. Akk. Sg. f."
-            - woerter: [Ducem, videō., Hodiē, eundem, ducem, videō.]
+            - woerter: [Ducem, videō., Hodiē, eundem, videō.]
               pronomen: 3
               stamm: 6
               ziel: 0
-              deutsch: Ich sehe den Führer. Heute sehe ich denselben Führer.
+              deutsch: Ich sehe den Führer. Heute sehe ich denselben.
               satz: "eundem zeigt zurück auf den Führer, der schon vorkam: denselben."
         nojs: |
           Eine Zeigerkarte mit vier Sätzen.
@@ -79,7 +79,7 @@ blocks:
           - *Mārcus ipse forum ostendit.* – Marcus selbst zeigt das Forum. ipse betont Mārcus.
           - *Iūlia Mārcum ipsum videt.* – Julia sieht Marcus selbst. ipsum betont Mārcum (Akk.).
           - *Mārcus statuam laudat. Iūlia eandem laudat.* – Julia lobt dieselbe. eandem zeigt zurück auf statuam.
-          - *Ducem videō. Hodiē eundem ducem videō.* – Heute sehe ich denselben Führer. eundem zeigt zurück auf den ersten Führer.
+          - *Ducem videō. Hodiē eundem videō.* – Heute sehe ich denselben. eundem zeigt zurück auf den Führer.
       - type: text
         text: >-
           ipse geht wie ille, nur heißt das Neutrum ipsum: Gen. Sg. ips|īus, Dat. Sg. ips|ī. idem ist is, ea, id mit
@@ -115,11 +115,11 @@ blocks:
         caption: īdem, eadem, idem – Plural
         header: [Fall, "m. · f. · n."]
         rows:
-          - [Nom., "eīdem oder iīdem · eaedem · eadem"]
+          - [Nom., "eīdem, iīdem, īdem · eaedem · eadem"]
           - [Gen., "eōrundem · eārundem · eōrundem"]
-          - [Dat., "eīsdem oder iīsdem, für alle drei"]
+          - [Dat., "eīsdem, iīsdem, īsdem, für alle drei"]
           - [Akk., "eōsdem · eāsdem · eadem"]
-          - [Abl., "eīsdem oder iīsdem, für alle drei"]
+          - [Abl., "eīsdem, iīsdem, īsdem, für alle drei"]
       - type: text
         text: Einen Vokativ haben beide nicht.
   - type: section
@@ -131,8 +131,8 @@ blocks:
         blocks:
           - type: text
             text: >-
-              ipse ist kein Reflexivpronomen: *Mārcus sē laudat* – Marcus lobt sich. *Mārcus ipse laudat* – Marcus
-              selbst lobt. Achte auf -dem: eum heißt „ihn“, eundem „denselben“. Und auf die Länge: eadem (Nom. Sg. f.
+              ipse ist kein Reflexivpronomen: *Mārcus sē laudat* – Marcus lobt sich. *Mārcus ipse Iūliam laudat* –
+              Marcus selbst lobt Julia. Achte auf -dem: eum heißt „ihn“, eundem „denselben“. Und auf die Länge: eadem (Nom. Sg. f.
               oder Nom./Akk. Pl. n.), eādem (Abl. Sg. f.).
   - type: section
     id: woerter
@@ -180,6 +180,8 @@ blocks:
             source: sie sehen
           - target: laudant
             source: sie loben
+          - target: laudat
+            source: er/sie lobt
   - type: section
     id: uebung
     title: Übung
@@ -204,69 +206,71 @@ blocks:
                   message: "cīvēs ist Plural. ipse ist Nom. Sg. m. und betont das Wort, zu dem es so passt."
               regel: "ipse betont das Wort, mit dem es in Fall, Zahl und Geschlecht übereinstimmt."
               deutsch: Der König selbst ruft die Bürger.
-            - woerter: [Cīvēs, rēgem, ipsum, vident.]
-              pronomen: 2
+            - woerter: [Rēgem, ipsum, cīvēs, vident.]
+              pronomen: 1
               stamm: 3
-              ziel: 1
+              ziel: 0
               falsch:
-                - index: 0
-                  message: "Cīvēs ist Nom. Pl. ipsum ist hier Akk. Sg. m."
+                - index: 2
+                  message: "cīvēs ist hier Nom. Pl.: Die Bürger sehen. ipsum ist Akk. Sg. m."
               regel: "ipsum betont das Wort, mit dem es in Fall, Zahl und Geschlecht übereinstimmt."
-              deutsch: Die Bürger sehen den König selbst.
+              deutsch: Den König selbst sehen die Bürger.
             - woerter: [Mārcus, librum, legit., Iūlia, idem, legit.]
               pronomen: 4
               stamm: 4
               ziel: 1
               falsch:
                 - index: 0
-                  message: "Mārcus ist männlich. idem ist hier sächlich: dasselbe."
+                  message: "Mārcus ist männlich. idem mit kurzem i ist sächlich (dasselbe); männlich hieße es īdem."
                 - index: 3
                   message: "Iūlia ist die, die liest. idem zeigt zurück auf etwas, das schon vorkam."
               regel: "idem zeigt zurück auf etwas, das schon vorkam: dasselbe."
               deutsch: Marcus liest das Buch. Julia liest dasselbe.
-            - woerter: [Rēx, venit., Cīvēs, eundem, vocant.]
-              pronomen: 3
-              stamm: 6
-              ziel: 0
-              falsch:
-                - index: 2
-                  message: "Cīvēs ist Plural und Nominativ. eundem ist Akk. Sg. m."
-              regel: "eundem ist Akk. Sg. m. und zeigt zurück auf den, der schon vorkam."
-              deutsch: Der König kommt. Die Bürger rufen denselben.
-            - woerter: [Iūlia, Mārcum, videt., Mārcus, eandem, videt.]
+            - woerter: [Mārcus, rēgem, videt., Iūlia, eundem, videt.]
               pronomen: 4
               stamm: 6
-              ziel: 0
+              ziel: 1
               falsch:
-                - index: 1
-                  message: "Mārcum ist männlich. eandem ist weiblich: dieselbe."
+                - index: 0
+                  message: "Mārcus ist Nominativ und sieht selbst. eundem ist Akk. Sg. m.: denselben."
                 - index: 3
-                  message: "Mārcus ist männlich und sieht selbst. eandem ist weiblich."
+                  message: "Iūlia ist weiblich und sieht selbst. eundem ist Akk. Sg. m."
+              regel: "eundem ist Akk. Sg. m. und zeigt zurück auf den, der schon vorkam."
+              deutsch: Marcus sieht den König. Julia sieht denselben.
+            - woerter: [Quīntus, et, Mārcus, Iūliam, vident., Cornēlia, eandem, videt.]
+              pronomen: 6
+              stamm: 6
+              ziel: 3
+              falsch:
+                - index: 5
+                  message: "Cornēlia ist Nominativ und sieht selbst. eandem ist Akk. Sg. f.: dieselbe."
+                - index: 0
+                  message: "Quīntus ist männlich. eandem ist weiblich."
               regel: "eandem ist Akk. Sg. f. und zeigt zurück auf eine Person, die schon vorkam."
-              deutsch: Julia sieht Marcus. Marcus sieht dieselbe (Julia).
+              deutsch: Quintus und Marcus sehen Julia. Cornelia sieht dieselbe.
         examples:
           accepted:
             - { answer: 1, seed: 1 }
-            - { answer: 1, seed: 2 }
+            - { answer: 0, seed: 2 }
           rejected:
             - { answer: 2, seed: 1 }
-            - { answer: 0, seed: 2 }
+            - { answer: 2, seed: 2 }
       - type: matching
         id: ipse-zuordnen
-        text: Ordne jeder Form von is die passende Form von idem zu.
+        text: Ordne jeder Form von īdem, eadem, idem ihre Bestimmung zu.
         pairs:
-          - left: eum
-            right: eundem
-          - left: eius
-            right: eiusdem
-          - left: eā
-            right: eādem
-          - left: eōrum
-            right: eōrundem
-          - left: eī (Dat. Sg.)
-            right: eīdem
-        distractors: [eiusdam]
-        explanation: An die Form von is wird -dem gehängt. Vor d wird m zu n (eundem, eōrundem).
+          - left: eundem
+            right: Akk. Sg. m.
+          - left: eādem
+            right: Abl. Sg. f.
+          - left: eōrundem
+            right: Gen. Pl. m./n.
+          - left: eiusdem
+            right: "Gen. Sg. (m., f., n.)"
+          - left: eaedem
+            right: Nom. Pl. f.
+        distractors: [Dat. Pl.]
+        explanation: Nimm -dem weg, dann hast du die Form von is (eum, eā, eōrum, eius, eae). Vor d wird m zu n.
       - type: language-task
         id: ipse-waehlen
         task: Wähle die passende Form.
@@ -299,7 +303,7 @@ blocks:
                 message: "eandem ist weiblich. amīcum ist männlich."
       - type: language-task
         id: ipse-bilden
-        task: Häng -dem an die Form von is und bilde die Form von idem. Längenstriche musst du nicht schreiben.
+        task: "Häng -dem an die Form von is und bilde die Form von idem (meist wird m vor d zu n). Längenstriche musst du nicht schreiben."
         languages: { source: de, target: la }
         form: { accents: ok }
         items:
@@ -327,10 +331,10 @@ blocks:
             info: "Richtig: eī + dem, Dativ Singular, wie eī."
           - text: Abl. Pl.
             correct: false
-            info: "Der Ablativ Plural heißt eīsdem (oder iīsdem)."
+            info: "Der Ablativ Plural heißt eīsdem (oder iīsdem, īsdem)."
           - text: Nom. Pl. m.
             correct: true
-            info: "Richtig: Auch der Nom. Pl. m. heißt eīdem (oder iīdem)."
+            info: "Richtig: Auch der Nom. Pl. m. heißt eīdem (oder iīdem, īdem)."
           - text: Dat. Sg. f.
             correct: true
             info: "Richtig: Der Dativ Singular ist für alle drei Geschlechter gleich."
