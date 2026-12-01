@@ -13,7 +13,7 @@ blocks:
           sind aus quis gebaut, quīdam aus quī, quae, quod; beides kennst du von der Seite davor. Quintus schreibt Julia noch einmal.
       - type: figure
         image: images/tafel-irgendwer.svg
-        alt: "Eine Wachstafel mit dem Text: Irgendwer aus der Nachbarschaft hat sie. Ein gewisser Kleiner, den ich kenne. Q."
+        alt: "Eine Wachstafel mit dem Text: Nicht irgendwer hat sie, sondern ein gewisser Kleiner. Jeder hier kennt ihn. Q."
         caption: Quintus’ zweite Nachricht.
         source: eigene Zeichnung
         licence: CC-BY-4.0
@@ -23,7 +23,7 @@ blocks:
         options:
           - text: irgendwer
             correct: false
-            info: "„Irgendwer“ sagt: Man weiß nicht, wer es ist."
+            info: "„irgendwer“ hieße: Man weiß nicht, wer es ist. Quintus sagt: nicht irgendwer."
           - text: jeder
             correct: false
             info: "„jeder“ meint alle, einen nach dem anderen."
@@ -56,7 +56,7 @@ blocks:
               ziel: -1
               deutsch: Irgendwer hat die Tafel.
               satz: "aliquis: Man weiß nicht, wer. Gestrichelt ist der Teil, der sich ändert: -quis."
-            - schild: "ein bestimmter – Name nicht genannt"
+            - schild: "ein gewisser – Name nicht genannt"
               woerter: [Puer, quīdam, tabulam, habet.]
               pronomen: 1
               stamm: 6
@@ -124,7 +124,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Vor -dam wird m meist zu n: quendam, quandam, quōrundam, quārundam. Im Plural von aliquis heißt das Neutrum
+              Vor -dam wird m üblicherweise zu n: quendam, quandam, quōrundam, quārundam. Im Plural von aliquis heißt das Neutrum
               aliqua, ohne -e (aliquī, aliquae, aliqua).
   - type: section
     id: woerter
@@ -279,20 +279,24 @@ blocks:
                 message: "quemque ist Akkusativ. amīcō ist Dativ: wem?"
       - type: language-task
         id: indef-bilden
-        task: Bilde die Form. Längenstriche musst du nicht schreiben.
+        task: "Bilde die übliche Form (vor -dam wird m zu n). Längenstriche musst du nicht schreiben."
         languages: { source: de, target: la }
         form: { accents: ok }
         items:
           - cue: "quīdam · Akk. Sg. m."
-            target: "(quendam|quemdam)"
+            target: quendam
             mistakes:
               - answer: quidam
-                message: "quīdam ist der Nominativ. Für den Akkusativ wird der quis-Teil gebeugt: quem + dam."
+                message: "quīdam ist der Nominativ. Für den Akkusativ wird der quī-Teil gebeugt: quem + dam."
+              - answer: quemdam
+                message: "Diese Form gibt es auch, üblich ist aber die mit n: m vor d wird zu n."
           - cue: "quīdam · Gen. Pl. f."
-            target: "(quārundam|quārumdam)"
+            target: quārundam
             mistakes:
               - answer: quorundam
                 message: "quōrundam ist männlich oder sächlich. Für weiblich steht -ārum-: quārum + dam."
+              - answer: quārumdam
+                message: "Diese Form gibt es auch, üblich ist aber die mit n: m vor d wird zu n."
           - cue: "aliquis · Nom. Pl. n."
             target: aliqua
             mistakes:
@@ -334,7 +338,7 @@ blocks:
           hat die Tafel. Damit kennst du alle Zeiger dieses Kapitels:
       - type: figure
         image: images/zeigerkarten-kapitel-3.svg
-        alt: "Sechs Zeigerkarten: quī, quae – zurück über die Satzgrenze; quis? quid? – auf das Gesuchte; quī puer? – aufs Nomen, welcher?; aliquis – irgendwer, unbekannt; quīdam – ein bestimmter, nicht genannt; quisque – jeder einzelne."
+        alt: "Sechs Zeigerkarten: quī, quae – zurück über die Satzgrenze; quis? quid? – auf das Gesuchte; quī puer? – aufs Nomen, welcher?; aliquis – irgendwer, unbekannt; quīdam – ein gewisser, nicht genannt; quisque – jeder einzelne."
         caption: "Deine Zeigerkarten nach Kapitel 3. Links in jedem Kasten mit Rahmen steht ein Pronomen, rechts vom Pfeil, worauf es zeigt."
         source: eigene Zeichnung
         licence: CC-BY-4.0

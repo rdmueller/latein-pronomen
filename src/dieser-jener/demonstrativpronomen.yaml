@@ -161,7 +161,7 @@ blocks:
           - type: text
             text: >-
               Längenstriche unterscheiden Formen: hoc (Nom./Akk. Sg. n.) und hōc (Abl. Sg. m./n.); illa (Nom. Sg. f.
-              oder Nom./Akk. Pl. n.) und illā (Abl. Sg. f.). iste klingt in Reden oft abwertend: „dieser da!“
+              oder Nom./Akk. Pl. n.) und illā (Abl. Sg. f.). iste kann in Reden abwertend klingen: „dieser da!“
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -380,5 +380,5 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Hier, da, dort: Diese drei Zeiger hast du jetzt sicher. Julia antwortet: „Wer hat dir das alles gezeigt? Du selbst? Oder derselbe Führer wie letztes Mal?“
+          Hier, da, dort: Du kennst jetzt alle drei Zeiger. Julia antwortet: „Wer hat dir das alles gezeigt? Du selbst? Oder derselbe Führer wie letztes Mal?“
           Selbst und derselbe: Das ist die nächste Seite.

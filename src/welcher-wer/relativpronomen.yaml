@@ -9,8 +9,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Julias Wachstafel ist verschwunden. Marcus’ Freund Quintus meldet sich (alle drei sind ausgedacht, du
-          kennst sie aus Kapitel 1). Nach dieser Seite kannst du quī, quae, quod in allen Formen erkennen und das
+          Julias Wachstafel ist verschwunden. Marcus’ Freund Quintus meldet sich. Nach dieser Seite kannst du quī, quae, quod in allen Formen erkennen und das
           Wort finden, auf das es zeigt. Du brauchst die Fälle und die Regel von is, ea, id: Geschlecht und Zahl kommen
           vom Bezugswort.
       - type: figure
@@ -233,15 +232,17 @@ blocks:
                   message: "Mārcus ist männlich Singular. quae ist hier sächlich Plural."
               regel: "quae kann auch Neutrum Plural sein. Such ein sächliches Wort im Plural."
               deutsch: Marcus lobt die Geschenke, die Julia hat.
-            - woerter: ["Epistula,", quam, Mārcus, "scrībit,", longa, est.]
-              pronomen: 1
+            - woerter: [Librum, "amīcae,", quem, Iūlia, "legit,", Mārcus, habet.]
+              pronomen: 2
               stamm: 4
               ziel: 0
               falsch:
-                - index: 2
-                  message: "Mārcus ist männlich und schreibt selbst. quam ist weiblich Singular."
-              regel: "quam ist weiblich Singular. Such ein weibliches Wort im Singular."
-              deutsch: Der Brief, den Marcus schreibt, ist lang.
+                - index: 1
+                  message: "amīcae steht direkt davor, ist aber weiblich. quem ist männlich Singular."
+                - index: 3
+                  message: "Iūlia steht im Relativsatz und liest selbst. quem zeigt zurück in den Hauptsatz."
+              regel: "quem ist männlich Singular. Nicht immer ist das nächste Wort das Bezugswort: Prüf Geschlecht und Zahl."
+              deutsch: Das Buch der Freundin, das Julia liest, hat Marcus.
         examples:
           accepted:
             - { answer: 3, seed: 1 }

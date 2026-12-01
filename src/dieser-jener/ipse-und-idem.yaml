@@ -10,11 +10,11 @@ blocks:
       - type: text
         text: >-
           Nach dieser Seite kannst du ipse (selbst) und idem (derselbe) erkennen, bestimmen und übersetzen. Du
-          brauchst is, ea, id aus Kapitel 1 und hic, iste, ille von der Seite davor. Julia antwortet auf Marcus’
-          Nachricht vom Rundgang.
+          brauchst is, ea, id aus Kapitel 1 und hic, iste, ille von der Seite davor. Julia schreibt Marcus nach
+          dem Rundgang.
       - type: figure
         image: images/tafel-selbst.svg
-        alt: "Eine Wachstafel mit dem Text: Wer hat dir das alles gezeigt? Du selbst? Oder derselbe Führer wie letztes Mal? J."
+        alt: "Eine Wachstafel mit dem Text: Quintus war gestern auch in Rom. Wer hat ihn geführt? Er selbst? Oder derselbe Führer wie uns? J."
         caption: Julias Antwort.
         source: eigene Zeichnung
         licence: CC-BY-4.0
@@ -24,13 +24,13 @@ blocks:
         options:
           - text: "„selbst“ sagt: der Gleiche wie vorher; „derselbe“ hebt hervor."
             correct: false
-            info: "Umgekehrt: „Du selbst?“ hebt Marcus hervor, „derselbe Führer“ meint den Führer von damals."
+            info: "Umgekehrt: „Er selbst?“ hebt Quintus hervor, „derselbe Führer“ zeigt zurück."
           - text: "„selbst“ hebt eine Person hervor; „derselbe“ meint den Gleichen wie vorher."
             correct: true
-            info: "„Du selbst?“ betont Marcus: er und kein anderer. „derselbe Führer“ zeigt zurück auf den von damals."
+            info: "„Er selbst?“ betont Quintus: er und kein anderer. „derselbe Führer“ zeigt zurück auf den von Marcus und Julia."
           - text: Beide Wörter bedeuten dasselbe.
             correct: false
-            info: "„Du selbst?“ und „derselbe Führer“ tun Verschiedenes: hervorheben und zurückzeigen."
+            info: "„Er selbst?“ und „derselbe Führer“ tun Verschiedenes: hervorheben und zurückzeigen."
         explanation: Latein hat für beides eigene Pronomen, ipse und idem.
   - type: section
     id: erklaerung
@@ -215,7 +215,7 @@ blocks:
                   message: "cīvēs ist hier Nom. Pl.: Die Bürger sehen. ipsum ist Akk. Sg. m."
               regel: "ipsum betont das Wort, mit dem es in Fall, Zahl und Geschlecht übereinstimmt."
               deutsch: Den König selbst sehen die Bürger.
-            - woerter: [Mārcus, librum, legit., Iūlia, idem, legit.]
+            - woerter: [Mārcus, dōnum, laudat., Iūlia, idem, laudat.]
               pronomen: 4
               stamm: 4
               ziel: 1
@@ -223,9 +223,9 @@ blocks:
                 - index: 0
                   message: "Mārcus ist männlich. idem mit kurzem i ist sächlich (dasselbe); männlich hieße es īdem."
                 - index: 3
-                  message: "Iūlia ist die, die liest. idem zeigt zurück auf etwas, das schon vorkam."
+                  message: "Iūlia ist die, die lobt. idem zeigt zurück auf etwas, das schon vorkam."
               regel: "idem zeigt zurück auf etwas, das schon vorkam: dasselbe."
-              deutsch: Marcus liest das Buch. Julia liest dasselbe.
+              deutsch: Marcus lobt das Geschenk. Julia lobt dasselbe.
             - woerter: [Mārcus, rēgem, videt., Iūlia, eundem, videt.]
               pronomen: 4
               stamm: 6
@@ -303,18 +303,20 @@ blocks:
                 message: "eandem ist weiblich. amīcum ist männlich."
       - type: language-task
         id: ipse-bilden
-        task: "Häng -dem an die Form von is und bilde die Form von idem (meist wird m vor d zu n). Längenstriche musst du nicht schreiben."
+        task: "Häng -dem an die Form von is und bilde die übliche Form von idem: m vor d wird zu n. Längenstriche musst du nicht schreiben."
         languages: { source: de, target: la }
         form: { accents: ok }
         items:
           - cue: "eum + -dem"
-            target: "(eundem|eumdem)"
+            target: eundem
             mistakes:
-              - answer: eumem
-                message: "Häng -dem ganz an: eum + dem, mit m vor d meist zu n."
+              - answer: eumdem
+                message: "Diese Form gibt es auch, üblich ist aber die mit n: m vor d wird zu n."
           - cue: "eārum + -dem"
-            target: "(eārundem|eārumdem)"
+            target: eārundem
             mistakes:
+              - answer: eārumdem
+                message: "Diese Form gibt es auch, üblich ist aber die mit n: m vor d wird zu n."
               - answer: eārdem
                 message: "Die ganze Form von is bleibt stehen: eārum + dem, mit m vor d zu n."
           - cue: "eius + -dem"
@@ -354,7 +356,7 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Marcus antwortet: „Ich selbst! Derselbe Führer wie letztes Mal war krank.“ Damit hast du alle Zeiger dieses
+          Marcus antwortet: „Quintus selbst! Mit derselben Karte wie wir.“ Damit hast du alle Zeiger dieses
           Kapitels:
       - type: figure
         image: images/zeigerkarten-kapitel-2.svg
@@ -364,5 +366,5 @@ blocks:
         licence: CC-BY-4.0
       - type: text
         text: >-
-          Ein paar Tage später ist Julias Wachstafel verschwunden. Wer hat sie? Das nächste Kapitel bringt die
-          Zeiger, mit denen man fragt und sucht.
+          Ein paar Tage später ist Julias Wachstafel verschwunden. Wer hat sie? Das nächste Kapitel bringt Zeiger,
+          die über den Nebensatz zurückzeigen, fragen und suchen.

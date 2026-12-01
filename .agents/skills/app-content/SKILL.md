@@ -215,6 +215,10 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- un
 - `pronomen`/`ziel` zählen jedes Element von `woerter` (auch „est,“): nach jedem neuen Satz Paar Pronomen → Ziel ausgeben und prüfen (ZeigerSetzen markierte „magnum.“ statt „illud“; Lernenden-Check Kapitel 2).
 - hic/ille-Sätze: Der Sinn stützt die Regel oder ist neutral, nie dagegen (Creator-Korrektur Kapitel 2). Bei Wahlaufgaben zum Abstand immer sagen, wer spricht.
 - ZeigerSetzen mit hic/ille: zwei Nomen gleichen Geschlechts und gleicher Zahl, damit die Stelle entscheidet, nicht das Geschlecht (Lernenden-Check Kapitel 2).
+- Geschichte über Seiten hinweg gegenlesen: Wer war wo dabei, wer hat was gesagt; ein Zitat einer Nachricht muss überall gleich lauten (Lernenden-Check Kapitel 2/3).
+- idem/eundem/eandem und andere KNG-Pronomen: Das Bezugswort muss im Geschlecht passen, auch wenn es „nur“ zurückgezeigt wird (idem → librum war falsch).
+- Relativ-ZeigerSetzen: mindestens ein Satz, in dem das nächste Wort vor dem Relativpronomen nicht das Bezugswort ist.
+- Belegte Nebenformen (eumdem, quemdam) nicht still akzeptieren, wenn die Seite die übliche Form lehrt: Aufgabe fragt nach der üblichen Form, Nebenform als `mistake` mit Erklärung.
 - Ein Übungssatz darf einer Regel der Seite nicht widersprechen, auch wenn das Geschlecht die Lösung eindeutig macht (ille zeigte im Satz aufs zuletzt Genannte; Fachprüfung Kapitel 2).
 - nostrum/vestrum und nostrī/vestrī sind mehrdeutig (Genitiv von nōs/vōs oder Form von noster/vester); nie nur eine
   Bedeutung lehren (Creator-Korrektur im Plan).
