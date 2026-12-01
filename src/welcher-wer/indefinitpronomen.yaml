@@ -40,7 +40,8 @@ blocks:
           **Indefinitpronomen** (unbestimmte Fürwörter) zeigen auf jemanden, den man nicht genau bestimmt:
           **ali|quis** – irgendwer (unbekannt); **quī|dam** – ein gewisser (bekannt, aber nicht genannt); **quis|que**
           – jeder (einzeln). Gebeugt wird der quis- bzw. quī-Teil; ali-, -dam und -que bleiben. In der Zeigerkarte
-          ist gestrichelt der Teil, der sich ändert; ein Schild sagt, wen das Pronomen meint.
+          ist bei ali|quis der Teil gestrichelt, der sich ändert; quīdam und quisque stehen ungeteilt, weil sich bei
+          ihnen der Anfang ändert. Ein Schild sagt, wen das Pronomen meint.
       - type: vue-component
         component: Zeigerkarte
         props:
