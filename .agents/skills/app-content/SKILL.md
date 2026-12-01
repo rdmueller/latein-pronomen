@@ -34,9 +34,17 @@ Exercise ids: `<präfix>-<kurzname>`. Präfixe: `wiederholung-`, `pers-`, `is-`,
 Einstiegsaufgabe (`<präfix>-einstieg`, nicht auf der Recap-Seite), einen `ZeigerSetzen`-Block (`<präfix>-zeiger`)
 und mindestens fünf weitere Übungen in `uebung`.
 
-Geplante Kapitel (Karte, nicht gebaut): 2 `dieser-jener` „Dieser, jener, selbst, derselbe“ (7-8):
-`demonstrativpronomen`, `ipse-und-idem`; 3 `welcher-wer` „Welcher, wer, irgendwer“ (7-8): `relativpronomen`,
-`interrogativpronomen`, `indefinitpronomen`. Nicht in dieser App: Relativ- und Fragesätze als Satzbau (#532),
+Kapitel `dieser-jener` „Dieser, jener, selbst, derselbe“ (Stufe 7-8, Inkrement 7-8), Seiten in `src/dieser-jener/`:
+
+| Datei | `competencies` | Ich kann … |
+|---|---|---|
+| `demonstrativpronomen.yaml` | `demonstrativpronomen` | die Demonstrativpronomen hic, ille und iste erkennen und ihre Bedeutung unterscheiden. |
+| `ipse-und-idem.yaml` | `ipse-und-idem` | die Pronomen ipse (selbst) und idem (derselbe) erkennen und übersetzen. |
+
+Kapitel `welcher-wer` „Welcher, wer, irgendwer“ (Stufe 7-8), Seiten in `src/welcher-wer/`: `relativpronomen.yaml`,
+`interrogativpronomen.yaml`, `indefinitpronomen.yaml` (Kompetenzen gleichen Namens).
+
+Präfixe Kapitel 2/3: `dem-`, `ipse-`, `rel-`, `frag-`, `indef-`. Nicht in dieser App: Relativ- und Fragesätze als Satzbau (#532),
 Reflexivum im AcI und indirekt reflexiv (#534), Deklination der Nomen (#529).
 
 ## Content structure
@@ -54,7 +62,12 @@ Reflexivum im AcI und indirekt reflexiv (#534), Deklination der Nomen (#529).
   (Alter, Rom, erfunden), danach nur mit Namen. Nur Marcus hat einen Hund; niemand hat Kinder oder Töchter. Seite 1: Julias Brief („Ich warte auf dich“). Seite 2:
   Marcus schreibt, dass der Hund weg ist. Seite 3: Wem gehört was? (mein Hund, dein Buch). Seite 4: Quintus ist zu
   Besuch – wessen Hund ist gemeint? Im deutschen Text deutsche Namen (Marcus, Julia), im Latein Mārcus, Iūlia.
-- Verben: nur 3. Person als feste Wörter mit Bedeutung („videt – er/sie sieht“). Stehen ego/tū/nōs/vōs im
+- Verben in Kapitel 2 und 3: alle Personen aus dem Konjugationsbaukasten (#531, Kap. 1–4), wo der Satz es verlangt,
+  jede Form mit Bedeutung im Wortblock. Nomen aller Deklinationen aus #529 (auch u-, e-Deklination, i-Stämme).
+  Geschichte Kapitel 2: Marcus hat Julia durch Rom geführt (Ortsangaben allgemein: „der Tempel dort drüben“, keine
+  benannten Bauwerke); Kapitel 3: Rätsel „Wer hat Julias Wachstafel genommen?“. Ton für Kl. 8/9: kurze, pfiffige
+  Nachrichten. Jede erste Seite eines Kapitels sagt kurz, wer die Figuren sind und was sie aus Kapitel 1 braucht.
+- Verben in Kapitel 1: nur 3. Person als feste Wörter mit Bedeutung („videt – er/sie sieht“). Stehen ego/tū/nōs/vōs im
   Nominativ, dann mit fester Form („ego dō – ich gebe“) oder als Antwort ohne Verb („Quis? – Ego!“). Nie „ego videt“.
   Keine Personalendungen erklären; ein Satz mit Link auf den Konjugationsbaukasten
   (https://rdmueller.github.io/latein-konjugation/) auf der Seite personalpronomen.
@@ -106,7 +119,7 @@ derselben Seite. Auswahl im Text mit „●“ markieren, nicht „✓“.
 
 ### Wortliste (Bedeutung, Lernangabe), mit Wiktionary geprüft
 
-Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklination.
+Erklärwörter (E) und Übungswörter (Ü) pro Seite. Kapitel 1: Nomen nur a- und o-Deklination.
 
 - Namen: Mārcus, Iūlia, Quīntus, Cornēlia (alle Wiktionary, la-proper noun).
 - das-brauchst-du: amīca, amīcae f. Freundin; amīcus, amīcī m. Freund; dōnum, dōnī n. Geschenk; bonus, bona, bonum
@@ -124,10 +137,35 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
   sēcum. Ü Cornēlia; cēna, cēnae f. Essen, Mahlzeit; catulus; tabula; equus; venit; quaerit; vocat; videt; dēfendit er/sie
   verteidigt. (Cornelia ist 11: keine Sätze über ihre Kinder.)
 
+- demonstrativpronomen: E templum, porta, arcus, arcūs m. Bogen (u-Dekl.); novus, -a, -um neu; altus, -a, -um hoch;
+  antīquus, -a, -um alt. Ü forum, forī n. Marktplatz, Forum; statua, statuae f. Statue; mōns, montis m. Berg; via;
+  caput, capitis n. Kopf; vetus, veteris alt; pulcher; magnus; altus; ostendit er/sie zeigt; vidēs du siehst;
+  videō ich sehe.
+- ipse-und-idem: E forum, statua, dux, ducis m. Führer; hodiē heute; videō; laudat; ostendit. Ü rēx, rēgis m. König;
+  cīvis, cīvis m. Bürger; urbs, urbis f. Stadt; liber; amīcus; venit; vocat; vocant sie rufen; legit er/sie liest;
+  videt; vident sie sehen; laudant sie loben. Rückblick-Bild `src/images/zeigerkarten-kapitel-2.svg`.
+- relativpronomen: E puer, puerī m. Junge; puella; tabula; portat er/sie trägt; rīdet er/sie lacht; abest er/sie/es
+  fehlt; parvus; Quīntus; ostendit; quaerit. Ü amīcus; amīca; liber; epistula; dōnum; novus; longus; habet; scrībit;
+  legit; dat; laudat; est/sunt; videō; rīdent. Link Relativsatz: https://lernapps.net/apps/map/latein/c/relativsatz/.
+  Zeiger aus dem Nebensatz zurück: Bezugswort nicht immer das erste Wort; der Numerus kann aus dem Relativsatz kommen
+  (quī … novī sunt).
+- interrogativpronomen: E puer; tabula; portat; quaeris du suchst; epistula; dat; vocat. Ü servus; amīcus; equus;
+  liber; dōnum; abest; habet; est; videt; venit; legis du liest; vocās du rufst; vocō ich rufe; dās du gibst; dō
+  ich gebe. Zeigerkarte: Schild „Antwort: …“ als Ziel von quis/quid/quem/cui; ZeigerSetzen: Frage und Antwort in
+  `woerter`, Ziel ist das Wort der Antwort im Fall des Fragewortes. Geschichte: Antworten verraten den Täter nicht
+  (Auflösung erst auf der Seite indefinitpronomen).
+- indefinitpronomen: E tabula; puer; quaerit; vocat; habet. Ü vir, virī m. Mann; amīcus; epistula; liber; tabula;
+  venit; videt; legit; dat; habet. Auflösung des Rätsels: „Catulus Mārcī tabulam habet!“ (der Hund aus Kapitel 1).
+  „suum cuique“ bewusst nicht verwendet: die deutsche Übersetzung „Jedem das Seine“ stand am Tor des KZ Buchenwald.
+  Rückblick-Bild `src/images/zeigerkarten-kapitel-3.svg`.
+
 ## Figures
 
 - Vue-Baustein `Zeigerkarte` (`src/components/Zeigerkarte.vue`, Logik `Zeigerkarte.ts`, Test `Zeigerkarte.test.ts`),
-  kein Übungsbaustein. Props: `varianten` (Liste; je `woerter` (lateinische Wörter, ein oder zwei Sätze), `pronomen`
+  kein Übungsbaustein. Seit Kapitel 2 optional je Variante `naehe` (`ich`, `du`, `fern`) mit `texte.zonen`
+  („hier bei mir“, „da bei dir“, „dort, weit weg“): ein Streifen mit drei Zonen über dem Satz, die Zone des Gemeinten
+  mit Rahmen und „●“ (Vorlage `demonstrativpronomen.yaml`). Formen von hic nicht in Stamm/Endung zerlegen
+  (`stamm` = Wortlänge): h- + Endung + -c ist kein Regal-Bild. Props: `varianten` (Liste; je `woerter` (lateinische Wörter, ein oder zwei Sätze), `pronomen`
   (Index), `stamm` (Zeichenzahl des Stamms; der Rest ist die gestrichelte Endung; = Wortlänge für ego, tū …), `ziel`
   (Index des Bezugsworts, −1 = Namensschild), `deutsch`, `satz` (Zeiger in Worten), optional `schild`
   (Namensschild über dem Satz, z. B. „schreibt: Julia“, „Brief an: Marcus“)), `texte` (`weiter`, `stand`, `deutsch`).
@@ -160,7 +198,7 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 1. Kompetenzen aus `map/latein.yaml` (Strang formenlehre) mit ihren ids; Reihenfolge nach `requires`.
 2. Ordner `src/<kapitel-id>/` mit `chapter.yaml` (title, summary, pages); in `src/app.yaml` an `chapters` anhängen.
 3. Jede Seite nach „Content structure“; die Zeigerkarte mit neuen Varianten (hic nah, ille fern: ein Prop für die
-   Entfernung ergänzen; Relativum: Pfeil über die Satzgrenze geht schon, weil `woerter` zwei Sätze tragen darf).
+   Entfernung ergänzen; Relativum: Pfeil aus dem Nebensatz zurück geht schon, weil `woerter` zwei Sätze tragen darf).
 4. Neue Wörter erst in Wiktionary prüfen und in die Wortliste oben eintragen.
 5. Übungen nach „Exercise patterns“, Arten anders mischen als auf der Vorseite. 1 bis 3 ihrer Übungen in
    `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Kapitel 1: je Seite
@@ -174,5 +212,13 @@ Erklärwörter (E) und Übungswörter (Ü) pro Seite. Nomen nur a- und o-Deklina
 - Subjekt–Prädikat-Kongruenz in jedem Satz prüfen, auch wenn das Pronomen Subjekt sein könnte („Ea intrat“ mit ea = Neutrum Pl. als Subjekt ginge nicht; als Objekt missverständlich). Steht im Brief des Fachprüfers (Creator-Korrektur der Musterseite).
 - ZeigerSetzen auf einer Seite nicht mit einem Trick lösbar machen: Schild und Anrede im selben Satz mischen (pers, poss); bei suus/sē Sätze, in denen das Subjekt im ersten oder zweiten Satz steht und ein Störwort im Akkusativ oder Genitiv (Lernenden-Check der ganzen App).
 - Story-Fakten (Alter, wer was besitzt) vor jedem Übungssatz prüfen: keine Kinder für Elfjährige (Fachprüfung, Lernenden-Check).
+- `pronomen`/`ziel` zählen jedes Element von `woerter` (auch „est,“): nach jedem neuen Satz Paar Pronomen → Ziel ausgeben und prüfen (ZeigerSetzen markierte „magnum.“ statt „illud“; Lernenden-Check Kapitel 2).
+- hic/ille-Sätze: Der Sinn stützt die Regel oder ist neutral, nie dagegen (Creator-Korrektur Kapitel 2). Bei Wahlaufgaben zum Abstand immer sagen, wer spricht.
+- ZeigerSetzen mit hic/ille: zwei Nomen gleichen Geschlechts und gleicher Zahl, damit die Stelle entscheidet, nicht das Geschlecht (Lernenden-Check Kapitel 2).
+- Geschichte über Seiten hinweg gegenlesen: Wer war wo dabei, wer hat was gesagt; ein Zitat einer Nachricht muss überall gleich lauten (Lernenden-Check Kapitel 2/3).
+- idem/eundem/eandem und andere KNG-Pronomen: Das Bezugswort muss im Geschlecht passen, auch wenn es „nur“ zurückgezeigt wird (idem → librum war falsch).
+- Relativ-ZeigerSetzen: mindestens ein Satz, in dem das nächste Wort vor dem Relativpronomen nicht das Bezugswort ist.
+- Belegte Nebenformen (eumdem, quemdam) nicht still akzeptieren, wenn die Seite die übliche Form lehrt: Aufgabe fragt nach der üblichen Form, Nebenform als `mistake` mit Erklärung.
+- Ein Übungssatz darf einer Regel der Seite nicht widersprechen, auch wenn das Geschlecht die Lösung eindeutig macht (ille zeigte im Satz aufs zuletzt Genannte; Fachprüfung Kapitel 2).
 - nostrum/vestrum und nostrī/vestrī sind mehrdeutig (Genitiv von nōs/vōs oder Form von noster/vester); nie nur eine
   Bedeutung lehren (Creator-Korrektur im Plan).

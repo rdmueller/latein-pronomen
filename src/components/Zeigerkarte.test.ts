@@ -1,5 +1,5 @@
 import { expect, test } from "vite-plus/test";
-import { alsText, gueltig, naechste } from "./Zeigerkarte.ts";
+import { alsText, gueltig, naechste, ZONEN } from "./Zeigerkarte.ts";
 import type { Variante } from "./Zeigerkarte.ts";
 
 const eam: Variante = {
@@ -30,4 +30,9 @@ test("without JavaScript every variant is a line of text", () => {
     "*Mārcus amīcam videt. Eam laudat.* – Marcus sieht die Freundin. Er lobt sie. Eam zeigt zurück auf amīcam.\n\n" +
       "(schreibt: Julia) *Mārcus amīcam videt. Eam laudat.* – Marcus sieht die Freundin. Er lobt sie. Eam zeigt zurück auf amīcam.",
   );
+});
+
+test("the nearness strip has three zones from the speaker outwards", () => {
+  expect(ZONEN).toEqual(["ich", "du", "fern"]);
+  expect(gueltig({ ...eam, naehe: "fern" })).toBe(true);
 });

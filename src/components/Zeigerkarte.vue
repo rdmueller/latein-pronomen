@@ -6,7 +6,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, useId, watch } from "vue";
 import { bogen, fill, teile } from "./Pfeil.ts";
 import type { Box } from "./Pfeil.ts";
-import { naechste } from "./Zeigerkarte.ts";
+import { naechste, ZONEN } from "./Zeigerkarte.ts";
 
 interface Variante {
   woerter: string[];
@@ -16,6 +16,8 @@ interface Variante {
   deutsch: string;
   satz: string;
   schild?: string;
+  /** Where the meant thing stands: near the speaker, near the one spoken to, far away (hic, iste, ille). */
+  naehe?: "ich" | "du" | "fern";
 }
 
 interface Texte {
@@ -25,6 +27,8 @@ interface Texte {
   stand: string;
   /** The label before the German sentence, e.g. "Deutsch:". */
   deutsch: string;
+  /** The three zones of the nearness strip, in the order ich, du, fern, e.g. "hier bei mir". Needed with naehe. */
+  zonen?: string[];
 }
 
 const props = defineProps<{
@@ -82,6 +86,17 @@ function weiter(): void {
 
 <template>
   <div v-if="v" class="zeigerkarte">
+    <ol v-if="v.naehe && texte.zonen" class="zeigerkarte-zonen">
+      <li
+        v-for="(zone, z) in ZONEN"
+        :key="zone"
+        class="zeigerkarte-zone"
+        :class="{ 'zeigerkarte-zone-aktiv': v.naehe === zone }"
+        :aria-current="v.naehe === zone ? 'true' : undefined"
+      >
+        <span v-if="v.naehe === zone" aria-hidden="true">● </span>{{ texte.zonen[z] }}
+      </li>
+    </ol>
     <div ref="rahmen" class="zeigerkarte-rahmen">
       <svg class="zeigerkarte-pfeil" aria-hidden="true" focusable="false">
         <defs>
@@ -152,6 +167,31 @@ function weiter(): void {
 
 .zeigerkarte-rahmen {
   position: relative;
+}
+
+/* the nearness strip: three zones from the speaker outwards, the meant one marked by colour, frame and dot */
+.zeigerkarte-zonen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0 0 0.75rem;
+  padding: 0;
+  border-bottom: 2px solid var(--page-border);
+  list-style: none;
+}
+
+/* the zones are a ruler, not buttons: no frame, only the meant one filled, with a dot and bold text */
+.zeigerkarte-zone {
+  padding: 0.3rem 0.25rem;
+  color: var(--page-muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.zeigerkarte-zone-aktiv {
+  border-bottom: 4px solid var(--zeiger);
+  margin-bottom: -2px;
+  color: var(--page-text);
+  font-weight: 700;
 }
 
 .zeigerkarte-pfeil {

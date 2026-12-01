@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Welcher, wer, irgendwer"
+summary: >-
+  Das Relativpronomen zeigt aus dem Nebensatz zurück, das Fragepronomen auf das Gesuchte, das Indefinitpronomen auf
+  jemanden, den man nicht genau bestimmt.
+pages: [relativpronomen, interrogativpronomen, indefinitpronomen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /welcher-wer/relativpronomen/#rel-zeiger
+        - /welcher-wer/relativpronomen/#rel-alle
+        - /welcher-wer/relativpronomen/#rel-waehlen
+    - exercises:
+        - /welcher-wer/interrogativpronomen/#frag-zeiger
+        - /welcher-wer/interrogativpronomen/#frag-alle
+        - /welcher-wer/interrogativpronomen/#frag-waehlen
+    - exercises:
+        - /welcher-wer/indefinitpronomen/#indef-zeiger
+        - /welcher-wer/indefinitpronomen/#indef-alle
+        - /welcher-wer/indefinitpronomen/#indef-waehlen
