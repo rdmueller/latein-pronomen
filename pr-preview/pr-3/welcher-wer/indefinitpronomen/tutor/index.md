@@ -51,7 +51,7 @@ Bild: Eine Wachstafel mit dem Text: Nicht irgendwer hat sie, sondern ein gewisse
 
 ### Drei Zeiger ins Unbestimmte
 
-**Indefinitpronomen** (unbestimmte Fürwörter) zeigen auf jemanden, den man nicht genau bestimmt: **ali|quis** – irgendwer (unbekannt); **quī|dam** – ein gewisser (bekannt, aber nicht genannt); **quis|que** – jeder (einzeln). Gebeugt wird der quis- bzw. quī-Teil; ali-, -dam und -que bleiben. In der Zeigerkarte ist gestrichelt der Teil, der sich ändert; ein Schild sagt, wen das Pronomen meint.
+**Indefinitpronomen** (unbestimmte Fürwörter) zeigen auf jemanden, den man nicht genau bestimmt: **ali|quis** – irgendwer (unbekannt); **quī|dam** – ein gewisser (bekannt, aber nicht genannt); **quis|que** – jeder (einzeln). Gebeugt wird der quis- bzw. quī-Teil; ali-, -dam und -que bleiben. In der Zeigerkarte ist bei ali|quis der Teil gestrichelt, der sich ändert; quīdam und quisque stehen ungeteilt, weil sich bei ihnen der Anfang ändert. Ein Schild sagt, wen das Pronomen meint.
 
 Interaktiv: Eine Zeigerkarte mit vier Sätzen. Ein Schild sagt, wen das Pronomen meint. - *Aliquis tabulam habet.* – Irgendwer hat die Tafel. (unbekannt) - *Puer quīdam tabulam habet.* – Ein gewisser Junge hat die Tafel. (bekannt, nicht genannt) - *Suam quisque tabulam quaerit.* – Jeder sucht seine eigene Tafel. (jeder einzelne) - *Iūlia aliquem vocat.* – Julia ruft irgendjemanden. (aliquem: Akkusativ)
 
