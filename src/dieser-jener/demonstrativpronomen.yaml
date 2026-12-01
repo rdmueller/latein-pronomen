@@ -233,7 +233,7 @@ blocks:
             keine: Noch kein Wort gewählt.
             ohne: Tippe erst ein Wort an.
           tasks:
-            - woerter: [Statuam, et, viam, videō., Haec, pulchra, "est,", illa, longa.]
+            - woerter: [Statuam, et, viam, videō., Haec, longa, "est,", illa, pulchra.]
               pronomen: 4
               stamm: 4
               ziel: 2
@@ -241,8 +241,8 @@ blocks:
                 - index: 0
                   message: "statuam ist auch weiblich Singular. Entscheidend ist die Stelle: hic zeigt auf das zuletzt Genannte."
               regel: "Beide Nomen passen in Geschlecht und Zahl. hic zeigt auf das zuletzt Genannte."
-              deutsch: Ich sehe die Statue und die Straße. Diese ist schön, jene lang.
-            - woerter: [Statuam, et, viam, videō., Haec, pulchra, "est,", illa, longa.]
+              deutsch: Ich sehe die Statue und die Straße. Diese ist lang, jene schön.
+            - woerter: [Statuam, et, viam, videō., Haec, longa, "est,", illa, pulchra.]
               pronomen: 7
               stamm: 3
               ziel: 0
@@ -250,7 +250,7 @@ blocks:
                 - index: 2
                   message: "viam ist auch weiblich Singular. Entscheidend ist die Stelle: ille zeigt auf das weiter vorn Genannte."
               regel: "Beide Nomen passen in Geschlecht und Zahl. ille zeigt auf das weiter vorn Genannte."
-              deutsch: Ich sehe die Statue und die Straße. Diese ist schön, jene lang.
+              deutsch: Ich sehe die Statue und die Straße. Diese ist lang, jene schön.
             - woerter: [Hortum, et, montem, videō., Hic, altus, "est,", ille, pulcher.]
               pronomen: 4
               stamm: 3
@@ -289,7 +289,7 @@ blocks:
             - { answer: 2, seed: 2 }
       - type: single-choice
         id: dem-naehe
-        text: "Julia hält eine kleine Statue in der Hand und zeigt sie Marcus. Er sagt: „… statua pulchra est!“ Welches Wort passt?"
+        text: "Julia hält eine kleine Statue in der Hand. Marcus sagt zu ihr: „… statua pulchra est!“ Welches Wort passt?"
         options:
           - text: Haec
             correct: false
