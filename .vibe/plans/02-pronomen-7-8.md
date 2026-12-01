@@ -87,6 +87,8 @@ Lernende im 3. und 4. Lernjahr Latein (meist Klasse 8 und 9) bestimmen hic, iste
 
 ### Geänderter Katalogeintrag (den Listing-PR stellt der Creator)
 
+Creator zum Checkpoint „list“: „Eintrag im Fork aktualisiert, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.“ (Katalog-commit 3e092c9)
+
 ```yaml
 grades: [6, 7, 8, 9]
 summary: >-
