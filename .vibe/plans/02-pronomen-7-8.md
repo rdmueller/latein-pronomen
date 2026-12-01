@@ -241,7 +241,7 @@ summary: >-
 - [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
       Creator: Fachlich geprüft, das stimmt: … die Entry-Änderung. (Den Listing-PR stellt laut Bauauftrag der Creator.)
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
